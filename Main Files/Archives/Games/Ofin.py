@@ -195,7 +195,7 @@ color = {
     "辛": "#ff00ff", # Critical
     "壬": "#ff1493", # Nightmare
     "癸": "#ff0000", # Disaster -
-    "DOWN": "#8b1a1a", # Down
+    "亥": "#8b1a1a", # 亥
     "error": "#8b1a1a",
     "inp": "#ffd700",
     "xz": "#00ff7f",
@@ -268,7 +268,7 @@ def output_structure(text, cl, bl):
     elif cl == "癸":
         cl = "癸"
     elif cl == "descending":
-        cl = "DOWN"
+        cl = "亥"
     elif cl == "error":
         cl = "错误"
     elif cl == "inp":
@@ -308,7 +308,7 @@ def xz(text, array):
     except:
         return False
 
-def jdt(current, total, ch, typ, srt, unit, bw = 80):
+def jdt(current, total, ch, typ, srt, unit, bw = 80, desc = [""]):
     column = [
         rp.TextColumn("{task.description}"),
         rp.BarColumn(bar_width = bw),
@@ -338,7 +338,7 @@ def jdt(current, total, ch, typ, srt, unit, bw = 80):
             elif 0 <= current < 0.1 * total:
                 t_color = "癸"
             else:
-                t_color = "DOWN"
+                t_color = "亥"
         elif srt == "descending":
             if current >= 0.9 * total:
                 t_color = "癸"
@@ -361,12 +361,16 @@ def jdt(current, total, ch, typ, srt, unit, bw = 80):
             elif 0 <= current < 0.1 * total:
                 t_color = "甲"
             else:
-                t_color = "DOWN"
+                t_color = "亥"
 
         column.append(rp.TextColumn(f"[{color[t_color]}][{t_color}] {ch} {typ.upper()}： {current:.3f} {unit} / {total:.3f} {unit}。"))
         task = progress.add_task("", total=total)
         progress.update(task, completed=current)
         progress.console.print(f"[{color[t_color]}][{t_color}] {ch} {typ.upper()}： {current:.3f} {unit} / {total:.3f} {unit}。")
+        for i in desc:
+            if i:
+                ls_cl, ls_txt = i.split(": ")
+                progress.console.print(f"[{color[ls_cl]}] {ls_txt}")
 
 def fin():
     global player_escaped
@@ -414,8 +418,7 @@ def fin():
     os.system("timeout /t 1 > nul")
     jdt(player_crit, t_playerattack, "攻击暴击", "次数", "ascending", "次", bw = qj_bw)
     os.system("timeout /t 1 > nul")
-    jdt(player_missed, t_playerattack, "攻击落空", "次数", "descending", "次", bw = qj_bw)
-    zf(f"其中弹幕躲避失败 {player_faildm} 次。", "text")
+    jdt(player_missed, t_playerattack, "攻击落空", "次数", "descending", "次", bw = qj_bw, desc = [f"yellow: 其中弹幕躲避失败 {player_faildm} 次。" if player_faildm > 0 else "watergreen: 并躲避了所有弹幕。"])
     print()
     print("————————————————————————————", end = "\n")
     zf("得分状况", "aqua")
@@ -474,7 +477,7 @@ def fin():
 
         if sf_zenergy == "2" or sf_denergy == "2": # 判断 ENERGY 来源。
             zf("下次请让系统随机生成 ENERGY。", "cyan")
-    elif qj_rank <= 0:
+    elif qj_rank < 0:
         bf("Twisted Victory.wav", 1)
         zf("呃……这有点出乎意料了。", "cyan")
         zf("……", "cyan")
@@ -566,10 +569,8 @@ def gj(z_group, d_group):
             z_damage = 0
         z_damage *= (d_check / 10) * uniform(0.95, 1.05)
         z_damage = max(0, z_damage)
-
-        zf(f"{z_sx[z].name} 对 {d_sx[d_ord].name} 造成了 {z_damage:.3f} HP 伤害。", "text")
         d_sx[d_ord].hp -= z_damage
-        jdt(d_sx[d_ord].hp, d_sx[d_ord].thp, d_sx[d_ord].name, "hp", "descending", "点", bw = qj_bw)
+        jdt(d_sx[d_ord].hp, d_sx[d_ord].thp, d_sx[d_ord].name, "hp", "descending", "点", bw = qj_bw, desc = [f"red: -{z_damage:.3f}" if z_damage > 0 else ""])
         input()
 
         if d_sx[d_ord].hp <= 0:
@@ -636,12 +637,10 @@ def gj(z_group, d_group):
             hitdmg_single *= (1 - abs(5 - d_acc) / 30)
             hitcount = dm(z_target, hitdmg_single)
             if hitcount > 0:
-                zf(f"{z_sx[z_target].name} 被 {hitcount} 发弹幕击中。", "癸")
                 player_missed += 1
                 player_faildm += 1
                 d_damage = hitdmg_single * hitcount
             else:
-                zf(f"{z_sx[z_target].name} 躲避了所有弹幕。", "甲")
                 player_crit += 1
                 player_cgdm += 1
                 d_damage = 0
@@ -652,9 +651,8 @@ def gj(z_group, d_group):
                 d_damage = 0
             d_damage *= (z_check / 10) * uniform(0.95, 1.05)
             d_damage = max(0, d_damage)
-            zf(f"{d_sx[d].name} 对 {z_sx[z_target].name} 造成了 {d_damage:.3f} HP 伤害。", "text")
             z_sx[z_target].hp -= d_damage
-            jdt(z_sx[z_target].hp, z_sx[z_target].thp, z_sx[z_target].name, "hp", "ascending", "点", bw = qj_bw)
+            jdt(z_sx[z_target].hp, z_sx[z_target].thp, z_sx[z_target].name, "hp", "ascending", "点", bw = qj_bw, desc = [f"red: -{d_damage:.3f}" if d_damage > 0 else ""])
             input()
 
         if z_sx[z_target].hp <= 0:
@@ -696,7 +694,8 @@ def dm(z_ord, hitdmg_single): # 躲避弹幕。
     hitcount = 0 # 累计被击中的次数。
     start_time = time.time()
     duration = (uniform(5, 8) if not ls_crit else uniform(9, 11))  # 持续时间。
-    
+    hits = []
+
     # 初始化第一波弹幕生成计时器。
     next_spawn_time = time.time() + uniform(0.1, 0.3)
 
@@ -765,6 +764,7 @@ def dm(z_ord, hitdmg_single): # 躲避弹幕。
                     hitcount += 1
                     hitcost = max(0, hitdmg_single * (uniform(0.5, 0.7) if not ls_crit else uniform(1.1, 1.9)))
                     z_sx[z_ord].hp -= hitcost
+                    hits.append(f"red: -{hitcost:.3f}")
                     if z_sx[z_ord].hp <= 0:
                         os.system("cls")
                         return hitcount
@@ -806,11 +806,11 @@ def dm(z_ord, hitdmg_single): # 躲避弹幕。
         
         # KR 状态下，显示特殊进度条和 [KR] 标记。
         if z_sx[z_ord].kr > 0:
-            jdt(z_sx[z_ord].hp, z_sx[z_ord].thp, f"[KR] {z_sx[z_ord].name}", "hp", "ascending", "点", bw = qj_bw)
+            jdt(z_sx[z_ord].hp, z_sx[z_ord].thp, f"[KR] {z_sx[z_ord].name}", "hp", "ascending", "点", bw = qj_bw, desc = hits if len(hits) > 0 else "")
             jdt(z_sx[z_ord].kr, z_sx[z_ord].kr_timer_max, "KR", "time remaining", "descending", "帧", bw = qj_bw)
         else:
-            jdt(z_sx[z_ord].hp, z_sx[z_ord].thp, f"{z_sx[z_ord].name}", "hp", "ascending", "点", bw = qj_bw)
-            
+            jdt(z_sx[z_ord].hp, z_sx[z_ord].thp, f"{z_sx[z_ord].name}", "hp", "ascending", "点", bw = qj_bw, desc = hits if len(hits) > 0 else "")
+
         time.sleep(0.05)
 
     os.system("cls")
@@ -970,8 +970,9 @@ def z_move(num, ex_jdt_list = None):
         # 水洼处理。
         if maze[destination_x][destination_y] == "| _ |":
             z_slip = uniform(0.19, 0.3) * math.sqrt(z_sx[num].thp * randint(9, 15))
-            zf(f"Z - {num} 不小心踩进了水洼！他摔倒了，丧失了 {z_slip:.3f} HP。他停止活动一回合！", "辛")
+            zf(f"Z - {num} 不小心踩进了水洼并摔倒了！他停止活动一回合！", "辛")
             z_sx[num].hp -= z_slip
+            jdt(z_sx[num].hp, z_sx[num].thp, f"Z - {num}", "hp", "ascending", "点", bw = qj_bw, desc = [f"壬: -{z_slip:.3f}"])
             z_sx[num].jz = 2
             chase(num, False) # 招引看守者。
             player_slipped += 1
@@ -1249,8 +1250,9 @@ def d_move(num, ex_jdt_list = None):
 
                 if maze[destination_x][destination_y] == "| _ |":
                     d_slip = uniform(0.19, 0.3) * math.sqrt(d_sx[num].thp * randint(9, 15))
-                    ls_slipped = f"D - {num} 摔倒了！丧失了 {d_slip:.3f} HP。他停止活动一回合！"
+                    ls_slipped = f"D - {num} 摔倒了！他停止活动一回合！"
                     d_sx[num].hp -= d_slip
+                    jdt(d_sx[num].hp, d_sx[num].thp, f"D - {num}", "hp", "descending", "点", bw = qj_bw, desc = [f"乙: -{d_slip:.3f}"])
                     d_sx[num].jz = 2
                     print()
                     if d_sx[num].hp <= 0:
@@ -1263,7 +1265,7 @@ def d_move(num, ex_jdt_list = None):
                     random_event("d", num)
                     break
                 elif maze[destination_x][destination_y] == "| → |":
-                    ls_waiting = f"D - {num} 发现了出口，他决定守株待兔三回合。（在此期间，此处出口无效）"
+                    ls_waiting = f"D - {num} 发现了出口，他决定守株待兔三回合。在此期间，此处出口无效！"
                     d_sx[num].jz = 4
                     break
                 
@@ -1367,26 +1369,22 @@ def random_event(sort, num):
         if sort == "z":
             hp_recover = uniform(0.1, 0.3) * math.sqrt(z_sx[num].thp * randint(9, 15))
             z_sx[num].hp += hp_recover
-            zf(f"Z - {num} 恢复了 {hp_recover:.3f} HP。", "甲" if z_sx[num].hp > z_sx[num].thp else "乙")
-            jdt(z_sx[num].hp, z_sx[num].thp, f"Z - {num}", "hp", "ascending", "点", bw = qj_bw)
+            jdt(z_sx[num].hp, z_sx[num].thp, f"Z - {num}", "hp", "ascending", "点", bw = qj_bw, desc = [f"乙: +{hp_recover:.3f}"])
         elif sort == "d":
             hp_recover = uniform(0.1, 0.3) * math.sqrt(d_sx[num].thp * randint(9, 15))
             d_sx[num].hp += hp_recover
-            zf(f"D - {num} 恢复了 {hp_recover:.3f} HP。", "癸" if d_sx[num].hp > d_sx[num].thp else "壬")
-            jdt(d_sx[num].hp, d_sx[num].thp, f"D - {num}", "hp", "descending", "点", bw = qj_bw)
+            jdt(d_sx[num].hp, d_sx[num].thp, f"D - {num}", "hp", "descending", "点", bw = qj_bw, desc = [f"壬: +{hp_recover:.3f}"])
         os.system("pause > nul")
 
     def energy_recover():
         if sort == "z":
             energy_recover = uniform(0.1, 0.3) * math.sqrt(z_sx[num].tenergy * randint(9, 15))
             z_sx[num].energy += energy_recover
-            zf(f"Z - {num} 的精力恢复了 {energy_recover:.3f}。", "甲" if z_sx[num].energy > z_sx[num].tenergy else "乙")
-            jdt(z_sx[num].energy, z_sx[num].tenergy, f"Z - {num}", "energy", "ascending", "点", bw = qj_bw)
+            jdt(z_sx[num].energy, z_sx[num].tenergy, f"Z - {num}", "energy", "ascending", "点", bw = qj_bw, desc = [f"乙: +{energy_recover:.3f}"])
         elif sort == "d":
             energy_recover = uniform(0.1, 0.3) * math.sqrt(d_sx[num].tenergy * randint(9, 15))
             d_sx[num].energy += energy_recover
-            zf(f"D - {num} 的精力恢复了 {energy_recover:.3f}。", "癸" if d_sx[num].energy > d_sx[num].tenergy else "壬")
-            jdt(d_sx[num].energy, d_sx[num].tenergy, f"D - {num}", "energy", "descending", "点", bw = qj_bw)
+            jdt(d_sx[num].energy, d_sx[num].tenergy, f"D - {num}", "energy", "descending", "点", bw = qj_bw, desc = [f"壬: +{energy_recover:.3f}"])
         os.system("pause > nul")
 
     global o_amount, w_amount
