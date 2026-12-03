@@ -469,13 +469,14 @@ def fin():
         else:
             ini_rep(ini_p, "worst_percentage", f"{round(min(float(lowper.strip("%")), qj_rank / qj_trank * 100), 3)}%")
     
-    print("————————————————————————————")
+    print("————————————————————————————", end = "\n")
     zf("综合评价", "aqua")
     ls_desc = ""
     if ls_newhigh and not ls_newlow:
         ls_desc = "甲: 你刷新了最高分！"
     elif ls_newlow and not ls_newhigh:
         ls_desc = "癸: 你刷新了最低分！"
+    print()
     jdt(qj_rank, qj_trank, "总得分", "分数", "ascending", "分", bw = qj_bw, desc = [ls_desc])
     os.system("pause > nul")
 
