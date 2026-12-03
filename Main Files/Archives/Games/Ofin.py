@@ -1,6 +1,8 @@
 # -*- coding: utf-8 -*-
 import os
 
+from pygame import event
+
 save_p = os.path.join(os.getcwd(), "Datasave")
 ini_p = os.path.join(save_p, "configs.ini")
 
@@ -421,7 +423,7 @@ def fin():
     jdt(player_missed, t_playerattack, "攻击落空", "次数", "descending", "次", bw = qj_bw, desc = [f"yellow: 其中弹幕躲避失败 {player_faildm} 次。" if player_faildm > 0 else "watergreen: 并躲避了所有弹幕。"])
     print()
     print("————————————————————————————", end = "\n")
-    zf("得分状况", "aqua")
+    zf("详细状况", "aqua")
     print()
     jdt(chr_score, z_amount * ls_s1, "逃离角色得分", "分数", "ascending", "分", bw = qj_bw)
     os.system("timeout /t 1 > nul")
@@ -429,10 +431,12 @@ def fin():
     os.system("timeout /t 1 > nul")
     jdt(atk_score, attack_point * t_playerattack, "攻击得分", "分数", "ascending", "分", bw = qj_bw)
     os.system("timeout /t 1 > nul")
-    jdt(act_score, 0, "行动扣分", "分数", "descending", "分", bw = qj_bw)
+    jdt(act_score, 1, "行动扣分", "分数", "descending", "分", bw = qj_bw)
     os.system("timeout /t 1 > nul")
-    jdt(qj_rank, qj_trank, "综合得分", "分数", "ascending", "分", bw = qj_bw)
     print()
+
+    ls_newhigh = False
+    ls_newlow = False
 
     if ini_secexist(ini_p, "[Rating]") == False:
         ini_add(ini_p, "[Rating]")    
@@ -443,8 +447,11 @@ def fin():
         lowper = ini_getvalue(ini_p, "worst_percentage")
         if highscr == "不存在。":
             ini_add(ini_p, f"best_score = {qj_rank:.3f}")
+            ls_newhigh = True
         else:
             ini_rep(ini_p, "best_score", round(max(float(highscr), qj_rank), 3))
+            if round(max(float(highscr), qj_rank), 3) == round(qj_rank, 3):
+                ls_newhigh = True
         if highper == "不存在。":
             ini_add(ini_p, f"best_percentage = {(qj_rank / qj_trank * 100):.3f}%")
         else:
@@ -452,16 +459,25 @@ def fin():
 
         if lowscr == "不存在。":
             ini_add(ini_p, f"worst_score = {qj_rank:.3f}")
+            ls_newlow = True
         else:
             ini_rep(ini_p, "worst_score", round(min(float(lowscr), qj_rank), 3))
+            if round(min(float(lowscr), qj_rank), 3) == round(qj_rank, 3):
+                ls_newlow = True
         if lowper == "不存在。":
             ini_add(ini_p, f"worst_percentage = {(qj_rank / qj_trank * 100):.3f}%")
         else:
             ini_rep(ini_p, "worst_percentage", f"{round(min(float(lowper.strip("%")), qj_rank / qj_trank * 100), 3)}%")
     
     print("————————————————————————————")
-    print()
-    zf("以上是你的分数和评级。", "text")
+    zf("综合评价", "aqua")
+    ls_desc = ""
+    if ls_newhigh and not ls_newlow:
+        ls_desc = "甲: 你刷新了最高分！"
+    elif ls_newlow and not ls_newhigh:
+        ls_desc = "癸: 你刷新了最低分！"
+    jdt(qj_rank, qj_trank, "总得分", "分数", "ascending", "分", bw = qj_bw, desc = [ls_desc])
+    os.system("pause > nul")
 
     if qj_rank / qj_trank >= 1:
         print()
@@ -764,7 +780,7 @@ def dm(z_ord, hitdmg_single): # 躲避弹幕。
                     hitcount += 1
                     hitcost = max(0, hitdmg_single * (uniform(0.5, 0.7) if not ls_crit else uniform(1.1, 1.9)))
                     z_sx[z_ord].hp -= hitcost
-                    hits.append(f"red: -{hitcost:.3f}")
+                    hits.append(f"red: -{hitcost:.3f}" if hitcost > 0 else "")
                     if z_sx[z_ord].hp <= 0:
                         os.system("cls")
                         return hitcount
@@ -1177,6 +1193,8 @@ def d_move(num, ex_jdt_list = None):
     ls_slipped = ""
     ls_dizzying = ""
     ls_waiting = ""
+    event_trigger = False
+    d_slip = 0
     global player_existing, maze, player_out, ls_crit
 
     is_chasing = False
@@ -1196,6 +1214,7 @@ def d_move(num, ex_jdt_list = None):
             is_chasing = False # 切换回随机巡逻。
             bf("Dodged.wav", 1)
             ls_crit = False
+            os.system("cls")
     # 目标刚好在当回合出局。
     elif target_z != -1 and not z_sx[target_z].exist:
         d_target[num] = -1
@@ -1251,8 +1270,7 @@ def d_move(num, ex_jdt_list = None):
                 if maze[destination_x][destination_y] == "| _ |":
                     d_slip = uniform(0.19, 0.3) * math.sqrt(d_sx[num].thp * randint(9, 15))
                     ls_slipped = f"D - {num} 摔倒了！他停止活动一回合！"
-                    d_sx[num].hp -= d_slip
-                    jdt(d_sx[num].hp, d_sx[num].thp, f"D - {num}", "hp", "descending", "点", bw = qj_bw, desc = [f"乙: -{d_slip:.3f}"])
+                    d_sx[num].hp -= d_slip                    
                     d_sx[num].jz = 2
                     print()
                     if d_sx[num].hp <= 0:
@@ -1262,7 +1280,7 @@ def d_move(num, ex_jdt_list = None):
                         d_sx[num].hp = 0.001
                         break
                 elif maze[destination_x][destination_y] == "| ^ |":
-                    random_event("d", num)
+                    event_trigger = True                  
                     break
                 elif maze[destination_x][destination_y] == "| → |":
                     ls_waiting = f"D - {num} 发现了出口，他决定守株待兔三回合。在此期间，此处出口无效！"
@@ -1357,10 +1375,12 @@ def d_move(num, ex_jdt_list = None):
             zf(ls_caughtzf, "癸")
         if ls_slipped != "":
             zf(ls_slipped, "丙")
-            jdt(d_sx[num].hp, d_sx[num].thp, f"D - {num}", "hp", "descending", "点", bw = qj_bw)
+            jdt(d_sx[num].hp, d_sx[num].thp, f"D - {num}", "hp", "descending", "点", bw = qj_bw, desc = [f"乙: -{d_slip:.3f}"])
             input()
         if ls_dizzying != "":
             zf(ls_dizzying, "乙")
+        if event_trigger:
+            random_event("d", num)
         break
 
 def random_event(sort, num):
