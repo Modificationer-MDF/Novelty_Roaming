@@ -62,7 +62,7 @@ You! **HAVE BEEN REPLACED!**
 ---
 
 *And she was trapped in that house?*  
-**NO!** I haven't finished it yet! **DO NOT INTERRUPT!**
+**NO!** I haven't finished it yet! **DO NOT INTERRUPT!**  
 *OK. Before proceeding, I've got to confirm one thing: wasn't her brother at the house, too?*  
 That's **JUST** what I'll add next.
 
@@ -89,7 +89,7 @@ That's **JUST** what I'll add next.
 
 ---
 
-*There must be someone who noticed it, right?*
+*There must be someone who noticed it, right?*  
 Actually, not. She was not the only one fallen from the ground. The truth is that
 
 ### Everyone encountered the same scene that day, not just Chen Feng, including her parents and Wang Lili.
