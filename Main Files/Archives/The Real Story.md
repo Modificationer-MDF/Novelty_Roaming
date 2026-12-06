@@ -100,5 +100,44 @@ So the society ended up falling apart.
 
 > [!note]
 > In that anomaly space, the gravitational acceleration was 6.899 times greater than that on the earth. So
-> ### *g'* ≈ 67.614 m/s^2^
+> ### *`g'`* ≈ 67.614 m/s^2^
 > That's why Chen Feng had fallen 11 m before she noticed the hole.
+
+---
+
+# Even Light **CANNOT** Get Rid of the Shackle of Time
+
+- 时间、time、die Zeit、時間、le temps、el tiempo......
+- 小时、hour、die Stunde、時間、l'heure、la hora......
+- 分钟、minute、die Minute、分、la minute、el minuto......
+- 秒、second、die Sekunde、秒、la seconde、el segundo......
+- 日（天）、day、der Tag、日、le jour、el día......
+- 周（星期）、week、die Woche、週、la semaine、la semana......
+- 季、season、die Jahreszeit、季節、la saison、la estación......
+- 年、year、das Jahr、年、l'année、el año......
+- 世纪、century、das Jahrhundert、世紀、le siècle、el siglo......
+
+......  
+
+### *`c`* = 299792458 m/s  
+
+Is there a velocity that is greater than *`c`*?  
+
+......  
+
+As we all know, *`x`* = *`vt`*. So 1 ly = 1 year · *`c`*  
+
+......  
+
+If, I mean if, there's no planet around the Earth in the radius of 10000M ly?  
+The answer is absolutely `false`. Because **the Moon**, **the Uranus**, **the Venus**, **the Jupiter**, **the Mercury**, **the Sun**, **the Neptune** is just near the Earth.  
+
+However,  
+`if (answer) { //?`  
+`chanf.run();`  
+`chanf.init();`  
+`chanf.set_date("2025/1/17");`  
+`chanf_map.render("city", "Mofeng", location = "7°53'42\"N 15°46'52\"E");`  
+`chr nw = character.debut("Notification Withdrawor", location = "7°53'42\"N 15°46'52\"E");`  
+`nw.outfit(upper = [oft[7], oft[11], oft[19]], lower = [oft[23], oft[39], oft[423], oft[32767]]);`  
+`}`
