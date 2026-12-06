@@ -143,8 +143,9 @@ player_hitwall = 0
 player_slipped = 0
 random_dout = 0
 random_zout = 0
+acc_list = []
 
-ls_crit = False
+status_crit = False
 qj_intro = False # 介绍玩法。
 
 current_track = ""
@@ -185,6 +186,7 @@ class D: # 敌人属性。
 
 dx = [-1, 1, 0, 0]
 dy = [0, 0, -1, 1]
+base_ls = list("××××××..................^^***^^..................××××××")
 
 color = {
     "甲": "#00ff00", # Fabulous +
@@ -269,7 +271,7 @@ def output_structure(text, cl, bl):
         cl = "壬"
     elif cl == "癸":
         cl = "癸"
-    elif cl == "descending":
+    elif cl == "down":
         cl = "亥"
     elif cl == "error":
         cl = "错误"
@@ -374,6 +376,13 @@ def jdt(current, total, ch, typ, srt, unit, bw = 80, desc = [""]):
                 ls_cl, ls_txt = i.split(": ")
                 progress.console.print(f"[{color[ls_cl]}] {ls_txt}")
 
+def calc_acc(pos, string):
+    if pos < 0:
+        return 0
+    center = (len(string) - 1) / 2
+    max_dist = center
+    return max(0, 100 - abs(pos - center) * 100 / max_dist)
+
 def fin():
     global player_escaped
     os.system("cls")
@@ -402,6 +411,7 @@ def fin():
     act_score = player_hitwall * ls_s4 + player_slipped * ls_s5 + player_getdizzy * ls_s6
     qj_rank = atk_score + chr_score + mnt_score - act_score
     qj_trank = z_amount * ls_s1 + d_amount * ls_s3 + attack_point * t_playerattack
+    average_acc = sum(acc_list) / len(acc_list) if acc_list else 0
 
     print("————————————————————————————", end = "\n")
     zf("基本情况", "aqua")
@@ -427,12 +437,13 @@ def fin():
     print()
     jdt(chr_score, z_amount * ls_s1, "逃离角色得分", "分数", "ascending", "分", bw = qj_bw)
     os.system("timeout /t 1 > nul")
-    jdt(mnt_score, d_amount * ls_s2, "击败看守者得分", "分数", "ascending", "分", bw = qj_bw)
+    jdt(mnt_score, d_amount * ls_s3, "击败看守者得分", "分数", "ascending", "分", bw = qj_bw)
     os.system("timeout /t 1 > nul")
     jdt(atk_score, attack_point * t_playerattack, "攻击得分", "分数", "ascending", "分", bw = qj_bw)
     os.system("timeout /t 1 > nul")
     jdt(act_score, 1, "行动扣分", "分数", "descending", "分", bw = qj_bw)
     os.system("timeout /t 1 > nul")
+    jdt(average_acc, 100, "总体平均", "ACC", "ascending", "%", bw = qj_bw)
     print()
 
     ls_newhigh = False
@@ -564,22 +575,27 @@ def gj(z_group, d_group):
             continue
 
         # 常规 QTE 和伤害计算。
-        z_acc = mz(z_sx[z].name, d_sx[d_ord].name)
+        z_acc = mz(z_sx[z].name, d_sx[d_ord].name, times = randint(1, 4))
         z_damage = randint(6, 9) + z_sx[z].atk
+        ls_zacc = 0
         print()
-        if fz_lsstring[z_acc] == "*":
-            zf(f"{z_sx[z].name} 打出了暴击！", "乙")
-            player_crit += 1
-            z_damage *= (1 + (z_sx[z].crit - abs(5 - z_acc) / 50) / 10)
-        elif fz_lsstring[z_acc] == "^":
-            zf(f"{z_sx[z].name} 打出了精准的一招。", "丙")
-        elif fz_lsstring[z_acc] == ".":
-            zf(f"{z_sx[z].name} 未能精准命中。", "壬")
-            z_damage *= (1 - abs(5 - z_acc) / 30)
-        elif fz_lsstring[z_acc] == "×" or not z_acc:
-            zf(f"{z_sx[z].name} 落空了。", "癸")
-            player_missed += 1
-            z_damage = 0
+
+        for i in range(len(z_acc)):
+            if base_ls[z_acc[i]] == "*":
+                player_crit += 1
+                z_damage += (z_damage * (1 + (z_sx[z].crit - abs(5 - z_acc[i]) / 50) / 10) / len(z_acc))
+            elif base_ls[z_acc[i]] == "^":
+                z_damage += (z_damage * (1 + z_sx[z].atk / 39) / len(z_acc))
+            elif base_ls[z_acc[i]] == ".":
+                z_damage += (z_damage * (1 - abs(5 - z_acc[i]) / 30) / len(z_acc))
+            elif base_ls[z_acc[i]] == "×" or z_acc[i] <= 0:
+                player_missed += 1
+                z_damage += 0
+            z_damage *= uniform(0.9, 1.1)            
+            ls_zacc += calc_acc(z_acc[i], base_ls)
+
+        ls_zacc /= len(z_acc)
+        acc_list.append(ls_zacc)
 
         d_check = d_sx[d_ord].jc * 3.306 - d_sx[d_ord].fy
         if d_check <= 0:
@@ -588,7 +604,9 @@ def gj(z_group, d_group):
         z_damage = max(0, z_damage)
         d_sx[d_ord].hp -= z_damage
         jdt(d_sx[d_ord].hp, d_sx[d_ord].thp, d_sx[d_ord].name, "hp", "descending", "点", bw = qj_bw, desc = [f"red: -{z_damage:.3f}" if z_damage > 0 else ""])
-        input()
+        print()
+        jdt(round(ls_zacc, 3), 100, "平均", "ACC", "ascending", "%")
+        os.system("pause > nul")
 
         if d_sx[d_ord].hp <= 0:
             zf(f"{d_sx[d_ord].name} 败下阵来。", "甲")
@@ -634,33 +652,40 @@ def gj(z_group, d_group):
         if not z_sx[z_target].exist:
             continue
 
-        d_acc = mz(d_sx[d].name, z_sx[z_target].name)
+        d_acc = mz(d_sx[d].name, z_sx[z_target].name, times = randint(1, 4))
         d_damage = randint(6, 9) + d_sx[d].atk
         dm_enabled = False
+        ls_dacc = 0
         print()
-        if fz_lsstring[d_acc] == "*":
-            zf(f"{d_sx[d].name} 打出了暴击！", "壬")
-            player_crit += 1
-            d_damage *= (1 + (d_sx[d].atk - abs(5 - d_acc) / 50) / 10)
-        elif fz_lsstring[d_acc] == "^":
-            zf(f"{d_sx[d].name} 打出了精准的一招。", "辛")
-        elif fz_lsstring[d_acc] == ".":
-            zf(f"{d_sx[d].name} 未能精准命中。", "乙")
-            d_damage *= (1 - abs(5 - d_acc) / 30)
-        elif fz_lsstring[d_acc] == "×" or d_acc == 0:
-            zf(f"{d_sx[d].name} 落空了。发射弹幕。", "red")
-            dm_enabled = True
-            hitdmg_single = randint(6, 9) + d_sx[d].atk
-            hitdmg_single *= (1 - abs(5 - d_acc) / 30)
-            hitcount = dm(z_target, hitdmg_single)
-            if hitcount > 0:
-                player_missed += 1
-                player_faildm += 1
-                d_damage = hitdmg_single * hitcount
-            else:
+        for i in range(len(d_acc)):
+            if base_ls[d_acc[i]] == "*":
                 player_crit += 1
-                player_cgdm += 1
-                d_damage = 0
+                d_damage += (d_damage * (1 + (d_sx[d].atk - abs(5 - d_acc[i]) / 50) / 10) / len(d_acc))
+            elif base_ls[d_acc[i]] == "^":
+                d_damage += (d_damage * (1 + d_sx[d].atk / 39) / len(d_acc))
+            elif base_ls[d_acc[i]] == ".":
+                d_damage += (d_damage * (1 - abs(5 - d_acc[i]) / 30) / len(d_acc))
+            elif (base_ls[d_acc[i]] == "×" or d_acc[i] <= 0):
+                if dm_enabled == False:
+                    dm_enabled = True
+                    hitdmg_single = randint(6, 9) + d_sx[d].atk
+                    hitdmg_single *= (1 - abs(5 - d_acc[i]) / 30)
+                    hitcount = dm(z_target, hitdmg_single)
+                    if hitcount > 0:
+                        player_missed += 1
+                        player_faildm += 1
+                        d_damage += hitdmg_single * hitcount
+                    else:
+                        player_crit += 1
+                        player_cgdm += 1
+                        d_damage += 0
+                else:
+                    d_damage += 0
+            d_damage *= uniform(0.9, 1.1)
+            ls_dacc += calc_acc(d_acc[i], base_ls)
+
+        ls_dacc /= len(d_acc)
+        acc_list.append(ls_dacc)
 
         if not dm_enabled:
             z_check = z_sx[z_target].jc * 3.306 - z_sx[z_target].fy
@@ -670,7 +695,9 @@ def gj(z_group, d_group):
             d_damage = max(0, d_damage)
             z_sx[z_target].hp -= d_damage
             jdt(z_sx[z_target].hp, z_sx[z_target].thp, z_sx[z_target].name, "hp", "ascending", "点", bw = qj_bw, desc = [f"red: -{d_damage:.3f}" if d_damage > 0 else ""])
-            input()
+            print()
+            jdt(round(ls_dacc, 3), 100, "平均", "ACC", "ascending", "%")
+            os.system("pause > nul")
 
         if z_sx[z_target].hp <= 0:
             zf(f"{z_sx[z_target].name} 败下阵来。", "癸")
@@ -702,15 +729,15 @@ def gj(z_group, d_group):
     os.system("cls")
 
 def dm(z_ord, hitdmg_single): # 躲避弹幕。
-    bw = (20 if not ls_crit else 15) # 宽度。
-    bh = (20 if not ls_crit else 15) # 高度。
+    bw = (20 if not status_crit else 15) # 宽度。
+    bh = (20 if not status_crit else 15) # 高度。
     px, py = bw // 2, bh // 2
     
     # 存储弹幕 [x, y, dx, dy, color, kr]
     bullets = [] 
     hitcount = 0 # 累计被击中的次数。
     start_time = time.time()
-    duration = (uniform(5, 8) if not ls_crit else uniform(9, 11))  # 持续时间。
+    duration = (uniform(5, 8) if not status_crit else uniform(9, 11))  # 持续时间。
     hits = []
 
     # 初始化第一波弹幕生成计时器。
@@ -753,7 +780,7 @@ def dm(z_ord, hitdmg_single): # 躲避弹幕。
                     bullets.append([0, randint(0, bh - 1), 1, 0, "red", randint(11, 39)])
                 elif fx == 3: # 右。
                     bullets.append([bw - 1, randint(0, bh - 1), -1, 0, "red", randint(11, 39)])
-            next_spawn_time = current_time + (uniform(0.14, 0.25) if not ls_crit else uniform(0.07, 0.19))
+            next_spawn_time = current_time + (uniform(0.14, 0.25) if not status_crit else uniform(0.07, 0.19))
 
         if kb.is_pressed("up"): py = max(0, py-1)
         if kb.is_pressed("down"): py = min(bh-1, py+1)
@@ -779,7 +806,7 @@ def dm(z_ord, hitdmg_single): # 躲避弹幕。
                 else:
                     # 普通或追踪弹幕伤害。
                     hitcount += 1
-                    hitcost = max(0, hitdmg_single * (uniform(0.5, 0.7) if not ls_crit else uniform(1.1, 1.9)))
+                    hitcost = max(0, hitdmg_single * (uniform(0.5, 0.7) if not status_crit else uniform(1.1, 1.9)))
                     z_sx[z_ord].hp -= hitcost
                     hits.append(f"red: -{hitcost:.3f}" if hitcost > 0 else "")
                     if z_sx[z_ord].hp <= 0:
@@ -818,13 +845,13 @@ def dm(z_ord, hitdmg_single): # 躲避弹幕。
             print()
         
         # 渲染 UI（倒计时、HP、KR 状态）。
-        jdt(duration - (current_time - start_time), duration, "Danmaku", "time remaining", "descending", "秒")
+        jdt(duration - (current_time - start_time), duration, "弹幕", "持续时间", "descending", "秒")
         print()
         
         # KR 状态下，显示特殊进度条和 [KR] 标记。
         if z_sx[z_ord].kr > 0:
             jdt(z_sx[z_ord].hp, z_sx[z_ord].thp, f"[KR] {z_sx[z_ord].name}", "hp", "ascending", "点", bw = qj_bw, desc = hits if len(hits) > 0 else "")
-            jdt(z_sx[z_ord].kr, z_sx[z_ord].kr_timer_max, "KR", "time remaining", "descending", "帧", bw = qj_bw)
+            jdt(z_sx[z_ord].kr, z_sx[z_ord].kr_timer_max, "KR", "持续时间", "descending", "帧", bw = qj_bw)
         else:
             jdt(z_sx[z_ord].hp, z_sx[z_ord].thp, f"{z_sx[z_ord].name}", "hp", "ascending", "点", bw = qj_bw, desc = hits if len(hits) > 0 else "")
 
@@ -872,10 +899,10 @@ def bf(track, l):
     except pgm.error:
         pass
 
-def mz(me, enemy):
-    global fz_lsstring, ls_range, t_playerattack
+def mz(me, enemy, times = 1):
+    global ls_range, t_playerattack
 
-    t_playerattack += 1
+    t_playerattack += times
     os.system("cls")
     print(fr"""      攻方                                防方""")
     cl_print(f"""      {me}                               {enemy}""", "yellow", "")
@@ -892,52 +919,46 @@ def mz(me, enemy):
 //   ||   \\                            //   ||   \\
 """)
     print("按下 Shift 攻击。")
-    ls_string = list("××××××..................^^***^^..................××××××")
-    fz_lsstring = ls_string[:]
-    ls_range = len(ls_string)
-    pressed = False
 
-    sys.stdout.write("".join(ls_string))
-    sys.stdout.flush()
+    ls_range = len(base_ls)
 
-    mz_order = randint(0, 1)
+    l = [-1] * times
 
-    if mz_order:
-        l = 0
-        for i in range(ls_range):
-            if l > 0:
-                ls_string[l - 1] = "."
-            ls_string[l] = "|"
+    for i in range(times):
+        speed = uniform(1, 1.4)
+        while kb.is_pressed("shift"):
+            time.sleep(0.01)
 
-            sys.stdout.write("\r" + "".join(ls_string))
+        pressed = False
+        current_ls = base_ls[:]
+
+        mz_order = randint(0, 1)
+
+        if mz_order == 1:
+            start_p, end_p, step = 0, ls_range, 1
+        else:
+            start_p, end_p, step = ls_range - 1, -1, -1
+
+        for p in range(start_p, end_p, step):
+            if p != start_p:
+                current_ls[p - step] = base_ls[p - step]
+
+            current_ls[p] = "|"
+
+            sys.stdout.write("\r" + "".join(current_ls))
             sys.stdout.flush()
-
-            l = (l + 1) % ls_range
-            time.sleep(0.025)
 
             if kb.is_pressed("shift"):
                 pressed = True
-                break
-    else:
-        ls_string = ls_string[::-1]
-        l = ls_range - 1
-        for j in range(ls_range - 1, -1, -1):
-            if l < ls_range - 1:
-                ls_string[l + 1] = "."
-            ls_string[l] = "|"
-
-            sys.stdout.write("\r" + "".join(ls_string))
-            sys.stdout.flush()
-
-            l = (l - 1) % ls_range
-            time.sleep(0.025)
-
-            if kb.is_pressed("shift"):
-                pressed = True
+                l[i] = p
                 break
 
-    if pressed == False:
-        l = 0
+            time.sleep(0.025 / speed)
+
+        if not pressed:
+            l[i] = -1
+
+        print()
 
     return l
 
@@ -990,6 +1011,7 @@ def z_move(num, ex_jdt_list = None):
             zf(f"Z - {num} 不小心踩进了水洼并摔倒了！他停止活动一回合！", "辛")
             z_sx[num].hp -= z_slip
             jdt(z_sx[num].hp, z_sx[num].thp, f"Z - {num}", "hp", "ascending", "点", bw = qj_bw, desc = [f"壬: -{z_slip:.3f}"])
+            os.system("pause > nul")
             z_sx[num].jz = 2
             chase(num, False) # 招引看守者。
             player_slipped += 1
@@ -1109,10 +1131,10 @@ def z_move(num, ex_jdt_list = None):
             print()
             qj_intro = True
 
-        if player_existing > 1 and ls_crit == False:
+        if player_existing > 1 and status_crit == False:
             print(f"已走 {player_step} 步。还有 {player_existing} 名角色在场，共 {z_amount} 名；还有 {monitor_existing} 名看守者在场，共 {d_amount} 名。")
         else:
-            if ls_crit:
+            if status_crit:
                 cl_print(f"收债。", "watergreen", "\n")
             cl_print(f"已走 {player_step} 步！还有 {player_existing} 名角色在场，共 {z_amount} 名；还有 {monitor_existing} 名看守者在场，共 {d_amount} 名！", "red", "\n")
 
@@ -1196,7 +1218,7 @@ def d_move(num, ex_jdt_list = None):
     ls_waiting = ""
     event_trigger = False
     d_slip = 0
-    global player_existing, maze, player_out, ls_crit
+    global player_existing, maze, player_out, status_crit
 
     is_chasing = False
     target_z = d_target[num]
@@ -1214,7 +1236,7 @@ def d_move(num, ex_jdt_list = None):
             d_turns[num] = 0
             is_chasing = False # 切换回随机巡逻。
             bf("Dodged.wav", 1)
-            ls_crit = False
+            status_crit = False
             os.system("cls")
     # 目标刚好在当回合出局。
     elif target_z != -1 and not z_sx[target_z].exist:
@@ -1223,7 +1245,7 @@ def d_move(num, ex_jdt_list = None):
         d_turns[num] = 0
         is_chasing = False
         bf("Dodged.wav", 1)
-        ls_crit = False
+        status_crit = False
 
     while True:
         if d_sx[num].energy - 2 <= 0:
@@ -1435,6 +1457,9 @@ def random_event(sort, num):
             if randint(1, 9) <= 3:
                 ls_opt = [randint(0, 1), randint(0, 1)] # 0：淘汰一名敌人；1：淘汰一名角色。
                 if (ls_opt[0] == 1) or (ls_opt[1] == 0 and sort == "z"):
+                    if d_amount <= 0:
+                        zf("无事发生。", "text")
+                        return
                     while True:
                         ls_dord = randint(0, d_amount - 1)
                         if monitor_out == d_amount:
@@ -1450,6 +1475,9 @@ def random_event(sort, num):
                             random_dout += 1
                             break
                 elif (ls_opt[0] == 0) or (ls_opt[1] == 1 and sort == "d"):
+                    if z_amount <= 0:
+                        zf("无事发生。", "text")
+                        return
                     while True:
                         ls_zord = randint(0, z_amount - 1)
                         if player_out == z_amount:
@@ -1468,14 +1496,14 @@ def random_event(sort, num):
                 zf("无事发生。", "text")
 
         case 5: # 障碍物消失或恢复部分 HP / 精力。
-            if o_amount == 0:
+            if o_amount != 0:
                 ls_diso = randint(1, o_amount)
                 o_amount = max(0, o_amount - ls_diso)
                 zf(f"放眼望去，地图上消失了 {ls_diso} 个障碍物！", "丁")
             else:
                 hp_recover() if randint(1, 2) == 1 else energy_recover()
         case 6: # 水洼消失或恢复部分 HP / 精力。
-            if w_amount == 0:
+            if w_amount != 0:
                 ls_disw = randint(1, w_amount)
                 w_amount = max(0, w_amount - ls_disw)
                 zf(f"放眼望去，地图上消失了 {ls_disw} 个水洼！", "丙")
@@ -1485,8 +1513,8 @@ def random_event(sort, num):
             energy_recover()
 
 def chase(z_idx, emer = False): # 紧急状态：出口附近。
-    global ls_crit
-    ls_crit = True
+    global status_crit
+    status_crit = True
     if emer:
         for i in range(d_amount):
             if d_sx[i].exist:
@@ -1508,10 +1536,61 @@ def chase(z_idx, emer = False): # 紧急状态：出口附近。
             d_turns[nearest_d] = 0   # 重置追踪回合。
             d_speed[nearest_d] = 0
 
+def reset_everything():
+    global z_sx, d_sx, z_x, z_y, d_x, d_y, maze
+    global o_amount, w_amount, r_amount, e_amount
+    global o_x, o_y, w_x, w_y, r_x, r_y, e_x, e_y
+    global d_target, d_speed, d_turns
+    global player_out, player_escaped, player_step, player_cgdm, player_crit, player_existing, player_faildm, player_getdizzy, player_slipped, player_hitwall, player_missed, t_playerattack
+    global monitor_out, monitor_existing
+    global status_crit
+    global z_amount, d_amount
+
+    z_sx = []
+    d_sx = []
+    z_x = []
+    z_y = []
+    d_x = []
+    d_y = []
+    maze = []
+    o_amount = 0
+    w_amount = 0
+    r_amount = 0
+    e_amount = 0
+    o_x = []
+    o_y = []
+    w_x = []
+    w_y = []
+    r_x = []
+    r_y = []
+    e_x = []
+    e_y = []
+    d_target = [-1] * 99
+    d_speed = [0] * 99
+    d_turns = [0] * 99
+    player_out = 0
+    player_escaped = 0
+    player_step = 0
+    player_getdizzy = 0
+    player_slipped = 0
+    player_hitwall = 0
+    player_missed = 0
+    player_crit = 0
+    player_faildm = 0
+    player_cgdm = 0
+    t_playerattack = 0
+    player_existing = 0
+    monitor_existing = 0
+    monitor_out = 0
+    status_crit = False
+    z_amount = 0
+    d_amount = 0
+
 def tutorial():
     # 补全所有核心逻辑和统计相关的全局变量
+    bf("Taking a Nap in the Jungle.mp3", -1)
     global qj_intro, maze, z_sx, d_sx, z_x, z_y, d_x, d_y, maze_size
-    global player_step, player_existing, monitor_existing, ls_crit
+    global player_step, player_existing, monitor_existing, status_crit
     global o_amount, w_amount, r_amount, e_amount
     global o_x, o_y, w_x, w_y, r_x, r_y, e_x, e_y
     global d_target, d_speed, d_turns
@@ -1523,20 +1602,8 @@ def tutorial():
     qj_bw = 80
     qj_intro = True
     maze_size = 10
-    player_step = 0
-    ls_crit = False
     
-    player_out = 0
-    monitor_out = 0
-    player_escaped = 0
-    player_hitwall = 0
-    player_slipped = 0
-    player_getdizzy = 0
-    player_missed = 0
-    player_crit = 0
-    player_faildm = 0
-    player_cgdm = 0
-    t_playerattack = 0
+    reset_everything()
 
     # 辅助函数：快速重置迷宫和实体状态
     def setup_maze(z_count, d_count, z_pos, d_pos, obs=[], water=[], events=[], exits=[]):
@@ -1612,10 +1679,10 @@ def tutorial():
     while ls_turns < 4:
         os.system("cls")
         
-        z_move(0, [{"current": ls_turns, "total": 4, "ch": "", "typ": "进度", "srt": "ascending", "unit": "回合"}])
+        z_move(0, [{"current": ls_turns, "total": 4, "ch": "当前", "typ": "进度", "srt": "ascending", "unit": "回合"}])
         ls_turns += 1
         
-        z_move(1, [{"current": ls_turns, "total": 4, "ch": "", "typ": "进度", "srt": "ascending", "unit": "回合"}])
+        z_move(1, [{"current": ls_turns, "total": 4, "ch": "当前", "typ": "进度", "srt": "ascending", "unit": "回合"}])
         ls_turns += 1
 
     os.system("cls")
@@ -1651,7 +1718,7 @@ def tutorial():
     setup_maze(1, 0, [(1,1)], [], obs=obs, water=water, events=events)
     
     for i in range(5):
-        z_move(0, [{"current": i, "total": 5, "ch": "", "typ": "进度", "srt": "ascending", "unit": "回合"}])
+        z_move(0, [{"current": i, "total": 5, "ch": "当前", "typ": "进度", "srt": "ascending", "unit": "回合"}])
 
     os.system("cls")
     zf("当你在迷宫里漫游时，要注意躲避墙壁和障碍物，不要撞上去！", "aqua")
@@ -1674,7 +1741,7 @@ def tutorial():
     
     os.system("cls")
     for i in range(3):
-        z_move(0, [{"current": i, "total": 3, "ch": "", "typ": "进度", "srt": "ascending", "unit": "回合"}])
+        z_move(0, [{"current": i, "total": 3, "ch": "当前", "typ": "进度", "srt": "ascending", "unit": "回合"}])
         for j in range(5):
             d_move(j)
 
@@ -1707,6 +1774,11 @@ if __name__ == "__main__":
             tutorial()
         else:
             os.system("cls")
+
+    pgm.mixer.music.stop()
+    pgm.mixer.music.unload()
+
+    reset_everything()
 
     maze_size = zs(zf("矩阵规模？（k × k 的正方形）", "inp"), 5, 20)
     qj_bw = zf("进度条宽度（默认 80）？", "inp")
@@ -1744,9 +1816,7 @@ if __name__ == "__main__":
     sf_zenergy = xz("是否使用随机生成的精力？（范围在 5 到 59 之间）", ["是。", "否。"])
     
     for i in range(z_amount):
-        if sf_zhp == "1": # 随机 HP。
-            z_sx[i].thp = randint(30, 999)
-        else: # 自行输入 HP。
+        if sf_zhp == "2": # 自行输入 HP。
             if z_amount == 1: # 一位玩家。
                 while True:
                     ls_zhp1 = zs(zf("角色起始 HP？", "inp"), 1, float("inf"))
@@ -1769,13 +1839,13 @@ if __name__ == "__main__":
                     else:
                         z_sx[i].thp = ls_zhp2
                         break
-                    
+        else: # 随机 HP。
+            z_sx[i].thp = randint(30, 999)
+            
         z_sx[i].hp = z_sx[i].thp        
 
     for j in range(z_amount):
-        if sf_zenergy == "1": # 随机精力。
-            z_sx[j].tenergy = randint(5, 59)
-        else:
+        if sf_zenergy == "2":
             while True:
                 if z_amount == 1: # 一位玩家。
                     ls_zenergy = zs(zf("角色起始精力？", "inp"), 1, float("inf"))
@@ -1790,6 +1860,8 @@ if __name__ == "__main__":
                 else:
                     z_sx[j].tenergy = ls_zenergy
                     break        
+        else: # 随机精力。
+            z_sx[j].tenergy = randint(5, 59)
 
         z_sx[j].energy = z_sx[j].tenergy
 
@@ -1798,33 +1870,33 @@ if __name__ == "__main__":
     sf_denergy = xz("是否使用随机生成的看守者精力？（范围在 5 到 59 之间）", ["是。", "否。"])
     
     for j in range(d_amount):
-        if sf_dhp == "1":
-            d_sx[j].thp = randint(30, 999)
-        else:
+        if sf_dhp == "2":
             if d_amount == 1:
                 d_sx[j].thp = zs(zf("看守者起始 HP？", "inp"), 1, float("inf"))
             else:
                 d_sx[j].thp = zs(zf(f"第 {j + 1} 位看守者的起始 HP？", "inp"), 1, float("inf"))
+        else:
+            d_sx[j].thp = randint(30, 999)
         d_sx[j].hp = d_sx[j].thp
 
     for k in range(d_amount):
-        if sf_denergy == "1":
-            d_sx[k].tenergy = randint(5, 59)
-        else:
+        if sf_denergy == "2":
             if d_amount == 1:
                 d_sx[k].tenergy = zs(zf("看守者起始精力？", "inp"), 1, float("inf"))
             else:
                 d_sx[k].tenergy = zs(zf(f"第 {k + 1} 位看守者的起始精力？", "inp"), 1, float("inf"))
+        else:
+            d_sx[k].tenergy = randint(5, 59)
         d_sx[k].energy = d_sx[k].tenergy
     os.system("cls")
 
-    for ls in range(z_amount): # 随机分配角色的位置。
+    for _ in range(z_amount): # 随机分配角色的位置。
         ls_zx = randint(0, maze_size - 1)
         ls_zy = randint(0, maze_size - 1)
         z_x.append(ls_zx)
         z_y.append(ls_zy)
 
-    for ls in range(d_amount): # 随机分配监视者的位置。
+    for _ in range(d_amount): # 随机分配监视者的位置。
         ls_dx = randint(0, maze_size - 1)
         ls_dy = randint(0, maze_size - 1)
         d_x.append(ls_dx)
@@ -1867,7 +1939,7 @@ if __name__ == "__main__":
     e_x = []
     e_y = []
 
-    for i in range(o_amount):
+    for _ in range(o_amount):
         while True:
             ls_ox = randint(0, maze_size - 1)
             ls_oy = randint(0, maze_size - 1)
@@ -1876,7 +1948,7 @@ if __name__ == "__main__":
                 o_y.append(ls_oy)
                 break
 
-    for i in range(w_amount):
+    for _ in range(w_amount):
         while True:
             ls_wx = randint(0, maze_size - 1)
             ls_wy = randint(0, maze_size - 1)
@@ -1885,7 +1957,7 @@ if __name__ == "__main__":
                 w_y.append(ls_wy)
                 break
 
-    for i in range(r_amount):
+    for _ in range(r_amount):
         while True:
             ls_rx = randint(0, maze_size - 1)
             ls_ry = randint(0, maze_size - 1)
@@ -1894,7 +1966,7 @@ if __name__ == "__main__":
                 r_y.append(ls_ry)
                 break
 
-    for i in range(e_amount):
+    for _ in range(e_amount):
         while True:
             ls_ex = randint(0, maze_size - 1)
             ls_ey = randint(0, maze_size - 1)
@@ -1996,7 +2068,7 @@ try:
             d_sx[b].jz -= 1
 
         if player_existing == 1:
-            ls_crit = True
+            status_crit = True
 
             lone_z = -1
             for a in range(z_amount):
@@ -2011,16 +2083,16 @@ try:
                         d_turns[b] = 0  # 不放弃。
                         d_speed[b] = 1
 
-        if ls_crit:
+        if status_crit:
             bf("Critical DEBT!!!.mp3", -1)
-        elif ls_crit == False:
+        elif status_crit == False:
             bf("Morbin Time!.mp3", -1)
 except KeyboardInterrupt:
     fin()
     sys.exit(1)
 
 os.system("cls")
-if ls_crit:
+if status_crit:
     bf("Dodged.wav", 1)
 
 fin()

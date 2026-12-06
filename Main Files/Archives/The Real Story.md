@@ -1,0 +1,104 @@
+# Before the Story
+
+*~~"Hello, can you hear me?"~~*  
+That's too usual, let's make some unique beginnings.  
+
+*~~"Once upon a time, there was an exceptional planet which..."~~*  
+Wait a second! I'm not telling historical tales!  
+*~~What?! Are you kidding me? Check the date please?!! 1960s~~*  
+Shut up!
+
+*~~"こんにちは、我是 Modificationer、Xin Chào!"~~*  
+Wait! Keep only ONE language!  
+*Well, I've run out of my ideas.*  
+Then let me TAKE OVER!!!  
+You! **HAVE BEEN REPLACED!**
+
+---
+
+> (1966/5/15, 9 : 16, Sunday)  
+> *On the field of Laiwang county, Mofeng city.*  
+> Chen Laifu: "Chen Feng, your mama and I will leave for business. Take care of yourself these days."  
+> Wu Linghui: "Don't forget to *pick up the phone*, we *may* dial you sometimes."  
+> Chen Feng: "Got it! Papa, mama, I'll miss you!"  
+> *Chen Feng hugged Chen Laifu and Wu Linghui. After the last goodbye, Chen Feng saw her parents off.*  
+
+> (9 : 19)  
+> Chen Feng: "Alas! What a lonely morning again!"  
+> *As usual, Chen Feng picked up her pencil and decided to deal with schoolwork.*  
+> *Maths, again! Maths is always her cause of "headache".*  
+
+> (10 : 25)  
+> *An hour later, she just finished 4 problems.*
+> *Meanwhile, Wang Lili, one of Chen Feng's friends, came to her home gate cheerfully.*  
+> Wang Lili: "Chen Feng, time to hang out! There's a new **MARKET** opening near our town!"  
+> Chen Feng: "Oh sorry, I'm occupied now."  
+> ......  
+
+> (10 : 26)  
+> *Wang Lili came up with a smart idea.*  
+> Wang Lili: "Oh! My uncle has just got a new job there, and he promised me to buy a new pair of shoes for you if you come along."  
+> *Chen Feng wasn't interested in outfits. She just wanted to finish her homework so that she could help her brother out in the field. It was Sunday but she ought to work, in the field.*  
+> Wang Lili: "Feng-feng, won't you come with me?"  
+> Chen Feng: "Er... Maybe... Next weekend? I've got **TONS** of homework."  
+
+> (10 : 27)  
+> *Wang Lili did not believe. However, she still planned to go there alone since she could get that pair of shoes instead.*  
+> ......  
+
+> (14 : 25)  
+> *Chen Feng was taking a break at house after farming. At the moment, the telephone in the living-room rang.*  
+> ***Ding-ling-ling......***  
+> *Chen Feng hurried to pick up the phone without thinking twice, thrilled and believeing that it was from her parents. Yet she got punched by the reality.*  
+> *Unpleasant noise came out from the telephone, resonating the room with that mysterious sound.*
+> *Chen Feng was frightened. After having a glimpse of the phone number, she acknowledged that she had just made a severe mistake.*  
+
+>### *"1425 5421 1966 3991 2025 1139 2564"*
+
+> *Filled with misery, Chen Feng grasped the telephone and managed to put it down. However, there was an unknown force (maybe magnetic force?) resisting her from hanging it down.*  
+> *Suddenly, the ground began to shake, the walls began to decay. The doors had secretly closed, so tightly.*  
+> *Chen Feng knocked hard on the door, but it didn't seem to make a difference...*
+
+---
+
+*And she was trapped in that house?*  
+**NO!** I haven't finished it yet! **DO NOT INTERRUPT!**
+*OK. Before proceeding, I've got to confirm one thing: wasn't her brother at the house, too?*  
+That's **JUST** what I'll add next.
+
+---
+
+> (14 : 26)  
+> ......  
+> *Of course, she had the key to the door. And when she opened the door, the outside world astonished her.*  
+> ### *The house is floating? In chaotic fragments?*
+> ......  
+> ***ACTUALLY, NOT.***  
+> *A strong shoot of light shed on her, exposing her completely in the white world: no ice, no water, no lands; but void, and the eternal light.*  
+
+> (14 : 27)  
+> *The floor of the house quaked much more frequently and violently, making it significantly harder for her to keep balance.*  
+> *She was away from the edge of the house, trembling in fear.*  
+
+> ***"Squard!"***
+> *A giant hole formed beneath Chen Feng, which she didn't noticed. When she caught sight of it, it was too late. She had fallen from her house, for nearly 11 meters."  
+
+> *Then she was forever absent, from her class, her school, her family, and the society."*  
+
+> *She ended up like her name — 尘封, permanently disappeareed...?*
+
+---
+
+*There must be someone who noticed it, right?*
+Actually, not. She was not the only one fallen from the ground. The truth is that
+
+### Everyone encountered the same scene that day, not just Chen Feng, including her parents and Wang Lili.
+
+So the society ended up falling apart.
+
+---
+
+> [!note]
+> In that anomaly space, the gravitational acceleration was 6 times greater than that on the earth. So
+> ### *g'* ≈ 58.8 m/s^2^
+> That's why Chen Feng had fallen 11 m before she noticed the hole.
