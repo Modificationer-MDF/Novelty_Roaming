@@ -99,6 +99,6 @@ So the society ended up falling apart.
 ---
 
 > [!note]
-> In that anomaly space, the gravitational acceleration was 6 times greater than that on the earth. So
-> ### *g'* ≈ 58.8 m/s^2^
+> In that anomaly space, the gravitational acceleration was 6.899 times greater than that on the earth. So
+> ### *g'* ≈ 67.614 m/s^2^
 > That's why Chen Feng had fallen 11 m before she noticed the hole.
