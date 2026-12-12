@@ -133,11 +133,37 @@ If, I mean if, there's no planet around the Earth in the radius of 10000M ly?
 The answer is absolutely `false`. Because **the Moon**, **the Uranus**, **the Venus**, **the Jupiter**, **the Mercury**, **the Sun**, **the Neptune** is just near the Earth.  
 
 However,  
-`if (answer) { //?`  
-`chanf.run();`  
+`if (answer) {`  
 `chanf.init();`  
-`chanf.set_date("2025/1/17");`  
-`chanf_map.render("city", "Mofeng", location = "7°53'42\"N 15°46'52\"E");`  
+`chanf.set_date("2025/1/17 6:47:52");`  
+
+`map mp = chanf_map.render("city", "Mofeng", location = "7°53'42\"N 15°46'52\"E");`  
 `chr nw = character.debut("Notification Withdrawor", location = "7°53'42\"N 15°46'52\"E");`  
 `nw.outfit(upper = [oft[7], oft[11], oft[19]], lower = [oft[23], oft[39], oft[423], oft[32767]]);`  
+`scn mf_nw = chanf.new_scene(background = mp, character = nw);`  
+`chanf.execute(mf_nw);`  
+`}`
+
+`nw.action.wake_up();`  
+`nw.body.left_eye.open(duration = 100, easing = "ease-in");`  
+`nw.body.right_eye.open(duration = 101, easing = "ease-in");`  
+`nw.emotion.add(["shocked"], duration = 1000);`  
+`nw.action.speak(text = "Where am I?", speed = [2, 4], easing = "cubic-bezier(0.53, 0.2, 0.66, 1.02)");`  
+`nw.body.head.rotate(degree = 45, duration = 502, easing = "cubic-bezier(0.33, 0.99, 0.66, 0.97)");`
+
+`chanf.set_date("2025/1/17 22:00:59");`  
+`nw.teleport(destination = "0°'0\0"N 0°0'0\"E", duration = 1425, easing = "cubic-bezier(0, 0.95, 0, 0.99)");`  
+
+`try {`  
+`nw.apply_force(direction = "vertical", size = "1e8 N", duration = 66666);`  
+`} catch (...) {`  
+`nw.apply_acceleration(direction = "vertical", size = "1e8 m/s^2", duration = 99999);`  
+`}`
+
+`chanf.set_date("2025/1/17 22:05:30");`  
+`if (nw.is_drown) {`  
+`chanf.shutdown();`  
+`} else {`  
+`sudo nw.erase();`  
+`chanf.shutdown();`  
 `}`
