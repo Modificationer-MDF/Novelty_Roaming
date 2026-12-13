@@ -3,14 +3,15 @@
 *~~"Hello, can you hear me?"~~*  
 That's too usual, let's make some unique beginnings.  
 
-*~~"Once upon a time, there was an exceptional planet which..."~~*  
+*~~"Once upon a time, there was a surreal planet which..."~~*  
 Wait a second! I'm not telling historical tales!  
-*~~What?! Are you kidding me? Check the date please?!! 1960s~~*  
-Shut up!
+*~~What?! Are you kidding me? Check the date please?!! 1960s...~~*  
+**Shut up! Listen to me! Okay?**  
+*Fine.*
 
 *~~"こんにちは、我是 Modificationer、Xin Chào!"~~*  
 Wait! Keep only ONE language!  
-*Well, I've run out of my ideas.*  
+*What the hell? Are you mad? This, is the third time that you've interrupted...*  
 Then let me TAKE OVER!!!  
 You! **HAVE BEEN REPLACED!**
 
@@ -53,7 +54,7 @@ You! **HAVE BEEN REPLACED!**
 > *Unpleasant noise came out from the telephone, resonating the room with that mysterious sound.*
 > *Chen Feng was frightened. After having a glimpse of the phone number, she acknowledged that she had just made a severe mistake.*  
 
->### *"1425 5421 1966 3991 2025 1139 2564"*
+> ### *"1425 5421 1966 3991 2025 1139 2564"*
 
 > *Filled with misery, Chen Feng grasped the telephone and managed to put it down. However, there was an unknown force (maybe magnetic force?) resisting her from hanging it down.*  
 > *Suddenly, the ground began to shake, the walls began to decay. The doors had secretly closed, so tightly.*  
@@ -130,40 +131,59 @@ As we all know, *`x`* = *`vt`*. So 1 ly = 1 year · *`c`*
 ......  
 
 If, I mean if, there's no planet around the Earth in the radius of 10000M ly?  
-The answer is absolutely `false`. Because **the Moon**, **the Uranus**, **the Venus**, **the Jupiter**, **the Mercury**, **the Sun**, **the Neptune** is just near the Earth.  
+The `answer` is absolutely `false`. Because **the Moon**, **the Uranus**, **the Venus**, **the Jupiter**, **the Mercury**, **the Sun**, **the Neptune** is just near the Earth.  
 
 However,  
-`if (answer) {`  
-`chanf.init();`  
-`chanf.set_date("2025/1/17 6:47:52");`  
 
-`map mp = chanf_map.render("city", "Mofeng", location = "7°53'42\"N 15°46'52\"E");`  
-`chr nw = character.debut("Notification Withdrawor", location = "7°53'42\"N 15°46'52\"E");`  
-`nw.outfit(upper = [oft[7], oft[11], oft[19]], lower = [oft[23], oft[39], oft[423], oft[32767]]);`  
-`scn mf_nw = chanf.new_scene(background = mp, character = nw);`  
-`chanf.execute(mf_nw);`  
-`}`
+	section initialize:
+		chanf.init();
+		modify chanf.time = "2025/1/17 6:47:52";
 
-`nw.action.wake_up();`  
-`nw.body.left_eye.open(duration = 100, easing = "ease-in");`  
-`nw.body.right_eye.open(duration = 101, easing = "ease-in");`  
-`nw.emotion.add(["shocked"], duration = 1000);`  
-`nw.action.speak(text = "Where am I?", speed = [2, 4], easing = "cubic-bezier(0.53, 0.2, 0.66, 1.02)");`  
-`nw.body.head.rotate(degree = 45, duration = 502, easing = "cubic-bezier(0.33, 0.99, 0.66, 0.97)");`
+		map mp = chanf_map.render(name = "Mofeng City", location = "7°53'42\"N 15°46'52\"E");
+		chr nw = character.debut(name = "Notification Withdrawor", location = "7°53'42\"N 15°46'52\"E");
+		nw.outfit(upper = [oft[7], oft[11], oft[19]], lower = [oft[23], oft[39], oft[423], oft[32767]]);
+		scn mf_nw = chanf.new_scene();
+		mf_nw.appearance = mp;
+		mf_nw.append(nw);
+		chanf.load(mf_nw);
 
-`chanf.set_date("2025/1/17 22:00:59");`  
-`nw.teleport(destination = "0°'0\0"N 0°0'0\"E", duration = 1425, easing = "cubic-bezier(0, 0.95, 0, 0.99)");`  
+	if (answer) terminal.execute(initialize);
 
-`try {`  
-`nw.apply_force(direction = "vertical", size = "1e8 N", duration = 66666);`  
-`} catch (...) {`  
-`nw.apply_acceleration(direction = "vertical", size = "1e8 m/s^2", duration = 99999);`  
-`}`
+Now, it's time to witness the origin point of the story.
 
-`chanf.set_date("2025/1/17 22:05:30");`  
-`if (nw.is_drown) {`  
-`chanf.shutdown();`  
-`} else {`  
-`sudo nw.erase();`  
-`chanf.shutdown();`  
-`}`
+	section nw_1:
+		nw.action.wake_up();
+		nw.body.left_eye.open(duration = 100, easing = "ease-in");
+		nw.body.right_eye.open(duration = 101, easing = "ease-in");
+		nw.emotion.add(["shocked"], duration = 1000);
+		nw.action.speak(text = "Where am I?", speed = [2, 4], easing = "cubic-bezier(0.53, 0.2, 0.66, 1.02)");
+		nw.body.head.rotate(degree = 45, duration = 502, easing = "cubic-bezier(0.33, 0.99, 0.66, 0.97)");
+
+	if (initialize.finish) terminal.execute(nw_1);
+
+	section nw_2:
+		modify chanf.time = "2025/1/17 22:00:59";
+		nw.teleport(destination = "0°'0\0"N 0°0'0\"E", duration = 1425, easing = "cubic-bezier(0, 0.95, 0, 0.99)");
+
+	if (nw_1.finish) terminal.execute(nw_2);
+
+	section nw_3:
+		try {
+			nw.apply_force(direction = "vertical down", size = "1e8 N", duration = 66666);
+		} catch (...) {
+			nw.apply_acceleration(direction = "vertical down", size = "1e8 m/s^2", duration = 99999);
+		}
+
+	if (nw_2.finish) terminal.execute(nw_3);
+
+	if (nw_3.finish) {
+		if (nw.is_drown) {
+			chanf.shutdown();
+		} else {
+			sudo nw.erase();
+			chanf.shutdown();
+		}
+	}
+
+Nothing serious. It's just a simple test. 
+### Isn't it?
