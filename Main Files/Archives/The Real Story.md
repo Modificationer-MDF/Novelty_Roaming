@@ -200,7 +200,7 @@ Nothing serious. It's just a simple test.
 	terminal.execute(simple_test);
 
 	section ls_1:
-		nw.apply_force(direction = "vertical up", size = "6024 N", duration = randint(507, 4044));
+		nw.apply_force(direction = "vertical up", size = "6042 N", duration = randint(507, 4044));
 
 	waitfor (simple_test.finish) terminal.execute(ls_1);
 
@@ -293,7 +293,7 @@ I acknowledged. Now, let's just go back to the point.
 
 ---
 
-> *Notif, W. Drawer, one of the oh-ohs (her parents always call her this), who was born on 2010/11/25, was on the way home.*  
+> *Notif, W. Drawor, one of the oh-ohs (her parents always call her this), who was born on 2010/11/25, was on the way home.*  
 > *Junior high school wasn't easy, she had to spare no effort.*
 >
 > *She wasn't alone. Li JIaxi, Yu Xingchen were with her.*
@@ -303,7 +303,7 @@ I acknowledged. Now, let's just go back to the point.
 > Yu Xingchen: "What? Plz gimme your homework! I gotta finish schoolwork before reaching home! Or my mother will teach me a lesson!"  
 > Li Jiaxi: "The same, too! NW, plz! I wanna play an hour more!"  
 
-> *Notif W. Drawer disliked copying others' homework, and she didn't want to offer her own to other ones, either.*  
+> *Notif W. Drawor disliked copying others' homework, and she didn't want to offer her own to other ones, either.*  
 > *However, under a great strain of her friends' demand, she agreed unwillingly finally.*
 
 > (19 : 25)  
