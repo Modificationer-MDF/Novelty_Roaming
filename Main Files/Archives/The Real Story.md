@@ -1,4 +1,5 @@
-# Before the Story
+# 0
+## 0.0 Before the Story
 
 *~~"Hello, can you hear me?"~~*  
 That's too usual, let's make some unique beginnings.  
@@ -64,6 +65,7 @@ You! **HAVE BEEN REPLACED!**
 
 *And she was trapped in that house?*  
 **NO!** I haven't finished it yet! **DO NOT INTERRUPT!**  
+
 *OK. Before proceeding, I've got to confirm one thing: wasn't her brother at the house, too?*  
 That's **JUST** what I'll add next.
 
@@ -106,7 +108,7 @@ So the society ended up falling apart.
 
 ---
 
-# Even Light **CANNOT** Get Rid of the Shackle of Time
+## 0.1  Even Light **CANNOT** Get Rid of the Shackle of Time
 
 - 时间、time、die Zeit、時間、le temps、el tiempo......
 - 小时、hour、die Stunde、時間、l'heure、la hora......
@@ -136,16 +138,16 @@ The `answer` is absolutely `false`. Because **the Moon**, **the Uranus**, **the 
 However,  
 
 	section initialize:
-		chanf.init();
-		modify chanf.time = "2025/1/17 6:47:52";
+		current_world.init();
+		modify current_world.time = "2025/1/17 6:47:52";
 
-		map mp = chanf_map.render(name = "Mofeng City", location = "7°53'42\"N 15°46'52\"E");
+		map mp = current_world.map.render(name = "Mofeng City", location = "7°53'42\"N 15°46'52\"E");
 		chr nw = character.debut(name = "Notification Withdrawor", location = "7°53'42\"N 15°46'52\"E");
 		nw.outfit(upper = [oft[7], oft[11], oft[19]], lower = [oft[23], oft[39], oft[423], oft[32767]]);
-		scn mf_nw = chanf.new_scene();
+		scn mf_nw = current_world.new_scene();
 		mf_nw.appearance = mp;
 		mf_nw.append(nw);
-		chanf.load(mf_nw);
+		current_world.load(mf_nw);
 
 	if (answer) terminal.execute(initialize);
 
@@ -159,13 +161,13 @@ Now, it's time to witness the origin point of the story.
 		nw.action.speak(text = "Where am I?", speed = [2, 4], easing = "cubic-bezier(0.53, 0.2, 0.66, 1.02)");
 		nw.body.head.rotate(degree = 45, duration = 502, easing = "cubic-bezier(0.33, 0.99, 0.66, 0.97)");
 
-	if (initialize.finish) terminal.execute(nw_1);
+	waitfor (initialize.finish) terminal.execute(nw_1);
 
 	section nw_2:
-		modify chanf.time = "2025/1/17 22:00:59";
+		modify current_world.time = "2025/1/17 22:00:59";
 		nw.teleport(destination = "0°'0\0"N 0°0'0\"E", duration = 1425, easing = "cubic-bezier(0, 0.95, 0, 0.99)");
 
-	if (nw_1.finish) terminal.execute(nw_2);
+	waitfor (nw_1.finish) terminal.execute(nw_2);
 
 	section nw_3:
 		try {
@@ -174,16 +176,150 @@ Now, it's time to witness the origin point of the story.
 			nw.apply_acceleration(direction = "vertical down", size = "1e8 m/s^2", duration = 99999);
 		}
 
-	if (nw_2.finish) terminal.execute(nw_3);
+	waitfor (nw_2.finish) terminal.execute(nw_3);
 
-	if (nw_3.finish) {
+	waitfor (nw_3.finish) {
 		if (nw.is_drown) {
-			chanf.shutdown();
+			current_world.shutdown();
 		} else {
 			sudo nw.erase();
-			chanf.shutdown();
+			current_world.shutdown();
 		}
 	}
 
 Nothing serious. It's just a simple test. 
 ### Isn't it?
+
+---
+
+	section simple_test:
+		scn tst = current_world.new_scene();
+		chr ab = character.debut(name = "x", location = "0°0'0\"N 0°0'0\"E");
+		tst.append(ab);
+
+	terminal.execute(simple_test);
+
+	section ls_1:
+		ab.apply_force(direction = "vertical up", size = "6024 N", duration = randint(507, 4044));
+
+	waitfor (simple_test.finish) terminal.execute(ls_1);
+
+	const fib = 0;
+	sudo fib = 1;
+	if (fib) {
+		terminal.suc("OK.");
+	}
+
+> [!tip]
+> OK.
+
+	section final_test:
+		ab.apply_acceleration(direction = "random", size = "random", duration = 1e5);
+		waitfor (ab.status == "dead") terminal.noti("Done.");
+
+	waitfor (ls_1.finish) terminal.execute(final_test);
+
+> [!caution]
+> *It takes too much time to handle `waitfor (ab.status == "dead")`. The `waitfor` listener has been removed.*
+
+......  
+
+	current_world.erase(ab);
+
+> [!caution]
+> *Access denied: You DO NOT have the authority to execute `current_world.erase(ab)`.*
+
+......  
+
+	sudo chanf.erase(ab);
+	
+> [!tip]
+> Done.
+
+......  
+
+---
+
+## 0.2  Fore-see, Foresee.
+
+No panic! The content of the previous section is just a simulation! **The following narration is what really matters.**  
+
+---
+
+Life is like a rollar coaster, flooded with ups and downs.  
+However, if the "ups and downs" here refers to "life and death" instead of "success and failure", is this sentence still correct?  
+
+> [!tip]
+> The "life and death" here means encountering situations that may lead you to life or death.
+
+You may answer, "correct, but may not be accurate". Because disasters just occur from time to time now, not always.  
+That makes sence!...  
+**Except for her.**
+
+---
+
+> (2025/1/17, Mofeng City, 18 : 59, Friday)
+
+---
+
+*Wait! You said that "everyone encountered the same scene that day, so the society ended up falling apart", right? Why Mofeng again?*  
+
+Well, you've asked to the point.  
+
+I just mentioned that everyone encountered that anomaly space, **NOT** everyone was dead due to the incident.  
+There're always survivors who survive the diasters, so why couldn't the other people in Mofeng survive?  
+
+The anomaly effect only lasted for 3 days, and it actually made little difference to the citizens.  
+As for Chen Feng, she was just one of the *minority of people* who **DISAPPEARED**.  
+
+On 1966/5/19, people in Mofeng were free from the white space. The sun rose as usual, and life came back to normal, as if nothing had happened.  
+
+*What about Chen Feng's family?*  
+
+Her family? It couldn't be called a "family" literally! Chen Laifu and Wu Linghui lost their adorable daughter. They soon slid into severe depression and wanted to ~~suicide~~.
+
+	terminal.execute("current_world.erase(current_world.get_chr_by_name('Chen Laifu'))");
+	terminal.execute("current_world.erase(current_world.get_chr_by_name('Chen Laifu'))");
+
+*Her brother?*
+
+Oh, sorry, I lied to everyone. She hadn't had a brother ever.  
+That's why I did **NOT** mention her brother after you urged me to involve him.  
+I apologize, sincerely. It's my fault.
+
+*Damn it!*
+
+I acknowledged. Now, let's just go back to the point.
+
+---
+
+> *Notif, W. Drawer, one of the oh-ohs (her parents always call her this), who was born on 2010/11/25, was on the way home.*  
+> *Junior high school wasn't easy, she had to spare no effort.*
+>
+> *She wasn't alone. Li JIaxi, Yu Xingchen were with her.*
+
+> Li Jiaxi: "NW, didja finish your homework? I haven't even written a word!"  
+> Notif: "Er... Yes. Mostly, except for Chemistry."  
+> Yu Xingchen: "What? Plz gimme your homework! I gotta finish schoolwork before reaching home! Or my mother will teach me a lesson!"  
+> Li Jiaxi: "The same, too! NW, plz! I wanna play an hour more!"  
+
+> *Notif W. Drawer disliked copying others' homework, and she didn't want to offer her own to other ones, either.*  
+> *However, under a great strain of her friends' demand, she agreed unwillingly finally.*
+
+> (19 : 25)  
+> *It was already dark outside, and Notif was still on the way home. Yet for this time, she walked alone.*  
+> ***She had decided to terminate her friendships.***  
+> *Li Jiaxi and Yu Xingchen were too selfish. They grabbed her books away, never returning them back.*  
+> *How could they be so eager for those books?***  
+> ...  
+> *She was trying to calm, but nothing made a difference.*
+
+> (19 : 40)  
+> *Notif was standing in front of the door of her own house.*  
+>
+> ### *142539.*  
+>
+> *She unlocked the door, and the darkness behind the door made her a little surprised?*  
+> *No one had reached the house?*  
+> *Mom used to be supposed to arrive home around 17 : 45.*  
+> *How come?*
