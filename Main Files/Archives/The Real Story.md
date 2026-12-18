@@ -142,47 +142,47 @@ However,
 		modify current_world.time = "2025/1/17 6:47:52";
 
 		map mp = current_world.map.render(name = "Mofeng City", location = "7°53'42\"N 15°46'52\"E");
-		chr nw = character.debut(name = "Notification Withdrawor", location = "7°53'42\"N 15°46'52\"E");
-		nw.outfit(upper = [oft[7], oft[11], oft[19]], lower = [oft[23], oft[39], oft[423], oft[32767]]);
-		scn mf_nw = current_world.new_scene();
-		mf_nw.appearance = mp;
-		mf_nw.append(nw);
-		current_world.load(mf_nw);
+		chr ab = character.debut(name = "ab", location = "7°53'42\"N 15°46'52\"E");
+		ab.outfit(upper = [oft[7], oft[11], oft[19]], lower = [oft[23], oft[39], oft[423], oft[32767]]);
+		scn mf_ab = current_world.new_scene();
+		mf_ab.appearance = mp;
+		mf_ab.append(ab);
+		current_world.load(mf_ab);
 
 	if (answer) terminal.execute(initialize);
 
 Now, it's time to witness the origin point of the story.
 
-	section nw_1:
-		nw.action.wake_up();
-		nw.body.left_eye.open(duration = 100, easing = "ease-in");
-		nw.body.right_eye.open(duration = 101, easing = "ease-in");
-		nw.emotion.add(["shocked"], duration = 1000);
-		nw.action.speak(text = "Where am I?", speed = [2, 4], easing = "cubic-bezier(0.53, 0.2, 0.66, 1.02)");
-		nw.body.head.rotate(degree = 45, duration = 502, easing = "cubic-bezier(0.33, 0.99, 0.66, 0.97)");
+	section ab_1:
+		ab.action.wake_up();
+		ab.body.left_eye.open(duration = 100, easing = "ease-in");
+		ab.body.right_eye.open(duration = 101, easing = "ease-in");
+		ab.emotion.add(["shocked"], duration = 1000);
+		ab.action.speak(text = "Where am I?", speed = [2, 4], easing = "cubic-bezier(0.53, 0.2, 0.66, 1.02)");
+		ab.body.head.rotate(degree = 45, duration = 502, easing = "cubic-bezier(0.33, 0.99, 0.66, 0.97)");
 
-	waitfor (initialize.finish) terminal.execute(nw_1);
+	waitfor (initialize.finish) terminal.execute(ab_1);
 
-	section nw_2:
+	section ab_2:
 		modify current_world.time = "2025/1/17 22:00:59";
-		nw.teleport(destination = "0°'0\0"N 0°0'0\"E", duration = 1425, easing = "cubic-bezier(0, 0.95, 0, 0.99)");
+		ab.teleport(destination = "0°'0\0"N 0°0'0\"E", duration = 1425, easing = "cubic-bezier(0, 0.95, 0, 0.99)");
 
-	waitfor (nw_1.finish) terminal.execute(nw_2);
+	waitfor (ab_1.finish) terminal.execute(ab_2);
 
-	section nw_3:
+	section ab_3:
 		try {
-			nw.apply_force(direction = "vertical down", size = "1e8 N", duration = 66666);
+			ab.apply_force(direction = "vertical down", size = "1e8 N", duration = 66666);
 		} catch (...) {
-			nw.apply_acceleration(direction = "vertical down", size = "1e8 m/s^2", duration = 99999);
+			ab.apply_acceleration(direction = "vertical down", size = "1e8 m/s^2", duration = 99999);
 		}
 
-	waitfor (nw_2.finish) terminal.execute(nw_3);
+	waitfor (ab_2.finish) terminal.execute(ab_3);
 
-	waitfor (nw_3.finish) {
-		if (nw.is_drown) {
+	waitfor (ab_3.finish) {
+		if (ab.is_drown) {
 			current_world.shutdown();
 		} else {
-			sudo nw.erase();
+			sudo ab.erase();
 			current_world.shutdown();
 		}
 	}
@@ -194,19 +194,19 @@ Nothing serious. It's just a simple test.
 
 	section simple_test:
 		scn tst = current_world.new_scene();
-		chr ab = character.debut(name = "x", location = "0°0'0\"N 0°0'0\"E");
-		tst.append(ab);
+		chr nw = character.debut(name = "Notification Withdrawor", location = "0°0'0\"N 0°0'0\"E");
+		tst.append(nw);
 
 	terminal.execute(simple_test);
 
 	section ls_1:
-		ab.apply_force(direction = "vertical up", size = "6024 N", duration = randint(507, 4044));
+		nw.apply_force(direction = "vertical up", size = "6024 N", duration = randint(507, 4044));
 
 	waitfor (simple_test.finish) terminal.execute(ls_1);
 
-	const fib = 0;
-	sudo fib = 1;
-	if (fib) {
+	const foo = 0;
+	sudo foo = 1;
+	if (foo) {
 		terminal.suc("OK.");
 	}
 
@@ -214,24 +214,24 @@ Nothing serious. It's just a simple test.
 > OK.
 
 	section final_test:
-		ab.apply_acceleration(direction = "random", size = "random", duration = 1e5);
-		waitfor (ab.status == "dead") terminal.noti("Done.");
+		nw.apply_acceleration(direction = "random", size = "random", duration = 1e5);
+		waitfor (nw.status == "dead") terminal.noti("Done.");
 
 	waitfor (ls_1.finish) terminal.execute(final_test);
 
 > [!caution]
-> *It takes too much time to handle `waitfor (ab.status == "dead")`. The `waitfor` listener has been removed.*
+> *It takes too much time to handle `waitfor (nw.status == "dead")`. The `waitfor` listener has been removed.*
 
 ......  
 
-	current_world.erase(ab);
+	current_world.erase(nw);
 
 > [!caution]
-> *Access denied: You DO NOT have the authority to execute `current_world.erase(ab)`.*
+> *Access denied: You DO NOT have the authority to execute `current_world.erase(nw)`.*
 
 ......  
 
-	sudo chanf.erase(ab);
+	sudo chanf.erase(nw);
 	
 > [!tip]
 > Done.
