@@ -238,6 +238,11 @@ Nothing serious. It's just a simple test.
 
 ......  
 
+	sudo terminal.undo(step = 1);
+
+> [!tip]
+> Done. Successfully restored `nw` to `chanf`.
+
 ---
 
 ## 0.2  Fore-see, Foresee.
@@ -279,7 +284,7 @@ On 1966/5/19, people in Mofeng were free from the white space. The sun rose as u
 Her family? It couldn't be called a "family" literally! Chen Laifu and Wu Linghui lost their adorable daughter. They soon slid into severe depression and wanted to ~~suicide~~.
 
 	terminal.execute("current_world.erase(current_world.get_chr_by_name('Chen Laifu'))");
-	terminal.execute("current_world.erase(current_world.get_chr_by_name('Chen Laifu'))");
+	terminal.execute("current_world.erase(current_world.get_chr_by_name('Wu Linghui'))");
 
 *Her brother?*
 
