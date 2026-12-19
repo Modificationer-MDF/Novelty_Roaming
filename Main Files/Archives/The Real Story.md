@@ -254,7 +254,7 @@ Nothing serious. It's just a simple test.
 
 ## 0.2  Fore-see, Foresee.
 
-No panic! The content of the previous section (0.1, not 0.0) is just a simulation! **The following narration is what really matters.**  
+No panic! The content of the previous section (I mean, 0.1 is fake while 0.0 is still real) is just a simulation! **The following narration is what really matters.**  
 
 ---
 
