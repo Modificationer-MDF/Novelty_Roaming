@@ -361,7 +361,7 @@ That makes sence!...
 > Notif: "Guess why I'm here?"  
 > *Peng Yuxuan dare not to breathe.**  
 > Notif: "So, return them back to me?"  
-> *Peng Yuxuan seemed to notice something unusual behind Notif.*  
+> *Peng Yuxuan stood frozen as if there were ghost behind Notif.*  
 > Peng Yuxuan: "Whassat behind you?"  
 > Notif: "Don't use those childish means to deal with me. I mean, give them back, OK? The pens are cheap to buy, but they belong to me."  
 > Peng Yuxuan: "No joking. There's something ominous behind you."  
@@ -379,5 +379,5 @@ or
 Let me reveal the fact: all `false`!  
 The answer may be simpler than you've considered.  
 
-Imagine, if you're quarreling with another one, will you label him as a monster to access your insult?  
-So will Peng Yuxuan. Remember that he was Notif's deadly foe.
+Imagine, if you're quarreling with another one, will you label him as a monster to access your insult? So will Peng Yuxuan.  
+Remember that he was Notif's deadly foe.
