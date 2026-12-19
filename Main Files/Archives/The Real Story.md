@@ -416,7 +416,7 @@ Remember that he was Notif's deadly foe.
 
 > (19 : 58)  
 > *Another minute passed, she turned on her phone - it had already been 19 : 58? She nearly went faint.*  
-> *Unless she reach home by stairs, she couldn't make it before 20 : 00.*  
+> *Unless she reached home by stairs, she couldn't make it before 20 : 00.*  
 
 > (19 : 59 : 01)  
 > *Cold winds swept across the building. What lay outside the window was a complete picture of black. Lights would be turned off in 59 seconds.*  
