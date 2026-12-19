@@ -401,3 +401,42 @@ Remember that he was Notif's deadly foe.
 
 > Notif: "Hand them in within 25 seconds, or I will break in and post what happened just now on Net."  
 > Peng Yuxuan: "Fine! Just some pens, why so serious? Gimme a second and I'm gonna go find it."  
+> *Notif chose to believe him, because it's illegal to break in one's house without permission.*  
+
+> (19 : 55)  
+> *Notif pressed the button to call the elevator. She just got her pens back, and was eager to pour her sorrow into her diary.*  
+> (19 : 56)  
+> ......  
+> (19 : 57)  
+> ......  
+> *However, the elevator still did not come.*  
+> *It's around 20 : 00, when all the lights of the community would be out in order to save electrity.*  
+> *She had to get home within 3 minutes, or she would be lost in the terror of dark.*  
+> *She determined to take the stairs. But wait! It was still in dark! She hesitated.*  
+
+> (19 : 58)  
+> *Another minute passed, she turned on her phone - it had already been 19 : 58? She nearly went faint.*  
+> *Unless she reach home by stairs, she couldn't make it before 20 : 00.*  
+
+> (19 : 59 : 01)  
+> *Cold winds swept across the building. What lay outside the window was a complete picture of black. Lights would be turned off in 59 seconds.*  
+> (19 : 59 : 04)  
+> *56 seconds left. Notif still stood at the entrance of 13F's staircase.*  
+> *She just wore a white pajamas dress, trembling in the freezing environment of -7℃.*  
+> (19 : 59 : 10)  
+> *50 second left. Notif took her first step towards the stair.*  
+> (19 : 59 : 12)  
+> *She turned on her phone's flashlight so that she could cross the scary place with weak light.*  
+> (19 : 59 : 14)  
+> *She sped up, rushing down the stairs, because she heard a strange sound. It seemed that someone was chasing her from 14F.*  
+> (19 : 59 : 19)  
+> *12F! Half of the journey! But she didn't dare to rest — only 41 seconds left!*  
+> (19 : 59 : 23)  
+> *When she was running down the stairs, the strange sound seemed to be clearer. The chaser might have reached 13F!*  
+> (19 : 59 : 27)  
+> *She could clearly feel the distance between the chaser and herself was decreasing rapidly.*  
+> (19 : 59 : 30)  
+> *11F! Thank goodness! She hurried to the exit and headed towards door 1139 with all her power.*  
+> (19 : 59 : 38)  
+> *She made it! With a "pounding" sound of shutting the door, she returned to her safe, warm home again.*  
+> *But this time, she was more nervous — her heart was beating violently, reaching a BPM of 171. And she nearly caught a cold.*  
