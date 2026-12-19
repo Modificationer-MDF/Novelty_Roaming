@@ -20,7 +20,7 @@
 ==[Shatel]== ...  
 ==[Modif]== We'd better hurry.
 
-*No more time for you. Otherwise I'll wait forever.*  
+*No more time for you. Otherwise I'll be waiting forever.*  
 
 ==[Shatel]== ~~On an ordinary morning, there was a girl whose name was Ch~~
 
