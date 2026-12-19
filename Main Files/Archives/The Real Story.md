@@ -22,7 +22,7 @@
 
 *No more time for you. Otherwise I'll be waiting forever.*  
 
-==[Shatel]== "~~On an ordinary morning, there was a girl whose name was Ch~~"
+==[Shatel]== ~~"On an ordinary morning, there was a girl whose name was Ch"~~
 
 *Too inferior! Let me TAKE OVER!!!*  
 *You two! **HAVE BEEN REPLACED!***
