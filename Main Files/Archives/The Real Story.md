@@ -233,28 +233,20 @@ Nothing serious. It's just a simple test.
 > [!caution]
 > *Timeout: It takes too much time to handle `waitfor (nw.status == "dead")`. The `waitfor` listener has been removed.*
 
-......  
-
 	current_world.erase(nw);
 
 > [!caution]
 > *Access denied: You DO NOT have the authority to execute `current_world.erase(nw)`.*
-
-......  
 
 	sudo current_world.erase(nw);
 	
 > [!warning]
 > *Character not found.*
 
-......  
-
 	sudo chanf.erase(nw);
 
 > [!tip]
 > Done.
-
-......  
 
 	sudo terminal.undo(step = 1);
 
