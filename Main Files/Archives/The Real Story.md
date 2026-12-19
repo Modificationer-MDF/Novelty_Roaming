@@ -99,7 +99,7 @@
 
 > *Then she was forever absent, from her class, her school, her family, and the society."*  
 
-> *She ended up like her name — 尘封, permanently disappeareed...?*
+> *She ended up like her name — 尘封, permanently disappeared...?*
 
 ---
 
@@ -285,7 +285,7 @@ That makes sence!...
 ==[Chang]== *There're always survivors who survive the diasters, so why couldn't the other people in Mofeng survive?*  
 
 ==[Chang]== *The anomaly effect only lasted for 3 days, and it actually made little difference to the citizens.*  
-==[Chang]== *As for Chen Feng, she was just one of the *minority of people* who **DISAPPEARED**.*  
+==[Chang]== *As for Chen Feng, she was just one of the *minority of people* who **VANISHED**.*  
 
 ==[Chang]== *On 1966/5/19, people in Mofeng were free from the white space. The sun rose as usual, and life came back to normal, as if nothing had happened.*  
 
@@ -359,7 +359,7 @@ That makes sence!...
 > *"KNOCK! KNOCK!" Notif was knocking the door with all her force.*  
 > *The door opened. Behind stood Peng Yuxuan, whose face was pale.*  
 > Notif: "Guess why I'm here?"  
-> *Peng Yuxuan dare not to breathe.**  
+> *Peng Yuxuan did not dare to breathe.**  
 > Notif: "So, return them back to me?"  
 > *Peng Yuxuan stood frozen as if there were a ghost behind Notif.*  
 > Peng Yuxuan: "Whassat behind you?"  
@@ -381,3 +381,20 @@ The answer may be simpler than you've considered.
 
 Imagine, if you're quarreling with another one, will you label him as a monster to access your insult? You will, so will Peng Yuxuan.  
 Remember that he was Notif's deadly foe.
+
+---
+
+> (19 : 54)  
+> *Notif took out her phone, seeing nothing but the reflection of the elevator and background from the screen.*  
+> *Peng Yuxuan was attempting to drive her away by saying that threatening sentence, just in her thought.*  
+> Notif: "Again? C'mon! Can't you just return those pens back?"  
+> *Peng Yuxuan was in a panic after Notif saw through his new trick, which was actually cliché.*  
+
+---
+
+==[Modif Shatel]== Hey! Isn't it too plain? Just ordinary scenes?  
+==[Chang]== Don't you know that art comes from clips of everyday lives?  
+==[Modif Shatel]== I know, but it was still too normal.  
+==[Chang]== Be patient, the climax is around the corner.  
+
+---
