@@ -94,7 +94,7 @@
 > *The floor of the house quaked much more frequently and violently, making it significantly harder for her to keep balance.*  
 > *She was away from the edge of the house, trembling in fear.*  
 
-> ***"Squard!"***
+> ***"Crack!"***
 > *A giant hole formed beneath Chen Feng, which she didn't noticed. When she caught sight of it, it was too late. She had fallen from her house, for nearly 11 meters."  
 
 > *Then she was forever absent, from her class, her school, her family, and the society."*  
@@ -308,7 +308,7 @@ That makes sence!...
 
 ---
 
-> *Notif, W. Drawor, one of the oh-ohs (her parents always call her this), who was born on 2010/11/25, was on the way home.*  
+> *Notif, W. Drawor, one of the uh-ohs (her parents always call her this), who was born on 2010/11/25, was on the way home.*  
 > *Junior high school wasn't easy, she had to spare no effort.*
 >
 > *She wasn't alone. Li JIaxi, Yu Xingchen were with her.*
@@ -338,3 +338,42 @@ That makes sence!...
 > *No one had reached the house?*  
 > *Mom used to be supposed to arrive home around 17 : 45.*  
 > *How come?*
+
+> (19 : 41)  
+> *Notif quickly searched for the switch to the light in the darkness. Soon, warm lights illuminated the house again.*  
+> *Notif finally found herself secure, shutting the door behind. The darkness was the first thing she was afraid of!*  
+
+> (19 : 48)  
+> *After shower, when she decided to write her diary to release her frustration, her pen ran out of ink.*  
+> *She opened the **drawer** **with** strong force and began to seek a new one.*  
+
+> (19 : 51)  
+> "Where did I put the pens???" Notif searched frantically, with eyes flooded with tears.  
+> *Yes, there must be someone who broke in and stole all of her pens.*  
+> *Which asshole? It may be Peng Yuxuan, one of her deadly foes, who lives at 1339, two floors above her home.*  
+
+> (19 : 52)  
+> *Notif was on the elevator, heading towards 1339. She pressed the 13 button heavily.*  
+
+> (19 : 53)  
+> *"KNOCK! KNOCK!" Notif was knocking the door with all her force.*  
+> *The door opened. Behind stood Peng Yuxuan, whose face was pale.*
+> Notif: "Guess why I'm here?"  
+> *Peng Yuxuan dare not to breathe.**  
+> Notif: "So, return them back to me?"  
+> *Peng Yuxuan seemed to notice something unusual behind Notif.*  
+> Peng Yuxuan: "Whassat behind you?"  
+> Notif: "Don't use those childish means to deal with me. I mean, give them back, OK? The pens are cheap to buy, but they belong to me."  
+> Peng Yuxuan: "No joking. There's something ominous behind you."  
+
+---
+
+Oi, before proceeding, let me guess what you're thinking about now.  
+
+Do you think that  
+> there's really something ominous behind Notif;
+
+or
+> Peng Yuxuan was tricking Notif?
+
+Let me reveal the fact: all `false`!
