@@ -277,7 +277,7 @@ That makes sence!...
 
 ---
 
-==[Modif Shatel]== Hold on! You said that "everyone encountered the same scene that day, so the society ended up falling apart", right? Why Mofeng again?  
+==[Modif]== Hold on! You said that "everyone encountered the same scene that day, so the society ended up falling apart", right? Why Mofeng again?  
 
 ==[Chang]== *Well, you've asked to the point.*  
 
@@ -289,20 +289,20 @@ That makes sence!...
 
 ==[Chang]== *On 1966/5/19, people in Mofeng were free from the white space. The sun rose as usual, and life came back to normal, as if nothing had happened.*  
 
-==[Modif Shatel]== What about Chen Feng's family?  
+==[Modif]== What about Chen Feng's family?  
 
 ==[Chang]== *Her family? It couldn't be called a "family" literally! Chen Laifu and Wu Linghui lost their adorable daughter. They soon slid into severe depression and wanted to ~~suicide~~.*
 
 	terminal.execute("current_world.erase(current_world.get_chr_by_name('Chen Laifu'))");
 	terminal.execute("current_world.erase(current_world.get_chr_by_name('Wu Linghui'))");
 
-==[Modif Shatel]== Her brother?
+==[Modif]== Her brother?
 
 ==[Chang]== *Oh, sorry, I lied to everyone. She hadn't had a brother ever.*  
 ==[Chang]== *That's why I did **NOT** mention her brother after you urged me to involve him.*  
 ==[Chang]== *I apologize, sincerely. It's my fault.*
 
-==[Modif Shatel]== ~~... Nice excuse. You just forgot to include his story, which is where the problem actually lies, right?~~
+==[Modif]== ~~... Nice excuse. You just forgot to include his story, which is where the problem actually lies, right?~~
 
 ==[Chang]== *I admitted, OK!? Are you happy now? Now, just zip your mouth. We'd better go back to the point.*
 
@@ -392,9 +392,12 @@ Remember that he was Notif's deadly foe.
 
 ---
 
-==[Modif Shatel]== Hey! Isn't it too plain? Just ordinary scenes?  
-==[Chang]== Don't you know that art comes from clips of everyday lives?  
-==[Modif Shatel]== I know, but it was still too normal.  
-==[Chang]== Be patient, the climax is around the corner.  
+==[Shatel]== Hey! The story doesn't seem to be in your style. Isn't it too plain? Just ordinary scenes?  
+==[Chang]== *Don't you know that art comes from clips of everyday lives?*  
+==[Shatel]== I know, but it was still too normal.  
+==[Chang]== *Be patient, the climax is around the corner.*  
 
 ---
+
+> Notif: "Hand them in within 25 seconds, or I will break in and post what happened just now on Net."  
+> Peng Yuxuan: "Fine! Just some pens, why so serious? Gimme a second and I'm gonna go find it."  
