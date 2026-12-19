@@ -231,8 +231,15 @@ Nothing serious. It's just a simple test.
 
 ......  
 
-	sudo chanf.erase(nw);
+	sudo current_world.erase(nw);
 	
+> [!tip]
+> *Character not found.*
+
+......  
+
+	sudo chanf.erase(nw);
+
 > [!tip]
 > Done.
 
