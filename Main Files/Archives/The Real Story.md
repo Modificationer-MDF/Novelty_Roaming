@@ -319,7 +319,7 @@ That makes sence!...
 > Li Jiaxi: "The same, too! NW, plz! I wanna play an hour more!"  
 
 > *Notif W. Drawor disliked copying others' homework, and she didn't want to offer her own to other ones, either.*  
-> *However, under a great strain of her friends' demand, she agreed unwillingly finally.*
+> *However, under a great strain of her friends' demands, she agreed unwillingly finally.*
 
 > (19 : 25)  
 > *It was already dark outside, and Notif was still on the way home. Yet for this time, she walked alone.*  
