@@ -1,5 +1,5 @@
 # 0
-## 0.0 Before the Story
+## 0.0 Before the Story.
 
 *~~"Hello, can you hear me?"~~*  
 That's too usual, let's make some unique beginnings.  
@@ -108,7 +108,7 @@ So the society ended up falling apart.
 
 ---
 
-## 0.1  Even Light **CANNOT** Get Rid of the Shackle of Time
+## 0.1  Even Light **CANNOT** Get Rid of the Shackle of Time.
 
 - 时间、time、die Zeit、時間、le temps、el tiempo......
 - 小时、hour、die Stunde、時間、l'heure、la hora......
@@ -220,7 +220,7 @@ Nothing serious. It's just a simple test.
 	waitfor (ls_1.finish) terminal.execute(final_test);
 
 > [!caution]
-> *It takes too much time to handle `waitfor (nw.status == "dead")`. The `waitfor` listener has been removed.*
+> *Timeout: It takes too much time to handle `waitfor (nw.status == "dead")`. The `waitfor` listener has been removed.*
 
 ......  
 
