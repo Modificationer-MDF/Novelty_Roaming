@@ -299,10 +299,10 @@ That makes sence!...
 ==[Modif Shatel]== Her brother?
 
 *Oh, sorry, I lied to everyone. She hadn't had a brother ever.*  
-*That's why I did **NOT** mention her brother after you urged me to involve him.*  
+*That's why I did **NOT** mention her brother after you urged me to involve him in.*  
 *I apologize, sincerely. It's my fault.*
 
-==[Modif Shatel]== ~~... This is actually your excuse, right? You just forgot to add him to the story, which is where the problem lies.~~
+==[Modif Shatel]== ~~... This is actually your excuse, right? You just forgot to include his story, which is where the problem lies.~~
 
 *I acknowledged. Now, just zip your mouth. We'd better go back to the point.*
 
