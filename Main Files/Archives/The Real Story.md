@@ -357,7 +357,7 @@ That makes sence!...
 
 > (19 : 53)  
 > *"KNOCK! KNOCK!" Notif was knocking the door with all her force.*  
-> *The door opened. Behind stood Peng Yuxuan, whose face was pale.*
+> *The door opened. Behind stood Peng Yuxuan, whose face was pale.*  
 > Notif: "Guess why I'm here?"  
 > *Peng Yuxuan dare not to breathe.**  
 > Notif: "So, return them back to me?"  
@@ -376,8 +376,8 @@ Do you think that
 or
 > Peng Yuxuan was tricking Notif?
 
-Let me reveal the fact: all `false`!  
+Let me reveal the fact: the first is `false`, the second is `true partially` but not accurate!  
 The answer may be simpler than you've considered.  
 
-Imagine, if you're quarreling with another one, will you label him as a monster to access your insult? So will Peng Yuxuan.  
+Imagine, if you're quarreling with another one, will you label him as a monster to access your insult? You will, so will Peng Yuxuan.  
 Remember that he was Notif's deadly foe.
