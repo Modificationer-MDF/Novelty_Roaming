@@ -233,7 +233,7 @@ Nothing serious. It's just a simple test.
 
 	sudo current_world.erase(nw);
 	
-> [!tip]
+> [!warning]
 > *Character not found.*
 
 ......  
