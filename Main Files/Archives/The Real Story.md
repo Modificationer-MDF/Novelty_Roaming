@@ -379,5 +379,5 @@ or
 Let me reveal the fact: all `false`!  
 The answer is simpler than you considered.  
 
-Imagine, if you're quarreling with another one, will you label him as a monster to continue your insult?  
+Imagine, if you're quarreling with another one, will you label him as a monster to access your insult?  
 So will Peng Yuxuan. Remember that he was Notif's deadly foe.
