@@ -15,17 +15,17 @@
 ==[Shatel]== But, this is the third time that you've interrupted me...  
 ==[Modif]== I know, but we'd better...
 
-*What the heck is going on? Is it hard for you to write a simple beginning?*  
+==[Chang]== *What the heck is going on? Is it hard for you to write a simple beginning?*  
 
 ==[Shatel]== ...  
 ==[Modif]== We'd better hurry.
 
-*No more time for you. Otherwise I'll be waiting forever.*  
+==[Chang]== *No more time for you. Otherwise I'll be waiting forever.*  
 
 ==[Shatel]== ~~"On an ordinary morning, there was a girl whose name was Ch"~~
 
-*Too inferior! Let me TAKE OVER!!!*  
-*You two! **HAVE BEEN REPLACED!***
+==[Chang]== *Too inferior! Let me TAKE OVER!!!*  
+==[Chang]== *You two! **HAVE BEEN REPLACED!***
 
 ---
 
@@ -75,10 +75,10 @@
 ---
 
 ==[Modif]== And she was trapped in that house?  
-***NO!** I haven't finished it yet! **DO NOT INTERRUPT!***  
+==[Chang]== ***NO!** I haven't finished it yet! **DO NOT INTERRUPT!***  
 
 ==[Modif]== OK. Before proceeding, I have to confirm one thing: wasn't her brother at the house, too?  
-*That's **JUST** what I'll add next.*
+==[Chang]== *That's **JUST** what I'll add next.*
 
 ---
 
@@ -104,11 +104,11 @@
 ---
 
 ==[Shatel]== There must be someone who noticed it, right?  
-*Actually, not. She was not the only one fallen from the ground. The truth is that*
+==[Chang]== *Actually, not. She was not the only one fallen from the ground. The truth is that*
 
 ### Everyone encountered the same scene that day, not just Chen Feng, including her parents and Wang Lili.
 
-*So the society ended up falling apart.*
+==[Chang]== *So the society ended up falling apart.*
 
 ---
 
@@ -279,32 +279,32 @@ That makes sence!...
 
 ==[Modif Shatel]== Hold on! You said that "everyone encountered the same scene that day, so the society ended up falling apart", right? Why Mofeng again?  
 
-*Well, you've asked to the point.*  
+==[Chang]== *Well, you've asked to the point.*  
 
-*I just mentioned that everyone encountered that anomaly space, **NOT** everyone was dead due to the incident.*  
-*There're always survivors who survive the diasters, so why couldn't the other people in Mofeng survive?*  
+==[Chang]== *I just mentioned that everyone encountered that anomaly space, **NOT** everyone was dead due to the incident.*  
+==[Chang]== *There're always survivors who survive the diasters, so why couldn't the other people in Mofeng survive?*  
 
-*The anomaly effect only lasted for 3 days, and it actually made little difference to the citizens.*  
-*As for Chen Feng, she was just one of the *minority of people* who **DISAPPEARED**.*  
+==[Chang]== *The anomaly effect only lasted for 3 days, and it actually made little difference to the citizens.*  
+==[Chang]== *As for Chen Feng, she was just one of the *minority of people* who **DISAPPEARED**.*  
 
-*On 1966/5/19, people in Mofeng were free from the white space. The sun rose as usual, and life came back to normal, as if nothing had happened.*  
+==[Chang]== *On 1966/5/19, people in Mofeng were free from the white space. The sun rose as usual, and life came back to normal, as if nothing had happened.*  
 
 ==[Modif Shatel]== What about Chen Feng's family?  
 
-*Her family? It couldn't be called a "family" literally! Chen Laifu and Wu Linghui lost their adorable daughter. They soon slid into severe depression and wanted to ~~suicide~~.*
+==[Chang]== *Her family? It couldn't be called a "family" literally! Chen Laifu and Wu Linghui lost their adorable daughter. They soon slid into severe depression and wanted to ~~suicide~~.*
 
 	terminal.execute("current_world.erase(current_world.get_chr_by_name('Chen Laifu'))");
 	terminal.execute("current_world.erase(current_world.get_chr_by_name('Wu Linghui'))");
 
 ==[Modif Shatel]== Her brother?
 
-*Oh, sorry, I lied to everyone. She hadn't had a brother ever.*  
-*That's why I did **NOT** mention her brother after you urged me to involve him.*  
-*I apologize, sincerely. It's my fault.*
+==[Chang]== *Oh, sorry, I lied to everyone. She hadn't had a brother ever.*  
+==[Chang]== *That's why I did **NOT** mention her brother after you urged me to involve him.*  
+==[Chang]== *I apologize, sincerely. It's my fault.*
 
 ==[Modif Shatel]== ~~... Nice excuse. You just forgot to include his story, which is where the problem actually lies, right?~~
 
-*I acknowledged. Now, just zip your mouth. We'd better go back to the point.*
+==[Chang]== *I admitted, OK!? Are you happy now? Now, just zip your mouth. We'd better go back to the point.*
 
 ---
 
