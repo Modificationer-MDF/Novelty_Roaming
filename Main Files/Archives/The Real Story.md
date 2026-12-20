@@ -377,7 +377,7 @@ or
 > Peng Yuxuan was tricking Notif?
 
 Let me reveal the fact: the first is `false`, the second is `true partially` but not accurate!  
-The answer may be simpler than you've considered.  
+The answer may be **simpler** than you've considered.  
 
 Imagine, if you're quarreling with another one, will you label him as a monster to access your insult? You will, so will Peng Yuxuan.  
 Remember that he was Notif's deadly foe.
@@ -452,4 +452,25 @@ Remember that he was Notif's deadly foe.
 > *But hey! She just got her pens back, and she hadn't started her diary yet! The diary seemed to be her only exit to shake off those terrible thoughts.*  
 
 > (20 : 01)  
-> *She returned to her desk, opening a new pen and her diary
+> *She returned to her desk, opening a new pen and her diary book.*
+> > *Today was a terrible day. Mr. Diary, I'm here to have a sincere talk with you.*  
+> > 
+> > *This morning, I got late to school — my mom left home early and forgot to wake me up as usual. So I was punished to stand at the door for 30 minutes.*  
+> > *I was laughed at by Peng Yuxuan and his gangs, who always do all they can do to play jokes on me. They are so disgusting!!!*  
+> > 
+> > *Lunch time wasn't easy, either. My lunch card ran out of money, and I asked my friends whether they could afford my lunch.*  
+> >	*I sent my request as politely as I can. Yet, they pretended not to notice me, and continued their trash talkings around some annoying boys.*  
+> > 
+> > *This night, our teacher assigned **TONS** of homework that is beyond my exception! Are they mad??? How come???*  
+> > *Their work is easy — collecting our homework every morning and scaning them, sending our homework to AI grader and then releasing the result in our class chat group.*  
+> > *Also, their class preparations **are not done by themselves**. Yesterday I witnessed my Maths teacher using AI to generate his powerpoint course, without any manual **modifications**.*  
+> > 
+> > *On the way home, I was robbed by my two former friends — Li Jiaxi and Yu Chenxing. All my books were snatched away.*  
+> > *All they want is just my homework's answer. They don't give a shit on how I feel at all!!!*  
+> > 
+> > *And just now, my pens were stolen by Peng Yuxuan, the one who just laughed at me this morning.*  
+> > *When I required him to return those pens to me, he threatened me with his cliché skills, claiming that a ghost was behind me.*  
+> > *Fortunately, I saw through him easily and got those pens back, haha!!!*  
+> > 
+> > *However, I received no comfort, no resonation today. I suffered all those painful experiences on my own.*  
+> > *Therefore, Mr. Diary, could you help me? Hoping forward to hearing from you.*  
