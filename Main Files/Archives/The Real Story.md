@@ -1,31 +1,31 @@
 # 0
 ## 0.0 Before the Story.
 
-<mark>[Shatel]</mark> ~~"Hello, can you hear me?"~~  
-==[Modif]== That's too usual, let's make some unique beginnings.  
+<mark style="background-color: #18a68999">[Shatel]</mark> ~~"Hello, can you hear me?"~~  
+<mark style="background-color: #18a68999">[Modif]</mark> That's too usual, let's make some unique beginnings.  
 
-==[Shatel]== ~~"Once upon a time, there was a surreal planet which..."~~  
-==[Modif]== Hey! I'm not telling historical tales!  
-==[Shatel]== ~~What?! Please check the date please?!! 1960s...~~  
-==[Modif]== **Well, listen to me. Okay?**  
-==[Shatel]== Fine.
+<mark style="background-color: #18a68999">[Shatel]</mark> ~~"Once upon a time, there was a surreal planet which..."~~  
+<mark style="background-color: #18a68999">[Modif]</mark> Hey! I'm not telling historical tales!  
+<mark style="background-color: #18a68999">[Shatel]</mark> ~~What?! Please check the date please?!! 1960s...~~  
+<mark style="background-color: #18a68999">[Modif]</mark> **Well, listen to me. Okay?**  
+<mark style="background-color: #18a68999">[Shatel]</mark> Fine.
 
-==[Shatel]== ~~"こんにちは、我是 Modificationer、Xin Chào!"~~  
-==[Modif]== Wait! Keep only **ONE** language! Also, you're not me. Just write your own name, then.  
-==[Shatel]== But, this is the third time that you've interrupted me...  
-==[Modif]== I know, but we'd better...
+<mark style="background-color: #18a68999">[Shatel]</mark> ~~"こんにちは、我是 Modificationer、Xin Chào!"~~  
+<mark style="background-color: #18a68999">[Modif]</mark> Wait! Keep only **ONE** language! Also, you're not me. Just write your own name, then.  
+<mark style="background-color: #18a68999">[Shatel]</mark> But, this is the third time that you've interrupted me...  
+<mark style="background-color: #18a68999">[Modif]</mark> I know, but we'd better...
 
-==[Chang]== *What the heck is going on? Is it hard for you to write a simple beginning?*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *What the heck is going on? Is it hard for you to write a simple beginning?*  
 
-==[Shatel]== ...  
-==[Modif]== We'd better hurry.
+<mark style="background-color: #18a68999">[Shatel]</mark> ...  
+<mark style="background-color: #18a68999">[Modif]</mark> We'd better hurry.
 
-==[Chang]== *No more time for you. Otherwise I'll be waiting forever.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *No more time for you. Otherwise I'll be waiting forever.*  
 
-==[Shatel]== ~~"On an ordinary morning, there was a girl whose name was Ch"~~
+<mark style="background-color: #18a68999">[Shatel]</mark> ~~"On an ordinary morning, there was a girl whose name was Ch"~~
 
-==[Chang]== *Too inferior! Let me TAKE OVER!!!*  
-==[Chang]== *You two! **HAVE BEEN REPLACED!***
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Too inferior! Let me TAKE OVER!!!*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *You two! **HAVE BEEN REPLACED!***
 
 ---
 
@@ -74,11 +74,11 @@
 
 ---
 
-==[Modif]== And she was trapped in that house?  
-==[Chang]== ***NO!** I haven't finished it yet! **DO NOT INTERRUPT!***  
+<mark style="background-color: #18a68999">[Modif]</mark> And she was trapped in that house?  
+<mark style="background-color: #00ff7b99">[Chang]</mark> ***NO!** I haven't finished it yet! **DO NOT INTERRUPT!***  
 
-==[Modif]== OK. Before proceeding, I have to confirm one thing: wasn't her brother at the house, too?  
-==[Chang]== *That's **JUST** what I'll add next.*
+<mark style="background-color: #18a68999">[Modif]</mark> OK. Before proceeding, I have to confirm one thing: wasn't her brother at the house, too?  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *That's **JUST** what I'll add next.*
 
 ---
 
@@ -103,12 +103,12 @@
 
 ---
 
-==[Shatel]== There must be someone who noticed it, right?  
-==[Chang]== *Actually, not. She was not the only one fallen from the ground. The truth is that*
+<mark style="background-color: #18a68999">[Shatel]</mark> There must be someone who noticed it, right?  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Actually, not. She was not the only one fallen from the ground. The truth is that*
 
 ### Everyone encountered the same scene that day, not just Chen Feng, including her parents and Wang Lili.
 
-==[Chang]== *So the society ended up falling apart.*
+<mark style="background-color: #00ff7b99">[Chang]</mark> *So the society ended up falling apart.*
 
 ---
 
@@ -277,34 +277,34 @@ That makes sense!...
 
 ---
 
-==[Modif]== Hold on! You said that "everyone encountered the same scene that day, so the society ended up falling apart", right? Why Mofeng again?  
+<mark style="background-color: #18a68999">[Modif]</mark> Hold on! You said that "everyone encountered the same scene that day, so the society ended up falling apart", right? Why Mofeng again?  
 
-==[Chang]== *Well, you've asked to the point.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Well, you've asked to the point.*  
 
-==[Chang]== *I just mentioned that everyone encountered that anomaly space, **NOT** everyone was dead due to the incident.*  
-==[Chang]== *There're always survivors who survive the diasters, so why couldn't the other people in Mofeng survive?*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *I just mentioned that everyone encountered that anomaly space, **NOT** everyone was dead due to the incident.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *There're always survivors who survive the diasters, so why couldn't the other people in Mofeng survive?*  
 
-==[Chang]== *The anomaly effect only lasted for 3 days, and it actually made little difference to the citizens.*  
-==[Chang]== *As for Chen Feng, she was just one of the *minority of people* who **VANISHED**.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *The anomaly effect only lasted for 3 days, and it actually made little difference to the citizens.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *As for Chen Feng, she was just one of the *minority of people* who **VANISHED**.*  
 
-==[Chang]== *On 1966/5/19, people in Mofeng were free from the white space. The sun rose as usual, and life came back to normal, as if nothing had happened.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *On 1966/5/19, people in Mofeng were free from the white space. The sun rose as usual, and life came back to normal, as if nothing had happened.*  
 
-==[Modif]== What about Chen Feng's family?  
+<mark style="background-color: #18a68999">[Modif]</mark> What about Chen Feng's family?  
 
-==[Chang]== *Her family? It couldn't be called a "family" literally! Chen Laifu and Wu Linghui lost their adorable daughter. They soon slid into severe depression and wanted to ~~suicide~~.*
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Her family? It couldn't be called a "family" literally! Chen Laifu and Wu Linghui lost their adorable daughter. They soon slid into severe depression and wanted to ~~suicide~~.*
 
 	terminal.execute("current_world.erase(current_world.get_chr_by_name('Chen Laifu'))");
 	terminal.execute("current_world.erase(current_world.get_chr_by_name('Wu Linghui'))");
 
-==[Modif]== Her brother?
+<mark style="background-color: #18a68999">[Modif]</mark> Her brother?
 
-==[Chang]== *Oh, sorry, I lied to everyone. She hadn't had a brother ever.*  
-==[Chang]== *That's why I did **NOT** mention her brother after you urged me to involve him.*  
-==[Chang]== *I apologize, sincerely. It's my fault.*
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Oh, sorry, I lied to everyone. She hadn't had a brother ever.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *That's why I did **NOT** mention her brother after you urged me to involve him.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *I apologize, sincerely. It's my fault.*
 
-==[Modif]== ~~... Nice excuse. You just forgot to include his story, which is where the problem actually lies, right?~~
+<mark style="background-color: #18a68999">[Modif]</mark> ~~... Nice excuse. You just forgot to include his story, which is where the problem actually lies, right?~~
 
-==[Chang]== *I admitted, OK!? Are you happy now? Now, just zip your mouth. We'd better go back to the point.*
+<mark style="background-color: #00ff7b99">[Chang]</mark> *I admitted, OK!? Are you happy now? Now, just zip your mouth. We'd better go back to the point.*
 
 ---
 
@@ -392,10 +392,10 @@ Remember that he was Notif's deadly foe.
 
 ---
 
-==[Shatel]== Hey! The story doesn't seem to be in your style. Isn't it too plain? Just ordinary scenes?  
-==[Chang]== *Don't you know that art comes from clips of everyday lives?*  
-==[Shatel]== I know, but it was still too normal.  
-==[Chang]== *Be patient, the climax is around the corner.*  
+<mark style="background-color: #18a68999">[Shatel]</mark> Hey! The story doesn't seem to be in your style. Isn't it too plain? Just ordinary scenes?  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Don't you know that art comes from clips of everyday lives?*  
+<mark style="background-color: #18a68999">[Shatel]</mark> I know, but it was still too normal.  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Be patient, the climax is around the corner.*  
 
 ---
 
