@@ -62,7 +62,7 @@
 > (14 : 25)  
 > *Chen Feng was taking a break at house after farming. At the moment, the telephone in the living-room rang.*  
 > ***Ding-ling-ling......***  
-> *Chen Feng hurried to pick up the phone without thinking twice, thrilled and believeing that it was from her parents. Yet she got punched by the reality.*  
+> *Chen Feng hurried to pick up the phone without thinking twice, thrilled and believing that it was from her parents. Yet she got punched by the reality.*  
 > *Unpleasant noise came out from the telephone, resonating the room with that mysterious sound.*
 > *Chen Feng was frightened. After having a glimpse of the phone number, she acknowledged that she had just made a severe mistake.*  
 
@@ -144,7 +144,7 @@ As we all know, *`x`* = *`vt`*. So 1 ly = 1 year · *`c`*
 ......  
 
 If, I mean if, there's no planet around the Earth in the radius of 10000M ly?  
-The `answer` is absolutely `false`. Because **the Moon**, **the Uranus**, **the Venus**, **the Jupiter**, **the Mercury**, **the Sun**, **the Neptune** is just near the Earth.  
+The `answer` is absolutely `false`. Because **Moon**, **the Uranus**, **the Venus**, **the Jupiter**, **the Mercury**, **the Sun**, **the Neptune** are just near the Earth.  
 
 However,  
 
@@ -261,14 +261,14 @@ No panic! The content of the previous section (I mean, 0.1 is fake while 0.0 is 
 
 ---
 
-Life is like a rollar coaster, flooded with ups and downs.  
+Life is like a roller coaster, flooded with ups and downs.  
 However, if the "ups and downs" here refers to "life and death" instead of "success and failure", is this sentence still correct?  
 
 > [!tip]
 > The "life and death" here means encountering situations that may lead you to life or death.
 
 You may answer, "correct, but may not be accurate". Because disasters just occur from time to time now, not always.  
-That makes sence!...  
+That makes sense!...  
 **Except for her.**
 
 ---
@@ -443,7 +443,7 @@ Remember that he was Notif's deadly foe.
 > (19 : 59 : 38)  
 > ***22 seconds left.** 11F! Thank goodness! She hurried to the exit and headed towards door 1139 with all her power.*  
 > (19 : 59 : 46)  
-> *She made it! With a "pounding" sound of shutting the door, she returned to her safe and lukewarm home again, reaching home **14 seconds in advance**.*  
+> *She made it! With a "pounding" sound of shutting the door, she returned to her safe and warm home again, reaching home **14 seconds in advance**.*  
 > *But this time, she was in terror — her heart was beating violently, reaching a BPM of 171. And she nearly caught a cold.*  
 
 > (20 : 00)  
@@ -451,3 +451,5 @@ Remember that he was Notif's deadly foe.
 > *Notif raised up her head, seeing a black void outside the window. She couldn't help shuddering.*  
 > *But hey! She just got her pens back, and she hadn't started her diary yet! The diary seemed to be her only exit to shake off those terrible thoughts.*  
 
+> (20 : 01)  
+> *She returned to her desk, opening a new pen and her diary
