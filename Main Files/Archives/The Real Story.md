@@ -465,7 +465,7 @@ Remember that he was Notif's deadly foe.
 > > *Their work is easy — collecting our homework every morning and scaning them, sending our homework to AI grader and then releasing the result in our class chat group.*  
 > > *Also, their class preparations **are not done by themselves**. Yesterday I witnessed my Maths teacher using AI to generate his powerpoint course, without any manual **modifications**.*  
 > > 
-> > *On the way home, I was robbed by my two former friends — Li Jiaxi and Yu Chenxing. All my books were snatched away.*  
+> > *On the way home, I was robbed by my two former friends — Li Jiaxi and Yu Xingchen. All my books were snatched away.*  
 > > *All they want is just my homework's answer. They don't give a shit on how I feel at all!!!*  
 > > 
 > > *And just now, my pens were stolen by Peng Yuxuan, the one who just laughed at me this morning.*  
