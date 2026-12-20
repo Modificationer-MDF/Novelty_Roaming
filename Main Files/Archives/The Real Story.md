@@ -1,7 +1,7 @@
 # 0
 ## 0.0 Before the Story.
 
-==[Shatel]== ~~"Hello, can you hear me?"~~  
+<mark>[Shatel]</mark> ~~"Hello, can you hear me?"~~  
 ==[Modif]== That's too usual, let's make some unique beginnings.  
 
 ==[Shatel]== ~~"Once upon a time, there was a surreal planet which..."~~  
