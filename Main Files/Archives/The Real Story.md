@@ -418,25 +418,36 @@ Remember that he was Notif's deadly foe.
 > *Another minute passed, she turned on her phone - it had already been 19 : 58? She nearly went faint.*  
 > *Unless she reached home by stairs, she couldn't make it before 20 : 00.*  
 
+> ***(Second-level timestamp enabled.)***  
 > (19 : 59 : 01)  
 > *Cold winds swept across the building. What lay outside the window was a complete picture of black. Lights would be turned off in 59 seconds.*  
 > (19 : 59 : 04)  
-> *56 seconds left. Notif still stood at the entrance of 13F's staircase.*  
-> *She just wore a white pajamas dress, trembling in the freezing environment of -7℃.*  
+> ***56 seconds left.** Notif still stood at the entrance of 13F's staircase.*  
+> *She just wore a white pajamas dress, trembling in the freezing environment of **-7℃.***  
 > (19 : 59 : 10)  
-> *50 second left. Notif took her first step towards the stair.*  
+> ***50 seconds left.** Notif took her first step towards the stair.*  
 > (19 : 59 : 12)  
-> *She turned on her phone's flashlight so that she could cross the scary place with weak light.*  
+> ***48 seconds left.** She turned on her phone's flashlight so that she could cross the scary place with weak light.*  
 > (19 : 59 : 14)  
-> *She sped up, rushing down the stairs, because she heard a strange sound. It seemed that someone was chasing her from 14F.*  
+> ***46 seconds left.** She accelerated, rushing down the stairs, because she heard a strange sound. It seemed that someone was chasing her from 14F.*  
 > (19 : 59 : 19)  
-> *12F! Half of the journey! But she didn't dare to rest — only 41 seconds left!*  
+> *12F! Half of the journey! But she didn't dare to rest — there were only **41 seconds left!***  
 > (19 : 59 : 23)  
-> *When she was running down the stairs, the strange sound seemed to be clearer. The chaser might have reached 13F!*  
+> ***37 seconds left.** When she was running down the stairs, the strange sound seemed to be clearer. The chaser might have reached 13F!*  
 > (19 : 59 : 27)  
-> *She could clearly feel the distance between the chaser and herself was decreasing rapidly.*  
-> (19 : 59 : 30)  
-> *11F! Thank goodness! She hurried to the exit and headed towards door 1139 with all her power.*  
+> ***33 seconds left.** She crashed into an icy object and slipped, with herself lying on the pajamas dress that had spread on the floor.*  
+> (19 : 59 : 29)  
+> ***31 seconds left.** She could clearly feel the distance between the chaser and herself was decreasing rapidly.*  
+> (19 : 59 : 33)  
+> ***27 seconds left.** She stood up immediately — The chaser seemed to reach 12F and might have seen her.*  
 > (19 : 59 : 38)  
-> *She made it! With a "pounding" sound of shutting the door, she returned to her safe, warm home again.*  
-> *But this time, she was more nervous — her heart was beating violently, reaching a BPM of 171. And she nearly caught a cold.*  
+> ***22 seconds left.** 11F! Thank goodness! She hurried to the exit and headed towards door 1139 with all her power.*  
+> (19 : 59 : 46)  
+> *She made it! With a "pounding" sound of shutting the door, she returned to her safe and lukewarm home again, reaching home **14 seconds in advance**.*  
+> *But this time, she was in terror — her heart was beating violently, reaching a BPM of 171. And she nearly caught a cold.*  
+
+> (20 : 00)  
+> *Lights were out completely outside. Darkness overwhelmed the community, except for some residents' homes.*  
+> *Notif raised up her head, seeing a black void outside the window. She couldn't help shuddering.*  
+> *But hey! She just got her pens back, and she hadn't started her diary yet! The diary seemed to be her only exit to shake off those terrible thoughts.*  
+
