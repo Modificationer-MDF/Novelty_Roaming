@@ -453,22 +453,22 @@ Remember that he was Notif's deadly foe.
 
 > (20 : 01)  
 > *She returned to her desk, opening a new pen and her diary book.*
-> > *Today was a terrible day. Mr. Diary, I'm here to have a sincere talk with you.*  
+> > *Today was a disastrous day, Mr. Diary. I'm here to have a sincere talk with you.*  
 > > 
-> > *This morning, I got late to school — my mom left home early and forgot to wake me up as usual. So I was punished to stand at the door for 30 minutes.*  
-> > *I was laughed at by Peng Yuxuan and his gangs, who always do all they can do to play jokes on me. They are so disgusting!!!*  
+> > *This morning, I arrived school late — my mom left home early and forgot to wake me up as usual at 6 : 25. So I was disciplined to stand at the door for 30 minutes.*  
+> > *What's worse, I was laughed at by Peng Yuxuan and his gangs, who always do all they can do to mock me. Don't you think they're too disgusting???*  
 > > 
 > > *Lunch time wasn't easy, either. My lunch card ran out of money, and I asked my friends whether they could afford my lunch.*  
-> >	*I sent my request as politely as I can. Yet, they pretended not to notice me, and continued their trash talkings around some annoying boys.*  
+> >	*I sent my request as politely as I can. Yet, they pretended not to notice me, and continued gossiping. I didn't know what they were talking and I did not desired to know about them.*  
 > > 
-> > *This night, our teacher assigned **TONS** of homework that is beyond my exception! Are they mad??? How come???*  
-> > *Their work is easy — collecting our homework every morning and scaning them, sending our homework to AI grader and then releasing the result in our class chat group.*  
-> > *Also, their class preparations **are not done by themselves**. Yesterday I witnessed my Maths teacher using AI to generate his powerpoint course, without any manual **modifications**.*  
+> > *This night, our teacher assigned **TONS** of homework that is beyond my exception! Aren't they insane???*  
+> > *Let me get this straight: their work is easy — collecting our homework every morning and scaning them, sending our homework to AI grader and then releasing the result in our class chat group.*  
+> > *Also, their class preparations **are not done by themselves**. Yesterday I witnessed my Maths teacher using AI to generate his powerpoint course slides, without any manual **modifications**.*  
 > > 
-> > *On the way home, I was robbed by my two former friends — Li Jiaxi and Yu Xingchen. All my books were snatched away.*  
-> > *All they want is just my homework's answer. They don't give a shit on how I feel at all!!!*  
+> > *On the way home, I was robbed by my two former friends — Li Jiaxi and Yu Xingchen, who snatched away all my books.*  
+> > *All they want is just my homework's answer, isn't it? They don't give a shit on how I feel at all!!!*  
 > > 
-> > *And just now, my pens were stolen by Peng Yuxuan, the one who just laughed at me this morning.*  
+> > *And just now, my pens were stolen by Peng Yuxuan, the one who just made fun of me this morning.*  
 > > *When I required him to return those pens to me, he threatened me with his cliché skills, claiming that a ghost was behind me.*  
 > > *Fortunately, I saw through him easily and got those pens back, haha!!!*  
 > > 
@@ -478,3 +478,13 @@ Remember that he was Notif's deadly foe.
 > (20 : 26)  
 > *Notif put down her pen, stretching her body on her comfortable chair, with a strong sense of relief.*  
 > *Then, she settled down, lying her arms and head on the desk and began to take a nap.*
+
+---
+
+<mark style="background-color: #18a68999">[Shatel]</mark> Have you finished, then?  
+<mark style="background-color: #00ff7b99">[Chang]</mark> This is the second time that you've interrupted me. Don't you know that it's fundamental to respect others when they are talking or writing?  
+<mark style="background-color: #18a68999">[Shatel]</mark> Haha. Don't you know that this is also the second time that you've asked tag questions?  
+<mark style="background-color: #00ff7b99">[Chang]</mark> Be mature, please? Otherwise, I'm afraid that I have to mute you, Shatel.  
+<mark style="background-color: #18a68999">[Shatel]</mark> Fine, or I'll be fined. Who knows?
+
+---
