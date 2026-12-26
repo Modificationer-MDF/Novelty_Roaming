@@ -476,4 +476,5 @@ Remember that he was Notif's deadly foe.
 > > *Therefore, Mr. Diary, could you help me? Hoping forward to hearing from you.*  
 
 > (20 : 26)  
-> *Notif put down her pen, stretching her body on her comfortable chair, with a strong sense of relief.*
+> *Notif put down her pen, stretching her body on her comfortable chair, with a strong sense of relief.*  
+> *Then, she settled down, lying her arms and head on the desk and began to take a nap.*
