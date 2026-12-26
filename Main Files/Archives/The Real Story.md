@@ -308,7 +308,7 @@ That makes sense!...
 
 ---
 
-> *Notif, W. Drawor, one of the uh-ohs (her parents always call her this), who was born on 2010/11/25, was on the way home.*  
+> *Notif W. Drawor, one of the uh-ohs (her parents always call her this), who was born on 2010/11/25, was on the way home.*  
 > *Junior high school wasn't easy, she had to spare no effort.*
 >
 > *She wasn't alone. Li Jiaxi, Yu Xingchen were with her.*
@@ -474,3 +474,6 @@ Remember that he was Notif's deadly foe.
 > > 
 > > *However, I received no comfort, no resonation today. I suffered all those painful experiences on my own.*  
 > > *Therefore, Mr. Diary, could you help me? Hoping forward to hearing from you.*  
+
+> (20 : 26)  
+> *Notif put down her pen, stretching her body on her comfortable chair, with a strong sense of relief.*
