@@ -401,7 +401,7 @@ Remember that he was Notif's deadly foe.
 
 > Notif: "Hand them in within 25 seconds, or I will break in and post what happened just now on Net."  
 > Peng Yuxuan: "Fine! Just some pens, why so serious? Gimme a second and I'm gonna go find it."  
-> *Notif chose to believe him, because it's illegal to break in one's house without permission.*  
+> *Notif chose to believe him and promised not to disturb his house, because it's illegal to break in one's house without permission.*  
 
 > (19 : 55)  
 > *Notif pressed the button to call the elevator. She just got her pens back, and was eager to pour her sorrow into her diary.*  
