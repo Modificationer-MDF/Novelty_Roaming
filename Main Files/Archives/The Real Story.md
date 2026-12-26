@@ -94,8 +94,8 @@
 > *The floor of the house quaked much more frequently and violently, making it significantly harder for her to keep balance.*  
 > *She was away from the edge of the house, trembling in fear.*  
 
-> ***"Crack!"***
-> *A giant hole formed beneath Chen Feng, which she didn't noticed. When she caught sight of it, it was too late. She had fallen from her house, for nearly 11 meters."  
+> ***"Crack!"***  
+> *A giant hole formed beneath Chen Feng, which she didn't noticed. When she caught sight of it, it was too late. She had fallen from her house, for nearly 11 meters."*  
 
 > *Then she was forever absent, from her class, her school, her family, and the society."*  
 
@@ -311,7 +311,7 @@ That makes sense!...
 > *Notif, W. Drawor, one of the uh-ohs (her parents always call her this), who was born on 2010/11/25, was on the way home.*  
 > *Junior high school wasn't easy, she had to spare no effort.*
 >
-> *She wasn't alone. Li JIaxi, Yu Xingchen were with her.*
+> *She wasn't alone. Li Jiaxi, Yu Xingchen were with her.*
 
 > Li Jiaxi: "NW, didja finish your homework? I haven't even written a word!"  
 > Notif: "Er... Yes. Mostly, except for Chemistry."  
@@ -359,7 +359,7 @@ That makes sense!...
 > *"KNOCK! KNOCK!" Notif was knocking the door with all her force.*  
 > *The door opened. Behind stood Peng Yuxuan, whose face was pale.*  
 > Notif: "Guess why I'm here?"  
-> *Peng Yuxuan did not dare to breathe.**  
+> **Peng Yuxuan did not dare to breathe.**  
 > Notif: "So, return them back to me?"  
 > *Peng Yuxuan stood frozen as if there were a ghost behind Notif.*  
 > Peng Yuxuan: "Whassat behind you?"  
