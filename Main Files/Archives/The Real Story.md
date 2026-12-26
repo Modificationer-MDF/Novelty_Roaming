@@ -39,7 +39,7 @@
 > (9 : 19)  
 > Chen Feng: "Alas! What a lonely morning again!"  
 > *As usual, Chen Feng picked up her pencil and decided to deal with schoolwork.*  
-> *Maths, again! Maths is always her cause of "headache".*  
+> *Mathematics, again! Mathematics is always her cause of "headache".*  
 
 > (10 : 25)  
 > *An hour later, she just finished 4 problems.*
@@ -353,7 +353,7 @@ That makes sense!...
 > *Which asshole? It may be Peng Yuxuan, one of her deadly foes, who lives at 1339, two floors above her home.*  
 
 > (19 : 52)  
-> *Notif was on the elevator, heading towards 1339. She pressed the 13 button heavily.*  
+> *Notif was on the elevator, heading towards 1339. She pressed the button that read 13 heavily.*  
 
 > (19 : 53)  
 > *"KNOCK! KNOCK!" Notif was knocking the door with all her force.*  
@@ -379,14 +379,14 @@ or
 Let me reveal the fact: the first is `false`, the second is `true partially` but not accurate!  
 The answer may be **simpler** than you've considered.  
 
-Imagine, if you're quarreling with another one, will you label him as a monster to access your insult? You will, so will Peng Yuxuan.  
+Imagine, if you're quarreling with another one, will you label him as a monster to express your insult? You will, so will Peng Yuxuan.  
 Remember that he was Notif's deadly foe.
 
 ---
 
 > (19 : 54)  
 > *Notif took out her phone, seeing nothing but the reflection of the elevator and background from the screen.*  
-> *Peng Yuxuan was attempting to drive her away by saying that threatening sentence, just in her thought.*  
+> *Peng Yuxuan was attempting to drive her away by saying that threatening sentence, just as she suspected.*  
 > Notif: "Again? C'mon! Can't you just return those pens back?"  
 > *Peng Yuxuan was in a panic after Notif saw through his new trick, which was actually cliché.*  
 
@@ -463,7 +463,7 @@ Remember that he was Notif's deadly foe.
 > > 
 > > *This night, our teacher assigned **TONS** of homework that is beyond my exception! Aren't they insane???*  
 > > *Let me get this straight: their work is easy — collecting our homework every morning and scaning them, sending our homework to AI grader and then releasing the result in our class chat group.*  
-> > *Also, their class preparations **are not done by themselves**. Yesterday I witnessed my Maths teacher using AI to generate his powerpoint course slides, without any manual **modifications**.*  
+> > *Also, their class preparations **are not done by themselves**. Yesterday I witnessed my Mathematics teacher using AI to generate his powerpoint course slides, without any manual **modifications**.*  
 > > 
 > > *On the way home, I was robbed by my two former friends — Li Jiaxi and Yu Xingchen, who snatched away all my books.*  
 > > *All they want is just my homework's answer, isn't it? They don't give a shit on how I feel at all!!!*  
