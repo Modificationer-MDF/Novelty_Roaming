@@ -304,7 +304,7 @@ That makes sense!...
 
 <mark style="background-color: #18a68999">[Modif]</mark> ~~... Nice excuse. You just forgot to include his story, which is where the problem actually lies, right?~~
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *I admitted, OK!? Are you happy now? Now, just zip your mouth. We'd better go back to the point.*
+<mark style="background-color: #00ff7b99">[Chang]</mark> *I admitted, OK!? Are you satisfied now? If there's no dissatisfaction, then just zip your mouth. We'd better go back to the point.*
 
 ---
 
