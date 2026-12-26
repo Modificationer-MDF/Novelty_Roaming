@@ -139,7 +139,7 @@ Is there a velocity that is greater than *`c`*?
 
 ......  
 
-As we all know, *`x`* = *`vt`*. So 1 ly = 1 year · *`c`*  
+As we all know, the displacement formula is *`x`* = *`vt`*. So we can know that 1 ly = 1 year · *`c`*  
 
 ......  
 
