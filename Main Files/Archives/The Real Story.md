@@ -114,7 +114,7 @@
 
 > [!note]
 > In that anomaly space, the gravitational acceleration was 6.899 times greater than that on the earth. So
-> ### *`g'`* ≈ 67.614 m/s^2^
+> ### *`g'`* ≈ 67.614 m/s²
 > That's why Chen Feng had fallen 11 m before she noticed the hole.
 
 ---
