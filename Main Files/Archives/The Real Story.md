@@ -350,7 +350,7 @@ That makes sense!...
 > (19 : 51)  
 > "Where did I put the pens???" Notif searched frantically, with eyes flooded with tears.  
 > *Yes, there must be someone who broke in and stole all of her pens.*  
-> *Which asshole? It may be Peng Yuxuan, one of her deadly foes, who lives at 1339, two floors above her home.*  
+> *Which asshole? It may be Peng Yuxuan, one of her deadly foes, who lived at 1339, two floors above her home.*  
 
 > (19 : 52)  
 > *Notif was on the elevator, heading towards 1339. She pressed the button that read 13 heavily.*  
@@ -482,9 +482,16 @@ Remember that he was Notif's deadly foe.
 ---
 
 <mark style="background-color: #18a68999">[Shatel]</mark> Have you finished, then?  
-<mark style="background-color: #00ff7b99">[Chang]</mark> This is the second time that you've interrupted me. Don't you know that it's fundamental to respect others when they are talking or writing?  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *This is the second time that you've interrupted me. Don't you know that it's fundamental to respect others when they are talking or writing?*  
 <mark style="background-color: #18a68999">[Shatel]</mark> Haha. Don't you know that this is also the second time that you've asked tag questions?  
-<mark style="background-color: #00ff7b99">[Chang]</mark> Be mature, please? Otherwise, I'm afraid that I have to mute you, Shatel.  
-<mark style="background-color: #18a68999">[Shatel]</mark> Fine, or I'll be fined. Who knows?
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Be mature, please? Otherwise, I'm afraid that I have to mute you, Shatel.*  
+<mark style="background-color: #18a68999">[Shatel]</mark> Fine, or I'll be fined. Who knows?  
+<mark style="background-color: #18a68999">[Modif]</mark> So was there really something ominous like a ghost around Notif?  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Haven't you noticed that I used subjunctive mood when describing that scene?*  
+
+> *Peng Yuxuan stood frozen as if there **were** a ghost behind Notif.*
+
+<mark style="background-color: #18a68999">[Modif]</mark> Oh, that will be easily overlooked. Can't you give some more obvious clues?  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Well, I am responsible for what I write and I dominate what I write, understand?*
 
 ---
