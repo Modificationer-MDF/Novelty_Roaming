@@ -492,6 +492,6 @@ Remember that he was Notif's deadly foe.
 > *Peng Yuxuan stood frozen as if there **were** a ghost behind Notif.*
 
 <mark style="background-color: #18a68999">[Modif]</mark> Oh, that will be easily overlooked. Can't you give some more obvious clues?  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Well, I am responsible for what I write and I dominate what I write, understand?*
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Well, I am responsible for what I write and I dominate what I create, understand?*
 
 ---
