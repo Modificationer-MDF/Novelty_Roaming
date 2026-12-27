@@ -499,7 +499,7 @@ Remember that he was Notif's deadly foe.
 <mark style="background-color: #00ff7b99">[Chang]</mark> *Well, I am responsible for what I write and I dominate what I create, understand?*  
 <mark style="background-color: #18a68999">[Modif]</mark> Ha, whether you're referring to liability or domination, I have to inform you one thing: **we have been tolerating what you've done for such a long time.**  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *...*  
-<mark style="background-color: #18a68999">[Shatel]</mark> And I must say that you have been making us two look terrible ever since the story began `>_<`.  
+<mark style="background-color: #18a68999">[Shatel]</mark> And I have to say that you have been making us two look terrible ever since the story began `>_<`.  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *...*  
 <mark style="background-color: #18a68999">[Modif]</mark> Apart from that, despite your skillful and unique stories, you haven't accepted our suggestions, either. This is a collaborative work, not for a single person.  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *Fine! Modif, if you put it in that way, then it's your turn to continue the following section! Shatel, assist her (or you can take over, depending on how the content develops) when necessary. I will remain silent. Clear?*  
