@@ -461,7 +461,7 @@ Remember that he was Notif's deadly foe.
 > > *Lunch time wasn't easy, either. My lunch card ran out of money, and I asked my friends whether they could afford my lunch.*  
 > >	*I sent my request as politely as I can. Yet, they pretended not to notice me, and continued gossiping. I didn't know what they were talking and I did not desired to know about them.*  
 > > 
-> > *This night, our teacher assigned **TONS** of homework that is beyond my exception! Aren't they insane???*  
+> > *This night, our teacher assigned **TONS** of homework that is beyond my expection! Aren't they insane???*  
 > > *Let me get this straight: their work is easy — collecting our homework every morning and scaning them, sending our homework to AI grader and then releasing the result in our class chat group.*  
 > > *Also, their class preparations **are not done by themselves**. Yesterday I witnessed my Mathematics teacher using AI to generate his powerpoint course slides, without any manual **modifications**.*  
 > > 
