@@ -467,7 +467,7 @@ Remember that he was Notif's deadly foe.
 > > 
 > > *On the way home, I was robbed by my two former friends — Li Jiaxi and Yu Xingchen, who snatched away all my books.*  
 > > *All they want is just my homework's answer, isn't it? They don't give a shit on how I feel at all!!!*  
-> > 
+> > **
 > > *And just now, my pens were stolen by Peng Yuxuan, the one who just made fun of me this morning.*  
 > > *When I required him to return those pens to me, he threatened me with his cliché skills, claiming that a ghost was behind me.*  
 > > *Fortunately, I saw through him easily and got those pens back, haha!!!*  
@@ -483,11 +483,12 @@ Remember that he was Notif's deadly foe.
 
 <mark style="background-color: #18a68999">[Shatel]</mark> Have you finished, then?  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *This is the second time that you've interrupted me. Don't you know that it's fundamental to respect others when they are talking or writing?*  
-<mark style="background-color: #18a68999">[Shatel]</mark> Haha. Don't you know that this is also the second time that you've asked tag questions?  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Be mature, please? Otherwise, I'm afraid that I have to mute you, Shatel.*  
+<mark style="background-color: #18a68999">[Shatel]</mark> Haha. Don't you know that this is also the second time that you've asked negative questions?  
+<mark sty**le="background-color: #00ff7b99">[Chang]</mark> *Be mature, please? Otherwise, I'm afraid that I have to mute you, Shatel.*  
 <mark style="background-color: #18a68999">[Shatel]</mark> Oi, Chang, haven't you known that we are actually equal? We do not have the authority to ban or mute mutually.  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *Oh, I nearly forgot that. I apologize, sincerely, Shatel.*  
 <mark style="background-color: #18a68999">[Shatel]</mark> `^_^` I've forgiven you for zillion times, including this time.  
+
 <mark style="background-color: #18a68999">[Modif]</mark> So was there really something ominous like a ghost around Notif?  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *Haven't you noticed that I used subjunctive mood when describing that scene?*  
 
