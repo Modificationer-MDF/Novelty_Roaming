@@ -68,7 +68,7 @@
 
 > ### *"1425 5421 1966 3991 2025 1139 2564"*
 
-> *Filled with misery, Chen Feng grasped the telephone and managed to put it down. However, there was an unknown force (maybe magnetic force?) resisting her from hanging it up.*  
+> *Filled with misery, Chen Feng grasped the telephone and managed to put it down. However, there was an unknown force (maybe magnetic force?) holding her back from hanging it up.*  
 > *Suddenly, the ground began to shake. The walls began to decay. The doors had secretly closed, so tightly.*  
 > *Chen Feng knocked hard on the door, but it didn't seem to make a difference...*
 
@@ -377,7 +377,7 @@ Do you think that
 or
 > Peng Yuxuan was tricking Notif?
 
-Let me reveal the fact: the first is `false`, the second is `partially truea` but not accurate!  
+Let me reveal the fact: the first is `false`, the second is `partially true` but not accurate!  
 The answer may be **simpler** than you've considered.  
 
 Imagine, if you're quarreling with someone else, will you label him a monster to express your insult? You will, so will Peng Yuxuan.  
@@ -416,7 +416,7 @@ Remember that he was Notif's deadly foe.
 > *She determined to take the stairs. But wait! It was still in the dark! She hesitated.*  
 
 > (19 : 58)  
-> *Another minute passed. She turned on her phone - it had already been 19 : 58? She nearly went fainted.*  
+> *Another minute passed. She turned on her phone - it had already been 19 : 58? She nearly felt fainted.*  
 > *Unless she reached home by stairs, she couldn't make it before 20 : 00.*  
 
 > ***(Second-level timestamp enabled.)***  
@@ -462,7 +462,7 @@ Remember that he was Notif's deadly foe.
 > > *Lunch time wasn't easy, either. My lunch card ran out of money, and I asked my friends whether they could afford my lunch.*  
 > >	*I sent my request as politely as I could. Yet, they pretended not to notice me, and continued gossiping. I didn't know what they were talking and I did not desire to know about them.*  
 > > 
-> > *Tonight, our teacher assigned **TONS** of homework that is beyond my expection! Aren't they insane???*  
+> > *Tonight, our teacher assigned **TONS** of homework that is beyond my expectation! Aren't they insane???*  
 > > *Let me get this straight: their work is easy — collecting our papers every morning and scanning them, sending our homework to an AI grader and then releasing the result in our class chat group.*  
 > > *Also, their class preparations **are not done by themselves**. Yesterday I witnessed my Mathematics teacher using AI to generate his PowerPoint course slides, without any manual **modifications**.*  
 > > 
@@ -474,7 +474,7 @@ Remember that he was Notif's deadly foe.
 > > *Fortunately, I saw through him easily and got those pens back, haha!!!*  
 > > 
 > > *However, I received no comfort, no empathy today. I went through all those painful experiences on my own.*  
-> > *Therefore, Mr. Diary, could you help me? Hoping forward to hearing from you.*  
+> > *Therefore, Mr. Diary, could you help me? Looking forward to hearing from you.*  
 
 > (20 : 26)  
 > *Notif put down her pen, stretching her body on her comfortable chair, with a strong sense of relief.*  
