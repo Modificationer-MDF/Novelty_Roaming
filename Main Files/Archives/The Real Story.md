@@ -484,7 +484,7 @@ Remember that he was Notif's deadly foe.
 <mark style="background-color: #18a68999">[Shatel]</mark> Have you finished, then?  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *This is the second time that you've interrupted me. Don't you know that it's fundamental to respect others when they are talking or writing?*  
 <mark style="background-color: #18a68999">[Shatel]</mark> Haha. Don't you know that this is also the second time that you've asked negative questions?  
-<mark sty**le="background-color: #00ff7b99">[Chang]</mark> *Be mature, please? Otherwise, I'm afraid that I have to mute you, Shatel.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Be mature, please? Otherwise, I'm afraid that I have to mute you, Shatel.*  
 <mark style="background-color: #18a68999">[Shatel]</mark> Oi, Chang, haven't you known that we are actually equal? We do not have the authority to ban or mute mutually.  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *Oh, I nearly forgot that. I apologize, sincerely, Shatel.*  
 <mark style="background-color: #18a68999">[Shatel]</mark> `^_^` I've forgiven you for zillion times, including this time.  
