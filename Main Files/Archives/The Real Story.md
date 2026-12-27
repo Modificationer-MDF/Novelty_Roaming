@@ -416,7 +416,7 @@ Remember that he was Notif's deadly foe.
 > *She determined to take the stairs. But wait! It was still in the dark! She hesitated.*  
 
 > (19 : 58)  
-> *Another minute passed. She turned on her phone - it had already been 19 : 58? She nearly felt fainted.*  
+> *Another minute passed. She turned on her phone - it had already been 19 : 58? She nearly fainted.*  
 > *Unless she reached home by stairs, she couldn't make it before 20 : 00.*  
 
 > ***(Second-level timestamp enabled.)***  
@@ -434,7 +434,7 @@ Remember that he was Notif's deadly foe.
 > (19 : 59 : 19)  
 > *12F! Half of the journey! But she didn't dare to rest — there were only **41 seconds left!***  
 > (19 : 59 : 23)  
-> ***37 seconds left.** When she was running down the stairs, the strange sound seemed to clearer. The chaser might have reached 13F!*  
+> ***37 seconds left.** When she was running down the stairs, the strange sound seemed to be clearer. The chaser might have reached 13F!*  
 > (19 : 59 : 27)  
 > ***33 seconds left.** She crashed into an icy object and slipped, with herself lying on the pajama dress that had spread on the floor.*  
 > (19 : 59 : 29)  
