@@ -411,7 +411,7 @@ Remember that he was Notif's deadly foe.
 > (19 : 57)  
 > ...  
 > *However, the elevator had still not come.*  
-> *It was around 20 : 00, when all the lights of the community would be out in order to save electrity.*  
+> *It was around 20 : 00, when all the lights of the community would be out in order to save electricity.*  
 > *She had to get home within 3 minutes, or she would be lost in the terror of the dark.*  
 > *She determined to take the stairs. But wait! It was still in the dark! She hesitated.*  
 
