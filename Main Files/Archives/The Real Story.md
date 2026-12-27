@@ -32,21 +32,21 @@
 > (1966/5/15, 9 : 16, Sunday)  
 > *On the field of Laiwang county, Mofeng city.*  
 > Chen Laifu: "Chen Feng, your mama and I will leave for business. Take care of yourself these days."  
-> Wu Linghui: "Don't forget to *pick up the phone*, we *may* dial you sometimes."  
+> Wu Linghui: "Don't forget to *pick up the phone*. We *may* dial you sometimes."  
 > Chen Feng: "Got it! Papa, mama, I'll miss you!"  
 > *Chen Feng hugged Chen Laifu and Wu Linghui. After the last goodbye, Chen Feng saw her parents off.*  
 
 > (9 : 19)  
 > Chen Feng: "Alas! What a lonely morning again!"  
 > *As usual, Chen Feng picked up her pencil and decided to deal with schoolwork.*  
-> *Mathematics, again! Mathematics is always her cause of "headache".*  
+> *Mathematics, again! Mathematics is always a cause of her "headaches".*  
 
 > (10 : 25)  
 > *An hour later, she just finished 4 problems.*
 > *Meanwhile, Wang Lili, one of Chen Feng's friends, came to her home gate cheerfully.*  
 > Wang Lili: "Chen Feng, time to hang out! There's a new **MARKET** opening near our town!"  
 > Chen Feng: "Oh sorry, I'm occupied now."  
-> ......  
+> ...  
 
 > (10 : 26)  
 > *Wang Lili came up with a smart idea.*  
@@ -56,20 +56,20 @@
 > Chen Feng: "Er... Maybe... Next weekend? I've got **TONS** of homework."  
 
 > (10 : 27)  
-> *Wang Lili did not believe. However, she still planned to go there alone since she could get that pair of shoes instead.*  
-> ......  
+> *Wang Lili did not believe that. However, she still planned to go there alone since she could get that pair of shoes instead.*  
+> ...  
 
 > (14 : 25)  
-> *Chen Feng was taking a break at house after farming. At the moment, the telephone in the living-room rang.*  
-> ***Ding-ling-ling......***  
+> *Chen Feng was taking a break at home after farming. At the moment, the telephone in the living-room rang.*  
+> ***Ding-ling-ling...***  
 > *Chen Feng hurried to pick up the phone without thinking twice, thrilled and believing that it was from her parents. Yet she got punched by the reality.*  
-> *Unpleasant noise came out from the telephone, resonating the room with that mysterious sound.*
+> *Unpleasant noise came out from the telephone, resonating in the room with that mysterious sound.*
 > *Chen Feng was frightened. After having a glimpse of the phone number, she acknowledged that she had just made a severe mistake.*  
 
 > ### *"1425 5421 1966 3991 2025 1139 2564"*
 
-> *Filled with misery, Chen Feng grasped the telephone and managed to put it down. However, there was an unknown force (maybe magnetic force?) resisting her from hanging it down.*  
-> *Suddenly, the ground began to shake, the walls began to decay. The doors had secretly closed, so tightly.*  
+> *Filled with misery, Chen Feng grasped the telephone and managed to put it down. However, there was an unknown force (maybe magnetic force?) resisting her from hanging it up.*  
+> *Suddenly, the ground began to shake. The walls began to decay. The doors had secretly closed, so tightly.*  
 > *Chen Feng knocked hard on the door, but it didn't seem to make a difference...*
 
 ---
@@ -83,19 +83,19 @@
 ---
 
 > (14 : 26)  
-> ......  
+> ...  
 > *Of course, she had the key to the door. And when she opened the door, the outside world astonished her.*  
 > ### *The house is floating? In chaotic fragments?*
-> ......  
+> ...  
 > ***ACTUALLY, NOT.***  
-> *A strong shoot of light shed on her, exposing her completely in the white world: no ice, no water, no lands; but void, and the eternal light.*  
+> *A strong shaft of light shed on her, exposing her completely in the white world: no ice, no water, no land; but void, and the eternal light.*  
 
 > (14 : 27)  
-> *The floor of the house quaked much more frequently and violently, making it significantly harder for her to keep balance.*  
+> *The floor of the house quaked much more frequently and violently, making it significantly harder for her to keep her balance.*  
 > *She was away from the edge of the house, trembling in fear.*  
 
 > ***"Crack!"***  
-> *A giant hole formed beneath Chen Feng, which she didn't noticed. When she caught sight of it, it was too late. She had fallen from her house, for nearly 11 meters."*  
+> *A giant hole formed beneath Chen Feng, which she didn't notice. When she caught sight of it, it was too late. She had fallen from her house, for nearly 11 meters."*  
 
 > *Then she was forever absent, from her class, her school, her family, and the society."*  
 
@@ -103,7 +103,7 @@
 
 ---
 
-<mark style="background-color: #18a68999">[Shatel]</mark> There must be someone who noticed it, right?  
+<mark style="background-color: #18a68999">[Shatel]</mark> There must have been someone who noticed it, right?  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *Actually, not. She was not the only one fallen from the ground. The truth is that*
 
 ### Everyone encountered the same scene that day, not just Chen Feng, including her parents and Wang Lili.
@@ -121,30 +121,30 @@
 
 ## 0.1  Even Light **CANNOT** Get Rid of the Shackle of Time.
 
-- 时间、time、die Zeit、時間、le temps、el tiempo......
-- 小时、hour、die Stunde、時間、l'heure、la hora......
-- 分钟、minute、die Minute、分、la minute、el minuto......
-- 秒、second、die Sekunde、秒、la seconde、el segundo......
-- 日（天）、day、der Tag、日、le jour、el día......
-- 周（星期）、week、die Woche、週、la semaine、la semana......
-- 季、season、die Jahreszeit、季節、la saison、la estación......
-- 年、year、das Jahr、年、l'année、el año......
-- 世纪、century、das Jahrhundert、世紀、le siècle、el siglo......
+- 时间、time、die Zeit、時間、le temps、el tiempo...
+- 小时、hour、die Stunde、時間、l'heure、la hora...
+- 分钟、minute、die Minute、分、la minute、el minuto...
+- 秒、second、die Sekunde、秒、la seconde、el segundo...
+- 日（天）、day、der Tag、日、le jour、el día...
+- 周（星期）、week、die Woche、週、la semaine、la semana...
+- 季、season、die Jahreszeit、季節、la saison、la estación...
+- 年、year、das Jahr、年、l'année、el año...
+- 世纪、century、das Jahrhundert、世紀、le siècle、el siglo...
 
-......  
+...  
 
 ### *`c`* = 299792458 m/s  
 
 Is there a velocity that is greater than *`c`*?  
 
-......  
+...  
 
 As we all know, the displacement formula is *`x`* = *`vt`*. So we can know that 1 ly = 1 year · *`c`*  
 
-......  
+...  
 
-If, I mean if, there's no planet around the Earth in the radius of 10000M ly?  
-The `answer` is absolutely `false`. Because **Moon**, **the Uranus**, **the Venus**, **the Jupiter**, **the Mercury**, **the Sun**, **the Neptune** are just near the Earth.  
+If, I mean if, there's no planet around the Earth within a radius of 10000M ly?  
+The `answer` is absolutely `false`. This is because **Moon**, **Uranus**, **Venus**, **Jupiter**, **Mercury**, **Sun**, **Neptune** are just near the Earth.  
 
 However,  
 
@@ -282,70 +282,70 @@ That makes sense!...
 <mark style="background-color: #00ff7b99">[Chang]</mark> *Well, you've asked to the point.*  
 
 <mark style="background-color: #00ff7b99">[Chang]</mark> *I just mentioned that everyone encountered that anomaly space, **NOT** everyone was dead due to the incident.*  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *There're always survivors who survive the diasters, so why couldn't the other people in Mofeng survive?*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *There're always survivors who survive the disasters, so why couldn't the other people in Mofeng survive?*  
 
 <mark style="background-color: #00ff7b99">[Chang]</mark> *The anomaly effect only lasted for 3 days, and it actually made little difference to the citizens.*  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *As for Chen Feng, she was just one of the *minority of people* who **VANISHED**.*  
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *On 1966/5/19, people in Mofeng were free from the white space. The sun rose as usual, and life came back to normal, as if nothing had happened.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *On 1966/5/19, people in Mofeng were free from the white space. The sun rose as usual, and life returned to normal, as if nothing had happened.*  
 
 <mark style="background-color: #18a68999">[Modif]</mark> What about Chen Feng's family?  
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Her family? It couldn't be called a "family" literally! Chen Laifu and Wu Linghui lost their adorable daughter. They soon slid into severe depression and wanted to ~~suicide~~.*
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Her family? It couldn't be called a "family" literally! Chen Laifu and Wu Linghui lost their adorable daughter. They soon slid into severe depression and wanted to ~~commit suicide~~.*
 
 	terminal.execute("current_world.erase(current_world.get_chr_by_name('Chen Laifu'))");
 	terminal.execute("current_world.erase(current_world.get_chr_by_name('Wu Linghui'))");
 
 <mark style="background-color: #18a68999">[Modif]</mark> Her brother?
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Oh, sorry, I lied to everyone. She hadn't had a brother ever.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Oh, sorry, I lied to everyone. She had never had a brother.*  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *That's why I did **NOT** mention her brother after you urged me to involve him.*  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *I apologize, sincerely. It's my fault.*
 
 <mark style="background-color: #18a68999">[Modif]</mark> ~~... Nice excuse. You just forgot to include his story, which is where the problem actually lies, right?~~
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *I admitted, OK!? Are you satisfied now? If there's no dissatisfaction, then just zip your mouth. We'd better go back to the point.*
+<mark style="background-color: #00ff7b99">[Chang]</mark> *I admitted it, OK!? Are you satisfied now? If there's no dissatisfaction, then just zip your mouth. We'd better get back to the point.*
 
 ---
 
 > *Notif W. Drawor, one of the uh-ohs (her parents always call her this), who was born on 2010/11/25, was on the way home.*  
-> *Junior high school wasn't easy, she had to spare no effort.*
+> *Junior high school wasn't easy. She had to spare no effort.*
 >
-> *She wasn't alone. Li Jiaxi, Yu Xingchen were with her.*
+> *She wasn't alone. Li Jiaxi and Yu Xingchen were with her.*
 
 > Li Jiaxi: "NW, didja finish your homework? I haven't even written a word!"  
 > Notif: "Er... Yes. Mostly, except for Chemistry."  
 > Yu Xingchen: "What? Plz gimme your homework! I gotta finish schoolwork before reaching home! Or my mother will teach me a lesson!"  
 > Li Jiaxi: "The same, too! NW, plz! I wanna play an hour more!"  
 
-> *Notif W. Drawor disliked copying others' homework, and she didn't want to offer her own to other ones, either.*  
-> *However, under a great strain of her friends' demands, she agreed unwillingly finally.*
+> *Notif W. Drawor disliked copying others' homework, and she didn't want to offer her own to others, either.*  
+> *However, under a great strain given by her friends' demands, she finally agreed unwillingly.*
 
 > (19 : 25)  
-> *It was already dark outside, and Notif was still on the way home. Yet for this time, she walked alone.*  
+> *It was already dark outside, and Notif was still on the way home. Yet this time, she walked alone.*  
 > ***She had decided to terminate her friendships.***  
-> *Li Jiaxi and Yu Xingchen were too selfish. They grabbed her books away, never returning them back.*  
+> *Li Jiaxi and Yu Xingchen were too selfish. They grabbed her books away, never returning them.*  
 > ***How could they be so eager for those damn books?***  
 > ...  
-> *She was trying to calm, but nothing made a difference.*
+> *She was trying to calm down, but nothing made a difference.*
 
 > (19 : 40)  
 > *Notif was standing in front of the door of her own house.*  
 >
 > ### *142539.*  
 >
-> *She unlocked the door, and the darkness behind the door made her a little surprised?*  
-> *No one had reached the house?*  
-> *Mom used to be supposed to arrive home around 17 : 45.*  
+> *She unlocked the door, and the darkness behind the door made her a little surprised.*  
+> *"No one had reached the house?"*  
+> *Mom was supposed to arrive home around 17 : 45.*  
 > *How come?*
 
 > (19 : 41)  
-> *Notif quickly searched for the switch to the light in the darkness. Soon, warm lights illuminated the house again.*  
-> *Notif finally found herself secure, shutting the door behind. The darkness was the first thing she was afraid of!*  
+> *Notif quickly searched for the light switch in the darkness. Soon, warm lights illuminated the house again.*  
+> *Notif finally found herself secure, shutting the door behind her. The darkness was the first thing she was afraid of!*  
 
 > (19 : 48)  
-> *After shower, when she decided to write her diary to release her frustration, her pen ran out of ink.*  
-> *She opened the **drawer** **with** strong force and began to seek a new one.*  
+> *After a shower, when she decided to write her diary to release her frustration, her pen ran out of ink.*  
+> *She opened the **drawer forcefully** and began to seek a new one.*  
 
 > (19 : 51)  
 > "Where did I put the pens???" Notif searched frantically, with eyes flooded with tears.  
@@ -353,18 +353,18 @@ That makes sense!...
 > *Which asshole? It may be Peng Yuxuan, one of her deadly foes, who lived at 1339, two floors above her home.*  
 
 > (19 : 52)  
-> *Notif was on the elevator, heading towards 1339. She pressed the button that read 13 heavily.*  
+> *Notif was in the elevator, heading towards 1339. She pressed the button that read 13 heavily.*  
 
 > (19 : 53)  
-> *"KNOCK! KNOCK!" Notif was knocking the door with all her force.*  
+> *"KNOCK! KNOCK!" Notif was knocking at the door with all her force.*  
 > *The door opened. Behind stood Peng Yuxuan, whose face was pale.*  
 > Notif: "Guess why I'm here?"  
 > ***Peng Yuxuan did not dare to breathe.***  
-> Notif: "So, return them back to me?"  
+> Notif: "So, return them to me?"  
 > *Peng Yuxuan stood frozen as if there were a ghost behind Notif.*  
 > Peng Yuxuan: "Whassat behind you?"  
 > Notif: "Don't use those childish means to deal with me. I mean, give them back, OK? The pens are cheap to buy, but they belong to me."  
-> Peng Yuxuan: "No joking. There's something ominous behind you."  
+> Peng Yuxuan: "No, I'm not joking. There's something ominous behind you."  
 
 ---
 
@@ -376,26 +376,26 @@ Do you think that
 or
 > Peng Yuxuan was tricking Notif?
 
-Let me reveal the fact: the first is `false`, the second is `true partially` but not accurate!  
+Let me reveal the fact: the first is `false`, the second is `partially truea` but not accurate!  
 The answer may be **simpler** than you've considered.  
 
-Imagine, if you're quarreling with another one, will you label him as a monster to express your insult? You will, so will Peng Yuxuan.  
+Imagine, if you're quarreling with someone else, will you label him a monster to express your insult? You will, so will Peng Yuxuan.  
 Remember that he was Notif's deadly foe.
 
 ---
 
 > (19 : 54)  
-> *Notif took out her phone, seeing nothing but the reflection of the elevator and background from the screen.*  
+> *Notif took out her phone, seeing nothing but the reflection of the elevator and the background from the screen.*  
 > *Peng Yuxuan was attempting to drive her away by saying that threatening sentence, just as she suspected.*  
-> Notif: "Again? C'mon! Can't you just return those pens back?"  
-> *Peng Yuxuan was in a panic after Notif saw through his new trick, which was actually cliché.*  
+> Notif: "Again? C'mon! Can't you just return those pens?"  
+> *Peng Yuxuan was in a panic after Notif saw through his new trick, which was actually a cliché trick.*  
 
 ---
 
 <mark style="background-color: #18a68999">[Shatel]</mark> Hey! The story doesn't seem to be in your style. Isn't it too plain? Just ordinary scenes?  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *Don't you know that art comes from clips of everyday lives?*  
-<mark style="background-color: #18a68999">[Shatel]</mark> I know, but it was still too normal.  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Be patient, the climax is around the corner.*  
+<mark style="background-color: #18a68999">[Shatel]</mark> I know, but it's still too normal.  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Be patient. The climax is around the corner.*  
 
 ---
 
@@ -406,78 +406,78 @@ Remember that he was Notif's deadly foe.
 > (19 : 55)  
 > *Notif pressed the button to call the elevator. She just got her pens back, and was eager to pour her sorrow into her diary.*  
 > (19 : 56)  
-> ......  
+> ...  
 > (19 : 57)  
-> ......  
-> *However, the elevator still did not come.*  
-> *It's around 20 : 00, when all the lights of the community would be out in order to save electrity.*  
-> *She had to get home within 3 minutes, or she would be lost in the terror of dark.*  
-> *She determined to take the stairs. But wait! It was still in dark! She hesitated.*  
+> ...  
+> *However, the elevator had still not come.*  
+> *It was around 20 : 00, when all the lights of the community would be out in order to save electrity.*  
+> *She had to get home within 3 minutes, or she would be lost in the terror of the dark.*  
+> *She determined to take the stairs. But wait! It was still in the dark! She hesitated.*  
 
 > (19 : 58)  
-> *Another minute passed, she turned on her phone - it had already been 19 : 58? She nearly went faint.*  
+> *Another minute passed. She turned on her phone - it had already been 19 : 58? She nearly went fainted.*  
 > *Unless she reached home by stairs, she couldn't make it before 20 : 00.*  
 
 > ***(Second-level timestamp enabled.)***  
 > (19 : 59 : 01)  
 > *Cold winds swept across the building. What lay outside the window was a complete picture of black. Lights would be turned off in 59 seconds.*  
 > (19 : 59 : 04)  
-> ***56 seconds left.** Notif still stood at the entrance of 13F's staircase.*  
-> *She just wore a white pajamas dress, trembling in the freezing environment of **-7℃.***  
+> ***56 seconds left.** Notif still stood at the entrance of the staircase on 13F.*  
+> *She just wore a white pajama dress, trembling in the freezing environment of **-7℃.***  
 > (19 : 59 : 10)  
-> ***50 seconds left.** Notif took her first step towards the stair.*  
+> ***50 seconds left.** Notif took her first step towards the staircase.*  
 > (19 : 59 : 12)  
-> ***48 seconds left.** She turned on her phone's flashlight so that she could cross the scary place with weak light.*  
+> ***48 seconds left.** She turned on her phone's flashlight so that she could cross the scary place with the dim light.*  
 > (19 : 59 : 14)  
 > ***46 seconds left.** She accelerated, rushing down the stairs, because she heard a strange sound. It seemed that someone was chasing her from 14F.*  
 > (19 : 59 : 19)  
 > *12F! Half of the journey! But she didn't dare to rest — there were only **41 seconds left!***  
 > (19 : 59 : 23)  
-> ***37 seconds left.** When she was running down the stairs, the strange sound seemed to be clearer. The chaser might have reached 13F!*  
+> ***37 seconds left.** When she was running down the stairs, the strange sound seemed to clearer. The chaser might have reached 13F!*  
 > (19 : 59 : 27)  
-> ***33 seconds left.** She crashed into an icy object and slipped, with herself lying on the pajamas dress that had spread on the floor.*  
+> ***33 seconds left.** She crashed into an icy object and slipped, with herself lying on the pajama dress that had spread on the floor.*  
 > (19 : 59 : 29)  
-> ***31 seconds left.** She could clearly feel the distance between the chaser and herself was decreasing rapidly.*  
+> ***31 seconds left.** She could clearly feel the distance between the chaser and herself decreasing rapidly.*  
 > (19 : 59 : 33)  
-> ***27 seconds left.** She stood up immediately — The chaser seemed to reach 12F and might have seen her.*  
+> ***27 seconds left.** She stood up immediately — The chaser seemed to have reached 12F and might have seen her.*  
 > (19 : 59 : 38)  
-> ***22 seconds left.** 11F! Thank goodness! She hurried to the exit and headed towards door 1139 with all her power.*  
+> ***22 seconds left.** 11F! Thank goodness! She hurried to the exit and headed towards door 1139 with all her might.*  
 > (19 : 59 : 46)  
-> *She made it! With a "pounding" sound of shutting the door, she returned to her safe and warm home again, reaching home **14 seconds in advance**.*  
+> *"Bang!" After shutting the door, she made it to her safe and warm home again, reaching home **with 14 seconds to spare**.*  
 > *But this time, she was in terror — her heart was beating violently, reaching a BPM of 171. And she nearly caught a cold.*  
 
 > (20 : 00)  
 > *Lights were out completely outside. Darkness overwhelmed the community, except for some residents' homes.*  
-> *Notif raised up her head, seeing a black void outside the window. She couldn't help shuddering.*  
-> *But hey! She just got her pens back, and she hadn't started her diary yet! The diary seemed to be her only exit to shake off those terrible thoughts.*  
+> *Notif raised her head, seeing a black void outside the window. She couldn't help shuddering.*  
+> *But hey! She had just gotten her pens back, and she hadn't started her diary yet! The diary seemed to be her only way to shake off those terrible thoughts.*  
 
 > (20 : 01)  
-> *She returned to her desk, opening a new pen and her diary book.*
+> *She returned to her desk, uncapping a new pen and her diary book.*
 > > *Today was a disastrous day, Mr. Diary. I'm here to have a sincere talk with you.*  
 > > 
-> > *This morning, I arrived school late — my mom left home early and forgot to wake me up as usual at 6 : 25. So I was disciplined to stand at the door for 30 minutes.*  
-> > *What's worse, I was laughed at by Peng Yuxuan and his gangs, who always do all they can do to mock me. Don't you think they're too disgusting???*  
+> > *This morning, I arrived at school late — my mom left home early and forgot to wake me up as usual at 6 : 25. So I was made to stand at the door for 30 minutes.*  
+> > *What's worse, I was laughed at by Peng Yuxuan and his gang, who always do all they can to mock me. Don't you think they're too disgusting???*  
 > > 
 > > *Lunch time wasn't easy, either. My lunch card ran out of money, and I asked my friends whether they could afford my lunch.*  
-> >	*I sent my request as politely as I can. Yet, they pretended not to notice me, and continued gossiping. I didn't know what they were talking and I did not desired to know about them.*  
+> >	*I sent my request as politely as I could. Yet, they pretended not to notice me, and continued gossiping. I didn't know what they were talking and I did not desire to know about them.*  
 > > 
-> > *This night, our teacher assigned **TONS** of homework that is beyond my expection! Aren't they insane???*  
-> > *Let me get this straight: their work is easy — collecting our homework every morning and scaning them, sending our homework to AI grader and then releasing the result in our class chat group.*  
-> > *Also, their class preparations **are not done by themselves**. Yesterday I witnessed my Mathematics teacher using AI to generate his powerpoint course slides, without any manual **modifications**.*  
+> > *Tonight, our teacher assigned **TONS** of homework that is beyond my expection! Aren't they insane???*  
+> > *Let me get this straight: their work is easy — collecting our papers every morning and scanning them, sending our homework to an AI grader and then releasing the result in our class chat group.*  
+> > *Also, their class preparations **are not done by themselves**. Yesterday I witnessed my Mathematics teacher using AI to generate his PowerPoint course slides, without any manual **modifications**.*  
 > > 
 > > *On the way home, I was robbed by my two former friends — Li Jiaxi and Yu Xingchen, who snatched away all my books.*  
-> > *All they want is just my homework's answer, isn't it? They don't give a shit on how I feel at all!!!*  
+> > *All they want is just my homework's answer, isn't it? They don't give a shit about how I feel at all!!!*  
 > > **
 > > *And just now, my pens were stolen by Peng Yuxuan, the one who just made fun of me this morning.*  
-> > *When I required him to return those pens to me, he threatened me with his cliché skills, claiming that a ghost was behind me.*  
+> > *When I demanded that he return those pens to me, he threatened me with his gimmicks, claiming that a ghost was behind me.*  
 > > *Fortunately, I saw through him easily and got those pens back, haha!!!*  
 > > 
-> > *However, I received no comfort, no resonance today. I suffered all those painful experiences on my own.*  
+> > *However, I received no comfort, no empathy today. I went through all those painful experiences on my own.*  
 > > *Therefore, Mr. Diary, could you help me? Hoping forward to hearing from you.*  
 
 > (20 : 26)  
 > *Notif put down her pen, stretching her body on her comfortable chair, with a strong sense of relief.*  
-> *Then, she settled down, lying her arms and head on the desk and began to take a nap.*
+> *Then, she settled down, resting her arms and head on the desk and began to take a nap.*
 
 ---
 
@@ -485,23 +485,23 @@ Remember that he was Notif's deadly foe.
 <mark style="background-color: #00ff7b99">[Chang]</mark> *This is the second time that you've interrupted me. Don't you know that it's fundamental to respect others when they are talking or writing?*  
 <mark style="background-color: #18a68999">[Shatel]</mark> Haha. Don't you know that this is also the second time that you've asked negative questions?  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *Be mature, please? Otherwise, I'm afraid that I have to mute you, Shatel.*  
-<mark style="background-color: #18a68999">[Shatel]</mark> Oi, Chang, haven't you known that we are actually equal? We do not have the authority to ban or mute mutually.  
+<mark style="background-color: #18a68999">[Shatel]</mark> Oi, Chang, haven't you realized that we are actually equal? We do not have the authority to ban or mute each other.  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *Oh, I nearly forgot that. I apologize, sincerely, Shatel.*  
-<mark style="background-color: #18a68999">[Shatel]</mark> `^_^` I've forgiven you for zillion times, including this time.  
+<mark style="background-color: #18a68999">[Shatel]</mark> `^_^` I've forgiven you a zillion times, including this time.  
 
 <mark style="background-color: #18a68999">[Modif]</mark> So was there really something ominous like a ghost around Notif?  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Haven't you noticed that I used subjunctive mood when describing that scene?*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Haven't you noticed that I used the subjunctive mood when describing that scene?*  
 
 > *Peng Yuxuan stood frozen as if there **were** a ghost behind Notif.*
 
 <mark style="background-color: #18a68999">[Modif]</mark> Oh, that will be easily overlooked. Can't you give some more obvious clues?  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *Well, I am responsible for what I write and I dominate what I create, understand?*  
 <mark style="background-color: #18a68999">[Modif]</mark> Ha, responsibility... domination... Who do you think you are? **We have been tolerating what you've done for such a long time.**  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *......*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *...*  
 <mark style="background-color: #18a68999">[Shatel]</mark> And I must say that you have been making us two look terrible ever since the story began `>_<`.  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *......*  
-<mark style="background-color: #18a68999">[Modif]</mark> Apart from that, despite your skillful and unique stories, you haven't accepted our suggestions, either. This is a collaborative work, not for single person.  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Fine! Modif, if you say in that way, then it's your turn to continue the following section! Shatel, assist her (or you can take over, depending on how the content develops) when necessary. I will remain silent. Clear?*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *...*  
+<mark style="background-color: #18a68999">[Modif]</mark> Apart from that, despite your skillful and unique stories, you haven't accepted our suggestions, either. This is a collaborative work, not for a single person.  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Fine! Modif, if you put it in that way, then it's your turn to continue the following section! Shatel, assist her (or you can take over, depending on how the content develops) when necessary. I will remain silent. Clear?*  
 <mark style="background-color: #18a68999">[Modif]</mark> Acknowledged.  
 <mark style="background-color: #18a68999">[Shatel]</mark> Fine.  
 
