@@ -472,7 +472,7 @@ Remember that he was Notif's deadly foe.
 > > *When I required him to return those pens to me, he threatened me with his cliché skills, claiming that a ghost was behind me.*  
 > > *Fortunately, I saw through him easily and got those pens back, haha!!!*  
 > > 
-> > *However, I received no comfort, no resonation today. I suffered all those painful experiences on my own.*  
+> > *However, I received no comfort, no resonance today. I suffered all those painful experiences on my own.*  
 > > *Therefore, Mr. Diary, could you help me? Hoping forward to hearing from you.*  
 
 > (20 : 26)  
