@@ -494,6 +494,14 @@ Remember that he was Notif's deadly foe.
 > *Peng Yuxuan stood frozen as if there **were** a ghost behind Notif.*
 
 <mark style="background-color: #18a68999">[Modif]</mark> Oh, that will be easily overlooked. Can't you give some more obvious clues?  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Well, I am responsible for what I write and I dominate what I create, understand?*
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Well, I am responsible for what I write and I dominate what I create, understand?*  
+<mark style="background-color: #18a68999">[Modif]</mark> Ha, responsibility... domination... Who do you think you are? **We have been tolerating what you've done for such a long time.**  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *......*  
+<mark style="background-color: #18a68999">[Shatel]</mark> And I must say that you have been making us two look terrible ever since the story began `>_<`.  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *......*  
+<mark style="background-color: #18a68999">[Modif]</mark> Apart from that, despite your skillful and unique stories, you haven't accepted our suggestions, either. This is a collaborative work, not for single person.  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Fine! Modif, if you say in that way, then it's your turn to continue the following section! Shatel, assist her when necessary. I will remain silent. Clear?*  
+<mark style="background-color: #18a68999">[Modif]</mark> Acknowledged.  
+<mark style="background-color: #18a68999">[Shatel]</mark> Fine.  
 
 ---
