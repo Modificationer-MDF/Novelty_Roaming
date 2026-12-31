@@ -15,7 +15,7 @@
 <mark style="background-color: #18a68999">[Shatel]</mark> But, this is the third time that you've interrupted me...  
 <mark style="background-color: #18a68999">[Modif]</mark> I know, but we'd better...
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *What the heck is going on? Is it hard for you to write a simple beginning?*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Cut, cut, cut! What the heck is going on? Is it hard for you to write a simple beginning?*  
 
 <mark style="background-color: #18a68999">[Shatel]</mark> ...  
 <mark style="background-color: #18a68999">[Modif]</mark> We'd better hurry.
@@ -24,7 +24,7 @@
 
 <mark style="background-color: #18a68999">[Shatel]</mark> ~~"On an ordinary morning, there was a girl whose name was Ch"~~
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Too inferior! Let me TAKE OVER!!!*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Cut! Too inferior! Let me TAKE OVER!!!*  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *You two! **HAVE BEEN REPLACED!***
 
 ---
@@ -64,7 +64,7 @@
 > ***Ding-ling-ling...***  
 > *Chen Feng hurried to pick up the phone without thinking twice, thrilled and believing that it was from her parents. Yet she got punched by the reality.*  
 > *Unpleasant noise came out from the telephone, resonating in the room with that mysterious sound.*
-> *Chen Feng was frightened. After having a glimpse of the phone number, she acknowledged that she had just made a severe mistake.*  
+> *Chen Feng was frightened. Spotting phone number, she acknowledged that she had just made a severe mistake.*  
 
 > ### *"1425 5421 1966 3991 2025 1139 2564"*
 
@@ -495,15 +495,29 @@ Remember that he was Notif's deadly foe.
 
 > *Peng Yuxuan stood frozen as if there **were** a ghost behind Notif.*
 
-<mark style="background-color: #18a68999">[Modif]</mark> Oh, I see. But that will be easily overlooked. Can't you give some more obvious clues?  
+<mark style="background-color: #18a68999">[Modif]</mark> Regardless of this shallow hint that will be easily overlooked, it still does not make sense. If you really aim to indicate that there were no anomalies, why haven't you given some more obvious clues?  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *Well, I am responsible for what I write and I dominate what I create, understand?*  
 <mark style="background-color: #18a68999">[Modif]</mark> Ha, whether you're referring to liability or domination, I have to inform you one thing: **we have been tolerating what you've done for such a long time.**  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *...*  
-<mark style="background-color: #18a68999">[Shatel]</mark> And I have to say that you have been making us two look terrible ever since the story began `>_<`.  
+<mark style="background-color: #18a68999">[Shatel]</mark> And I have to say that your conduct has put us off offering advice ever since the story began `>_<`.  
 <mark style="background-color: #00ff7b99">[Chang]</mark> *...*  
-<mark style="background-color: #18a68999">[Modif]</mark> Apart from that, despite your skillful and unique stories, you haven't accepted our suggestions, either. This is a collaborative work, not for a single person.  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Fine! Modif, if you put it in that way, then it's your turn to continue the following section! Shatel, assist her (or you can take over, depending on how the content develops) when necessary. I will remain silent. Clear?*  
-<mark style="background-color: #18a68999">[Modif]</mark> Acknowledged.  
+<mark style="background-color: #18a68999">[Modif]</mark> Apart from that, despite your skilled writing skills and unique stories, you haven't accepted any suggestions of ours, either. This is a collaborative work, not for a single person.  
+<mark style="background-color: #00ff7b99">[Chang]</mark> *Fine! Modif, if you put it in that way, then it's your turn to continue the following section! Shatel, assist her or take over the story based on how the content develops. And Modif, do not eat your words: you have to take his appropriate proposals or suggestions as well. I will remain silent. Clear!? Feel content now!?*  
+<mark style="background-color: #18a68999">[Modif]</mark> I acknowledged.  
 <mark style="background-color: #18a68999">[Shatel]</mark> Fine.  
 
 ---
+
+> (21 : 33)  
+> *Notif woke up, lost in a void filled with darkness.*
+> ### *Was there a power failure?*
+> *No, there wasn't. She was not at her home now, teleported to a strange void faraway from Mofeng city even **current world**.*  
+> *Notif did not dare to believe the scene in front of her, reassuring herself that she was just still in her dream and all she needed to do was to open her eyes and wake up.*  
+> *But it did not make a difference literally.*  
+
+---
+
+<mark style="background-color: #18a68999">[Shatel]</mark> Hey. Are you attempting to repeat the previous story of Chen Feng that Chang wrote?  
+<mark style="background-color: #18a68999">[Modif]</mark> Maybe. But what matters now is to reorganize the story and clean up the mess that Chang left.  
+<mark style="background-color: #18a68999">[Shatel]</mark> You are right. **But it seems that you're still using the same framework. My advice is not to push Notif to a disastrous ending. You'd better add more positive clues to shelter Notif from being destroyed.**  
+*<mark style="background-color: #18a68999">Modif</mark> frowned. She just regarded Shatel's words as nonsense — because it was on the wrong track from her point of view. However, when she turned around, she noticed that **<mark style="background-color: #00ff7b99">Chang</mark>** was monitoring her, snickering secretly, as if to mock her because she might not keep her promise to accept others' suggestions.*  
