@@ -511,7 +511,7 @@ Remember that he was Notif's deadly foe.
 > (21 : 33)  
 > *Notif woke up, lost in a void filled with darkness.*
 > ### *Was there a power failure?*
-> *No, there wasn't. She was not at her home now, teleported to a strange void faraway from Mofeng city even **current world**.*  
+> *No, there wasn't. She was not at her home now, teleported to a strange void faraway from Mofeng city even from **current world**.*  
 > *Notif did not dare to believe the scene in front of her, reassuring herself that she was just still in her dream and all she needed to do was to open her eyes and wake up.*  
 > *But it did not make a difference literally.*  
 
@@ -520,4 +520,8 @@ Remember that he was Notif's deadly foe.
 <mark style="background-color: #18a68999">[Shatel]</mark> Hey. Are you attempting to repeat the previous story of Chen Feng that Chang wrote?  
 <mark style="background-color: #18a68999">[Modif]</mark> Maybe. But what matters now is to reorganize the story and clean up the mess that Chang left.  
 <mark style="background-color: #18a68999">[Shatel]</mark> You are right. **But it seems that you're still using the same framework. My advice is not to push Notif to a disastrous ending. You'd better add more positive clues to shelter Notif from being destroyed.**  
-*<mark style="background-color: #18a68999">Modif</mark> frowned. She just regarded Shatel's words as nonsense — because it was on the wrong track from her point of view. However, when she turned around, she noticed that **<mark style="background-color: #00ff7b99">Chang</mark>** was monitoring her, snickering secretly, as if to mock her because she might not keep her promise to accept others' suggestions.*  
+
+*<mark style="background-color: #18a68999">Modif</mark> frowns. She just regards Shatel's words as nonsense — because it is on the wrong track from her point of view. However, when she turns around, she notices that **<mark style="background-color: #00ff7b99">Chang</mark>** is monitoring her, snickering secretly, as if to mock her because she may not keep her promise to accept others' suggestions.*  
+*But hey! It is her that dominates the story now and she has the standard to judge whether Shatel's suggestions are reasonable or not and declines his thoughts. So there's no need to worry?*  
+*Wait, if that's what she is about to do, **isn't she repeating the monopolizing route just like what <mark style="background-color: #00ff7b99">Chang</mark> did?***  
+*The issue has come to light: **how to clarify the standard of appropriate proposals while not to be accused of monopolization.***
