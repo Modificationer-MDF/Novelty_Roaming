@@ -1,5 +1,5 @@
-# 0
-## 0.0 Before the Story.
+# 0 Forewords — Before the Story.
+## 0.0 The Beginning Born in Friction.
 
 <mark style="background-color: #18a68999">[Shatel]</mark> ~~"Hello, can you hear me?"~~  
 <mark style="background-color: #18a68999">[Modif]</mark> That's too usual, let's make some unique beginnings.  
@@ -15,17 +15,17 @@
 <mark style="background-color: #18a68999">[Shatel]</mark> But, this is the third time that you've interrupted me...  
 <mark style="background-color: #18a68999">[Modif]</mark> I know, but we'd better...
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Cut, cut, cut! What the heck is going on? Is it hard for you to write a simple beginning?*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> Cut, cut, cut! What the heck is going on? Is it hard for you to write a simple beginning?  
 
 <mark style="background-color: #18a68999">[Shatel]</mark> ...  
 <mark style="background-color: #18a68999">[Modif]</mark> We'd better hurry.
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *No more time for you. Otherwise I'll be waiting forever.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> No more time for you. Otherwise I'll be waiting forever.  
 
 <mark style="background-color: #18a68999">[Shatel]</mark> ~~"On an ordinary morning, there was a girl whose name was Ch"~~
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Cut! Too inferior! Let me TAKE OVER!!!*  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *You two! **HAVE BEEN REPLACED!***
+<mark style="background-color: #00ff7b99">[Chang]</mark> Cut! Too inferior! Let me TAKE OVER!!!  
+<mark style="background-color: #00ff7b99">[Chang]</mark> You two! **HAVE BEEN REPLACED!**
 
 ---
 
@@ -75,10 +75,10 @@
 ---
 
 <mark style="background-color: #18a68999">[Modif]</mark> And she was trapped in that house?  
-<mark style="background-color: #00ff7b99">[Chang]</mark> ***NO!** I haven't finished it yet! **DO NOT INTERRUPT!***  
+<mark style="background-color: #00ff7b99">[Chang]</mark> **NO!** I haven't finished it yet! **DO NOT INTERRUPT!**  
 
 <mark style="background-color: #18a68999">[Modif]</mark> OK. Before proceeding, I have to confirm one thing: wasn't her brother at the house, too?  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *That's **JUST** what I'll add next.*
+<mark style="background-color: #00ff7b99">[Chang]</mark> That's **JUST** what I'll add next.
 
 ---
 
@@ -104,11 +104,11 @@
 ---
 
 <mark style="background-color: #18a68999">[Shatel]</mark> There must have been someone who noticed it, right?  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Actually, not. She was not the only one fallen from the ground. The truth is that*
+<mark style="background-color: #00ff7b99">[Chang]</mark> Actually, not. She was not the only one fallen from the ground. The truth is that —
 
 ### Everyone encountered the same scene that day, not just Chen Feng, including her parents and Wang Lili.
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *So the society ended up falling apart.*
+<mark style="background-color: #00ff7b99">[Chang]</mark> So the society ended up falling apart.
 
 ---
 
@@ -279,19 +279,19 @@ That makes sense!...
 
 <mark style="background-color: #18a68999">[Modif]</mark> Hold on! You said that "everyone encountered the same scene that day, so the society ended up falling apart", right? Why Mofeng again?  
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Well, you've asked to the point.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> Well, you've asked to the point.  
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *I just mentioned that everyone encountered that anomaly space, **NOT** everyone was dead due to the incident.*  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *There're always survivors who survive the disasters, so why couldn't the other people in Mofeng survive?*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> I just mentioned that everyone encountered that anomaly space, **NOT** everyone was dead due to the incident.  
+<mark style="background-color: #00ff7b99">[Chang]</mark> There're always survivors who survive the disasters, so why couldn't the other people in Mofeng survive?  
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *The anomaly effect only lasted for 3 days, and it actually made little difference to the citizens.*  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *As for Chen Feng, she was just one of the *minority of people* who **VANISHED**.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> The anomaly effect only lasted for 3 days, and it actually made little difference to the citizens.  
+<mark style="background-color: #00ff7b99">[Chang]</mark> As for Chen Feng, she was just one of the **minority of people who VANISHED**.  
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *On 1966/5/19, people in Mofeng were free from the white space. The sun rose as usual, and life returned to normal, as if nothing had happened.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> On 1966/5/19, people in Mofeng were free from the white space. The sun rose as usual, and life returned to normal, as if nothing had happened.  
 
 <mark style="background-color: #18a68999">[Modif]</mark> What about Chen Feng's family?  
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Her family? It couldn't be called a "family" literally! Chen Laifu and Wu Linghui lost their adorable daughter. They soon slid into severe depression and wanted to ~~commit suicide~~.*
+<mark style="background-color: #00ff7b99">[Chang]</mark> Her family? It couldn't be called a "family" literally! Chen Laifu and Wu Linghui lost their adorable daughter. They soon slid into severe depression and wanted to ~~commit suicide~~.
 
 	// commit
 	terminal.execute("current_world.erase(current_world.get_chr_by_name('Chen Laifu'))");
@@ -299,13 +299,13 @@ That makes sense!...
 
 <mark style="background-color: #18a68999">[Modif]</mark> Her brother?
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Oh, sorry, I lied to everyone. She had never had a brother.*  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *That's why I did **NOT** mention her brother after you urged me to involve him.*  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *I apologize, sincerely. It's my fault.*
+<mark style="background-color: #00ff7b99">[Chang]</mark> Oh, sorry, I lied to everyone. She had never had a brother.  
+<mark style="background-color: #00ff7b99">[Chang]</mark> That's why I did **NOT** mention her brother after you urged me to involve him.  
+<mark style="background-color: #00ff7b99">[Chang]</mark> I apologize, sincerely. It's my fault.
 
 <mark style="background-color: #18a68999">[Modif]</mark> ~~... Nice excuse. You just forgot to include his story, which is where the problem actually lies, right?~~
 
-<mark style="background-color: #00ff7b99">[Chang]</mark> *I admitted it, OK!? Are you satisfied now? If there's no dissatisfaction, then just zip your mouth. We'd better get back to the point.*
+<mark style="background-color: #00ff7b99">[Chang]</mark> I admitted it, OK!? Are you satisfied now? If there's no dissatisfaction, then just zip your mouth. We'd better get back to the point.  
 
 ---
 
@@ -394,9 +394,9 @@ Remember that he was Notif's deadly foe.
 ---
 
 <mark style="background-color: #18a68999">[Shatel]</mark> Hey! The story doesn't seem to be in your style. Isn't it too plain? Just ordinary scenes?  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Don't you know that art comes from clips of everyday lives?*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> Don't you know that art comes from clips of everyday lives?  
 <mark style="background-color: #18a68999">[Shatel]</mark> I know, but it's still too normal.  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Be patient. The climax is around the corner.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> Be patient. The climax is around the corner.  
 
 ---
 
@@ -483,26 +483,26 @@ Remember that he was Notif's deadly foe.
 ---
 
 <mark style="background-color: #18a68999">[Shatel]</mark> Have you finished, then?  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *This is the second time that you've interrupted me. Don't you know that it's fundamental to respect others when they are talking or writing?*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> This is the second time that you've interrupted me. Don't you know that it's fundamental to respect others when they are talking or writing?  
 <mark style="background-color: #18a68999">[Shatel]</mark> Haha. Don't you know that this is also the second time that you've asked negative questions?  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Be mature, please? Otherwise, I'm afraid that I have to mute you, Shatel.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> Be mature, please? Otherwise, I'm afraid that I have to mute you, Shatel.  
 <mark style="background-color: #18a68999">[Shatel]</mark> Oi, Chang, haven't you realized that we are actually equal? We do not have the authority to ban or mute each other.  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Oh, I nearly forgot that. I apologize, sincerely, Shatel.*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> Oh, I nearly forgot that. I apologize, sincerely, Shatel.  
 <mark style="background-color: #18a68999">[Shatel]</mark> `^_^` I've forgiven you a zillion times, including this time.  
 
 <mark style="background-color: #18a68999">[Modif]</mark> So was there really something ominous like a ghost around Notif?  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Haven't you noticed that I used the subjunctive mood when describing that scene?*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> Haven't you noticed that I used the subjunctive mood when describing that scene?  
 
 > *Peng Yuxuan stood frozen as if there **were** a ghost behind Notif.*
 
 <mark style="background-color: #18a68999">[Modif]</mark> Regardless of this shallow hint that will be easily overlooked, it still does not make sense. If you really aim to indicate that there were no anomalies, why haven't you given some more obvious clues?  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Well, I am responsible for what I write and I dominate what I create, understand?*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> Well, I am responsible for what I write and I dominate what I create, understand?  
 <mark style="background-color: #18a68999">[Modif]</mark> Ha, whether you're referring to liability or domination, I have to inform you one thing: **we have been tolerating what you've done for such a long time.**  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *...*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> ...  
 <mark style="background-color: #18a68999">[Shatel]</mark> And I have to say that your conduct has put us off offering advice ever since the story began `>_<`.  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *...*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> ...  
 <mark style="background-color: #18a68999">[Modif]</mark> Apart from that, despite your skilled writing skills and unique stories, you haven't accepted any suggestions of ours, either. This is a collaborative work, not for a single person.  
-<mark style="background-color: #00ff7b99">[Chang]</mark> *Fine! Modif, if you put it in that way, then it's your turn to continue the following section! Shatel, assist her or take over the story based on how the content develops. And Modif, do not eat your words: you have to take his appropriate proposals or suggestions as well. I will remain silent. Clear!? Feel content now!?*  
+<mark style="background-color: #00ff7b99">[Chang]</mark> Fine! Modif, if you put it in that way, then it's your turn to continue the following section! Shatel, assist her or take over the story based on how the content develops. And Modif, do not eat your words: you have to take his appropriate proposals or suggestions as well. I will remain silent. Clear!? Feel content now!?  
 <mark style="background-color: #18a68999">[Modif]</mark> I acknowledged.  
 <mark style="background-color: #18a68999">[Shatel]</mark> Fine.  
 
