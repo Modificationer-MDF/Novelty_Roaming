@@ -540,3 +540,28 @@ Remember that he was Notif's deadly foe.
 <mark style="background-color: #18a68999">[Shatel]</mark> If you still don't answer, then I will take over the story instead. OK?  
 ...  
 *Modif is still in deadly silence. Shatel has no choice but to replace her to continue the story. The story seems to embrace a promising ending.*
+
+---
+
+## 0.3 The Arsonist Set Fire to the Place where We Set Foot.
+
+> (21 : 34)  
+> *Notif carefully stepped forward. To her surprise, she wasn't floating in the void, but standing on a solid ground! She was so relieved that she encouraged herself to move forward.*  
+> (21 : 35)  
+> *As she walked, the air around her seemed to be getting warmer and warmer, as if she was heading towards a world full of warmth and light.*  
+> (21 : 38)  
+> *Notif was eager to reach that world, but she was cautious, too. She stretched out her hands, trying to touch that dim light though it might be faraway from her.*  
+> *When she reached out, a shaft of light shed on the ground. A giant hand grasped her hand firmly and pulled her out of this terrible black void.*  
+
+> *The next second, Notif was lying on her comfortable bed. Her parents are sitting beside her, looking at her with concern.*  
+> *Whoah! What happened just now was a nightmare! And her parents were actually just sitting next to her. Jumping out of the bed, she hugged her parents tightly, laughing in tears at the same time.*  
+> NW's Mother: "Notif, are you alright. It seems that you're having a fever just now."  
+> NW's Father: "Yes, you should have a good rest now. Don't worry about your schoolwork. We've asked the teacher for a day off for you. Tomorrow, just stay at home and rest your body. Your health is what counts."  
+> *Notif was so affected by her parents that she could hardly speak a word.*  
+> (21 : 39)  
+> NW's Mother: "So, good night! We'll turn off the light then!"  
+> *Notif nodded and got back to her bed. She enjoyed the moment of warmth and comfort, feeling grateful for her parents' care and love.*  
+> *Carpeted floors, warm beds, and soft pillows — all these ordinary things were the most precious things in her life indeed.*  
+
+> (21 : 40)  
+> *Lights were out now, but Notif wasn't frightened anymore. She was sleeping soundly, immersing in her sweet dreams.*
