@@ -521,7 +521,22 @@ Remember that he was Notif's deadly foe.
 <mark style="background-color: #18a68999">[Modif]</mark> Maybe. But what matters now is to reorganize the story and clean up the mess that Chang left.  
 <mark style="background-color: #18a68999">[Shatel]</mark> You are right. **But it seems that you're still using the same framework. My advice is not to push Notif to a disastrous ending. You'd better add more positive clues to shelter Notif from being destroyed.**  
 
+(2027/1/1, 19 : 14, Friday)  
 *<mark style="background-color: #18a68999">Modif</mark> frowns. She just regards Shatel's words as nonsense — because it is on the wrong track from her point of view. However, when she turns around, she notices that **<mark style="background-color: #00ff7b99">Chang</mark>** is monitoring her, snickering secretly, as if to mock her because she may not keep her promise to accept others' suggestions.*  
 *But hey! It is her that dominates the story now and she has the standard to judge whether Shatel's suggestions are reasonable or not and declines his thoughts. So there's no need to worry?*  
 *Wait, if that's what she is about to do, **isn't she repeating the monopolizing route just like what <mark style="background-color: #00ff7b99">Chang</mark> did?***  
 *The issue has come to light: **how to clarify the standard of appropriate proposals while not to be accused of monopolization.***
+
+(19 : 15)  
+<mark style="background-color: #18a68999">[Shatel]</mark> Hey! Are you OK now? I saw your hollow eyes. Hurry up, or else Notif will be destroyed!!! `>_<`  
+*Modif has lost in her misgivings. She has no ideas to respond to Shatel. She is staring at the half-written paper with empty eyes, with her mind going blank.*  
+*Chang is watching the whole process quietly, registering a evil smile on their face. But they won't disturb her — they must keep their promise as well.*  
+*Shatel can hardly wait for Modif's response, overwhelmed with anxiety. What he is worried about is Notif's current circumstances, as if he were her guardian.*
+
+(19 : 16)  
+*Yet another minute of silence has passed. The team of three has no progress in their story, either.*  
+<mark style="background-color: #18a68999">[Shatel]</mark> Modificationer??? Are you still here??? Hello??? `>...<`  
+*It seems as if Modif were offline, with no replies to him.*  
+<mark style="background-color: #18a68999">[Shatel]</mark> If you still don't answer, then I will take over the story instead. OK?  
+...  
+*Modif is still in deadly silence. Shatel has no choice but to replace her to continue the story. The story seems to embrace a promising ending.*
